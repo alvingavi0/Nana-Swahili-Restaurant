@@ -54,9 +54,13 @@ All menu prices, hours, locations, delivery links, and media slots live in four 
 - **Locations (`locations` array):** Westlands (`Four Greenway, Westlands Road`) is primary. Kilimani (`Timau Plaza`) is included with `"confirmed": false`; set `"enabled": false` to hide it or `"confirmed": true` once verified.
 - **Delivery URLs (`deliveryPartners`):** Replace the placeholder Uber Eats, Glovo, and Bolt Food links with the restaurant's live store URLs and set `"isPlaceholderUrl": false`.
 
-### 3. Supplied Logos & Photography (`public/assets/` + `src/data/assets.json`)
-- Drop supplied logo files into `public/assets/brand/` (never redraw, recolor, or distort) and set `logos.nanaMain` / `logos.bbqByNana` in `src/data/assets.json`.
-- Drop dish, interior, BBQ, bar, and event photos into `public/assets/` and assign their `/assets/...` paths in `src/data/assets.json`.
+### 3. Supplied Logos, Media & Videos (`public/media/` + `media-manifest.json`)
+- **Untouched Originals:** All raw photos, videos, and `logo.jpg` backups live inside `media/_originals/` (excluded from Git and production builds).
+- **Organized Production Media (`public/media/`):**
+  - `public/media/brand/` — Favicons (`favicon-16x16.png`, `favicon-32x32.png`, `apple-touch-icon.png`, `android-chrome-192x192.png`, `android-chrome-512x512.png`, `maskable-icon-512x512.png`), cropped emblem (`nana-emblem.webp/.png`), wordmark (`nana-wordmark.webp/.png`), full lockup (`nana-logo-full.webp/.png`), and social share cards (`og-image.jpg`, `og-square.jpg`). Root `public/favicon.ico` and `public/site.webmanifest` are wired into `<head>`.
+  - `public/media/images/` — WebP + JPEG fallback + responsive 640w assets organized into `hero/`, `home/`, `menu/{breakfast,starters,swahili-mains,lunch-dinner,snacks}`, `bbq/`, `drinks/`, `events/`, `gallery/`, and `about/`.
+  - `public/media/videos/` & `public/media/video-stills/` — Compressed web MP4/WebM loops (stripped audio for ambient loops, lazy-loaded offscreen, poster fallback on `prefers-reduced-motion` and `Save-Data`) plus crisp extracted video stills.
+- **Swap in one line:** Update any slot path in `src/data/assets.json` (synced with `media-manifest.json`).
 
 ### 4. Gallery (`src/data/gallery.json`)
 - Add or reorder gallery entries and assign `imageId` keys matching `src/data/assets.json`.

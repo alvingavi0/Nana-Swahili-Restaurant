@@ -17,7 +17,7 @@ export function SiteFooter() {
         <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-4">
           {/* Brand */}
           <div className="space-y-4">
-            <BrandLogo tone="light" showTagline size="md" />
+            <BrandLogo tone="light" size="md" />
             <p className="text-sm leading-relaxed text-[#FAF5EB]/75">
               {siteConfig.brand.positioning}
             </p>

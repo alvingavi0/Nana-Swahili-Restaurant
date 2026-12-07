@@ -2,9 +2,10 @@ import React from "react";
 import Link from "next/link";
 import { Music, Users, Utensils, Sparkles, Calendar } from "lucide-react";
 import { buildPageMetadata } from "@/lib/seo";
-import { siteConfig } from "@/lib/site-config";
+import { siteConfig, assetsManifest } from "@/lib/site-config";
 import { SwahiliPattern } from "@/components/brand/SwahiliPattern";
 import { MediaSlot } from "@/components/ui/MediaSlot";
+import { SmartVideo } from "@/components/ui/SmartVideo";
 import { EnquiryForm } from "@/components/events/EnquiryForm";
 
 export const metadata = buildPageMetadata({
@@ -34,9 +35,16 @@ export default function EventsPage() {
               </p>
             </div>
             <div className="lg:col-span-5">
-              <MediaSlot
-                slotId="jazz-nights"
-                aspectClass="aspect-[16/10]"
+              <SmartVideo
+                mp4Src={assetsManifest.videos["vid-events-jazz"].mp4Src}
+                posterSrc={assetsManifest.videos["vid-events-jazz"].posterSrc}
+                posterBlurDataURL={assetsManifest.videos["vid-events-jazz"].posterBlurDataURL}
+                alt={assetsManifest.videos["vid-events-jazz"].alt}
+                title={assetsManifest.videos["vid-events-jazz"].title}
+                priorityPoster
+                ambientLoop={false}
+                controls
+                aspectClass="aspect-[4/3]"
                 sizes="(max-width: 1024px) 100vw, 42vw"
                 className="rounded-3xl border border-[#EAB32E]/35 shadow-xl"
               />
@@ -48,41 +56,50 @@ export default function EventsPage() {
       <section className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8 space-y-14">
         {/* Highlights */}
         <div className="grid gap-6 md:grid-cols-3">
-          <div className="rounded-3xl border border-[#DFD0BA] bg-white p-6 space-y-3 shadow-xs">
-            <Music className="h-7 w-7 text-[#B11723]" aria-hidden="true" />
-            <h2 className="font-display text-xl font-bold text-[#1A1415]">
-              Friday Jazz Nights
-            </h2>
-            <p className="text-sm text-[#58494C] leading-relaxed">
-              Every Friday from 6:30 PM. Smooth live jazz, Happy Hour cocktails for two, and full dinner service under the Westlands sky.
-            </p>
-            <Link
-              href="/reservations"
-              className="inline-flex items-center gap-1.5 text-sm font-bold text-[#B11723] hover:underline"
-            >
-              <Calendar className="h-4 w-4" aria-hidden="true" />
-              Book a Friday Table
-            </Link>
+          <div className="overflow-hidden rounded-3xl border border-[#DFD0BA] bg-white shadow-xs">
+            <MediaSlot slotId="jazz-cocktails-still" aspectClass="aspect-[16/10]" sizes="(max-width: 768px) 100vw, 33vw" />
+            <div className="p-6 space-y-3">
+              <Music className="h-6 w-6 text-[#B11723]" aria-hidden="true" />
+              <h2 className="font-display text-xl font-bold text-[#1A1415]">
+                Friday Jazz Nights
+              </h2>
+              <p className="text-sm text-[#58494C] leading-relaxed">
+                Every Friday from 6:30 PM. Smooth live jazz, Happy Hour cocktails for two, and full dinner service under the Westlands sky.
+              </p>
+              <Link
+                href="/reservations"
+                className="inline-flex items-center gap-1.5 text-sm font-bold text-[#B11723] hover:underline"
+              >
+                <Calendar className="h-4 w-4" aria-hidden="true" />
+                Book a Friday Table
+              </Link>
+            </div>
           </div>
 
-          <div className="rounded-3xl border border-[#DFD0BA] bg-white p-6 space-y-3 shadow-xs">
-            <Users className="h-7 w-7 text-[#B11723]" aria-hidden="true" />
-            <h2 className="font-display text-xl font-bold text-[#1A1415]">
-              Private Dining &amp; Celebrations
-            </h2>
-            <p className="text-sm text-[#58494C] leading-relaxed">
-              Dedicated group seating for birthdays, bridal showers, family reunions, and executive corporate dinners with 100% halal menus.
-            </p>
+          <div className="overflow-hidden rounded-3xl border border-[#DFD0BA] bg-white shadow-xs">
+            <MediaSlot slotId="corporate-dinner" aspectClass="aspect-[16/10]" sizes="(max-width: 768px) 100vw, 33vw" />
+            <div className="p-6 space-y-3">
+              <Users className="h-6 w-6 text-[#B11723]" aria-hidden="true" />
+              <h2 className="font-display text-xl font-bold text-[#1A1415]">
+                Private Dining &amp; Celebrations
+              </h2>
+              <p className="text-sm text-[#58494C] leading-relaxed">
+                Dedicated group seating for birthdays, bridal showers, family reunions, and executive corporate dinners with 100% halal menus.
+              </p>
+            </div>
           </div>
 
-          <div className="rounded-3xl border border-[#DFD0BA] bg-white p-6 space-y-3 shadow-xs">
-            <Utensils className="h-7 w-7 text-[#B11723]" aria-hidden="true" />
-            <h2 className="font-display text-xl font-bold text-[#1A1415]">
-              Group &amp; Sharing Platters
-            </h2>
-            <p className="text-sm text-[#58494C] leading-relaxed">
-              Curated tables featuring Beef &amp; Chicken Pilau, Coconut Curries, Biryani, Spiced Goat Ribs, Beef Skewers, Samosas, and Mahamri.
-            </p>
+          <div className="overflow-hidden rounded-3xl border border-[#DFD0BA] bg-white shadow-xs">
+            <MediaSlot slotId="corporate-buffet" aspectClass="aspect-[16/10]" sizes="(max-width: 768px) 100vw, 33vw" />
+            <div className="p-6 space-y-3">
+              <Utensils className="h-6 w-6 text-[#B11723]" aria-hidden="true" />
+              <h2 className="font-display text-xl font-bold text-[#1A1415]">
+                Group &amp; Sharing Platters
+              </h2>
+              <p className="text-sm text-[#58494C] leading-relaxed">
+                Curated tables featuring Beef &amp; Chicken Pilau, Coconut Curries, Biryani, Spiced Goat Ribs, Beef Skewers, Samosas, and Mahamri.
+              </p>
+            </div>
           </div>
         </div>
 

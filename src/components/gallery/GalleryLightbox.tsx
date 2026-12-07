@@ -1,8 +1,9 @@
 "use client";
 
 import React, { useEffect, useState } from "react";
-import { X, ChevronLeft, ChevronRight, Expand } from "lucide-react";
+import { X, ChevronLeft, ChevronRight, Expand, Play } from "lucide-react";
 import { MediaSlot } from "@/components/ui/MediaSlot";
+import { assetsManifest } from "@/lib/site-config";
 
 export interface GalleryItem {
   id: string;
@@ -11,6 +12,7 @@ export interface GalleryItem {
   category: string;
   aspect: string;
   imageId: string;
+  videoKey?: string;
 }
 
 const CATEGORIES = ["All", "Food", "Interior", "Outdoor", "Jazz Nights"] as const;
@@ -44,6 +46,11 @@ export function GalleryLightbox({ items }: { items: GalleryItem[] }) {
   }, [selectedIndex, visible.length]);
 
   const activeItem = selectedIndex !== null ? visible[selectedIndex] : null;
+  const videosMap = (assetsManifest.videos ?? {}) as Record<
+    string,
+    { mp4Src: string; webmSrc?: string | null; posterSrc: string; title: string }
+  >;
+  const activeVideo = activeItem?.videoKey ? videosMap[activeItem.videoKey] : null;
 
   return (
     <div className="space-y-8">
@@ -87,11 +94,19 @@ export function GalleryLightbox({ items }: { items: GalleryItem[] }) {
               onClick={() => setSelectedIndex(idx)}
               className="group relative block w-full break-inside-avoid overflow-hidden rounded-2xl border border-[#DFD0BA] bg-white text-left shadow-xs transition hover:shadow-md focus-visible:ring-2 focus-visible:ring-[#EAB32E]"
             >
-              <MediaSlot
-                slotId={item.imageId}
-                aspectClass={aspectClass}
-                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-              />
+              <div className="relative">
+                <MediaSlot
+                  slotId={item.imageId}
+                  aspectClass={aspectClass}
+                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                />
+                {item.videoKey && (
+                  <span className="absolute right-3 top-3 inline-flex items-center gap-1 rounded-full bg-black/75 px-2.5 py-1 text-[11px] font-bold text-[#EAB32E] border border-[#EAB32E]/40">
+                    <Play className="h-3 w-3 fill-current" aria-hidden="true" />
+                    Video
+                  </span>
+                )}
+              </div>
               <div className="p-4 flex items-start justify-between gap-3">
                 <div>
                   <span className="text-[11px] font-bold uppercase tracking-wider text-[#8A5A00]">
@@ -128,7 +143,7 @@ export function GalleryLightbox({ items }: { items: GalleryItem[] }) {
             <div className="flex items-center justify-between border-b border-white/10 px-5 py-3.5">
               <div>
                 <p className="text-xs font-bold uppercase tracking-widest text-[#EAB32E]">
-                  {activeItem.category} • {selectedIndex + 1} / {visible.length}
+                  {activeItem.category} &bull; {selectedIndex + 1} / {visible.length}
                 </p>
                 <h3 className="font-display text-lg font-bold">{activeItem.title}</h3>
               </div>
@@ -142,11 +157,30 @@ export function GalleryLightbox({ items }: { items: GalleryItem[] }) {
               </button>
             </div>
 
-            <MediaSlot
-              slotId={activeItem.imageId}
-              aspectClass="aspect-[16/10]"
-              sizes="(max-width: 768px) 100vw, 768px"
-            />
+            {activeVideo ? (
+              <div className="bg-black flex items-center justify-center max-h-[68vh]">
+                <video
+                  key={activeVideo.mp4Src}
+                  controls
+                  autoPlay
+                  playsInline
+                  poster={activeVideo.posterSrc}
+                  aria-label={activeItem.title}
+                  className="max-h-[68vh] w-auto object-contain"
+                >
+                  {activeVideo.webmSrc && (
+                    <source src={activeVideo.webmSrc} type="video/webm" />
+                  )}
+                  <source src={activeVideo.mp4Src} type="video/mp4" />
+                </video>
+              </div>
+            ) : (
+              <MediaSlot
+                slotId={activeItem.imageId}
+                aspectClass="aspect-[16/10]"
+                sizes="(max-width: 768px) 100vw, 768px"
+              />
+            )}
 
             <div className="flex items-center justify-between gap-4 px-5 py-4">
               <p className="text-sm text-[#FAF5EB]/85">{activeItem.caption}</p>
@@ -158,7 +192,7 @@ export function GalleryLightbox({ items }: { items: GalleryItem[] }) {
                       (selectedIndex - 1 + visible.length) % visible.length
                     )
                   }
-                  aria-label="Previous image"
+                  aria-label="Previous item"
                   className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/20 hover:bg-white/10"
                 >
                   <ChevronLeft className="h-5 w-5" aria-hidden="true" />
@@ -168,7 +202,7 @@ export function GalleryLightbox({ items }: { items: GalleryItem[] }) {
                   onClick={() =>
                     setSelectedIndex((selectedIndex + 1) % visible.length)
                   }
-                  aria-label="Next image"
+                  aria-label="Next item"
                   className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/20 hover:bg-white/10"
                 >
                   <ChevronRight className="h-5 w-5" aria-hidden="true" />

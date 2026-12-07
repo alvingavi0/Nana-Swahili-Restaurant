@@ -30,11 +30,20 @@ export function buildPageMetadata({
       siteName: `${siteConfig.brand.name} — ${siteConfig.brand.onlineBrand}`,
       locale: "en_KE",
       type: "website",
+      images: [
+        {
+          url: `${baseUrl}/media/brand/og-image.jpg`,
+          width: 1200,
+          height: 630,
+          alt: `${siteConfig.brand.name} — ${siteConfig.brand.tagline}`,
+        },
+      ],
     },
     twitter: {
       card: "summary_large_image",
       title,
       description,
+      images: [`${baseUrl}/media/brand/og-image.jpg`],
     },
   };
 }
@@ -53,6 +62,12 @@ export function buildRestaurantJsonLd() {
         alternateName: siteConfig.brand.onlineBrand,
         description: siteConfig.brand.positioning,
         url: baseUrl,
+        logo: `${baseUrl}/media/brand/nana-logo-full.png`,
+        image: [
+          `${baseUrl}/media/brand/og-image.jpg`,
+          `${baseUrl}/media/images/hero/nana-westlands-interior-wide.jpg`,
+          `${baseUrl}/media/images/menu/swahili-mains/beef-pilau-plated.jpg`,
+        ],
         telephone: siteConfig.contact.phone,
         servesCuisine: ["Swahili", "Kenyan Coastal", "BBQ", "Continental", "Seafood"],
         priceRange: "KES 1,000 - 2,000",
@@ -99,6 +114,7 @@ export function buildRestaurantJsonLd() {
         "@id": `${baseUrl}/events#friday-jazz`,
         name: siteConfig.events.fridayJazz.title,
         description: siteConfig.events.fridayJazz.summary,
+        image: `${baseUrl}/media/images/events/jazz-nights-friday.jpg`,
         eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
         eventStatus: "https://schema.org/EventScheduled",
         eventSchedule: {

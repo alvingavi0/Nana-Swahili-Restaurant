@@ -20,10 +20,18 @@ const NAV_LINKS = [
 export function SiteHeader() {
   const pathname = usePathname();
   const [mobileOpen, setMobileOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
 
   useEffect(() => {
     setMobileOpen(false);
   }, [pathname]);
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 48);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
 
   useEffect(() => {
     if (!mobileOpen) return;
@@ -43,8 +51,12 @@ export function SiteHeader() {
         Skip to main content
       </a>
 
-      <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-4 sm:h-20 sm:px-6 lg:px-8">
-        <BrandLogo tone="light" size="sm" />
+      <div
+        className={`mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 transition-all sm:px-6 lg:px-8 ${
+          scrolled ? "h-16" : "h-16 sm:h-20"
+        }`}
+      >
+        <BrandLogo tone="light" size="sm" compact={scrolled} />
 
         <nav aria-label="Primary navigation" className="hidden lg:flex items-center gap-1">
           {NAV_LINKS.map((link) => {

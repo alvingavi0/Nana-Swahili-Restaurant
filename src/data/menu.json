@@ -36,7 +36,9 @@
       "category": "Breakfast",
       "subcategory": "Hearty Plates",
       "price": 900,
-      "tags": ["halal"]
+      "tags": [
+        "halal"
+      ]
     },
     {
       "id": "brk-swahili-breakfast",
@@ -46,7 +48,10 @@
       "category": "Breakfast",
       "subcategory": "Hearty Plates",
       "price": 650,
-      "tags": ["V", "signature"]
+      "tags": [
+        "V",
+        "signature"
+      ]
     },
     {
       "id": "brk-african-breakfast",
@@ -56,7 +61,10 @@
       "category": "Breakfast",
       "subcategory": "Hearty Plates",
       "price": 500,
-      "tags": ["V", "VG"]
+      "tags": [
+        "V",
+        "VG"
+      ]
     },
     {
       "id": "brk-granola",
@@ -66,7 +74,9 @@
       "category": "Breakfast",
       "subcategory": "Healthy Kick",
       "price": 650,
-      "tags": ["V"]
+      "tags": [
+        "V"
+      ]
     },
     {
       "id": "brk-avo-toast",
@@ -76,7 +86,9 @@
       "category": "Breakfast",
       "subcategory": "Healthy Kick",
       "price": 700,
-      "tags": ["V"]
+      "tags": [
+        "V"
+      ]
     },
     {
       "id": "brk-fruit-salad",
@@ -86,7 +98,10 @@
       "category": "Breakfast",
       "subcategory": "Healthy Kick",
       "price": 500,
-      "tags": ["V", "VG"],
+      "tags": [
+        "V",
+        "VG"
+      ],
       "needsReview": true,
       "reviewNote": "KES 500 on Breakfast & Salads vs KES 400 on Dessert."
     },
@@ -98,7 +113,9 @@
       "category": "Breakfast",
       "subcategory": "Healthy Kick",
       "price": 400,
-      "tags": ["V"]
+      "tags": [
+        "V"
+      ]
     },
     {
       "id": "brk-spanish-omelette",
@@ -108,7 +125,9 @@
       "category": "Breakfast",
       "subcategory": "Eggs",
       "price": 250,
-      "tags": ["V"]
+      "tags": [
+        "V"
+      ]
     },
     {
       "id": "brk-plain-omelette",
@@ -118,7 +137,9 @@
       "category": "Breakfast",
       "subcategory": "Eggs",
       "price": 200,
-      "tags": ["V"]
+      "tags": [
+        "V"
+      ]
     },
     {
       "id": "brk-boiled-eggs",
@@ -128,7 +149,9 @@
       "category": "Breakfast",
       "subcategory": "Eggs",
       "price": 200,
-      "tags": ["V"]
+      "tags": [
+        "V"
+      ]
     },
     {
       "id": "brk-poached-eggs",
@@ -138,7 +161,9 @@
       "category": "Breakfast",
       "subcategory": "Eggs",
       "price": 200,
-      "tags": ["V"]
+      "tags": [
+        "V"
+      ]
     },
     {
       "id": "brk-fried-eggs",
@@ -148,7 +173,9 @@
       "category": "Breakfast",
       "subcategory": "Eggs",
       "price": 200,
-      "tags": ["V"]
+      "tags": [
+        "V"
+      ]
     },
     {
       "id": "brk-sunny-side-up",
@@ -158,7 +185,9 @@
       "category": "Breakfast",
       "subcategory": "Eggs",
       "price": 200,
-      "tags": ["V"]
+      "tags": [
+        "V"
+      ]
     },
     {
       "id": "brk-pancakes",
@@ -168,7 +197,9 @@
       "category": "Breakfast",
       "subcategory": "Sweet & Savory",
       "price": 450,
-      "tags": ["V"]
+      "tags": [
+        "V"
+      ]
     },
     {
       "id": "brk-sweet-crepes",
@@ -178,7 +209,9 @@
       "category": "Breakfast",
       "subcategory": "Sweet & Savory",
       "price": 450,
-      "tags": ["V"]
+      "tags": [
+        "V"
+      ]
     },
     {
       "id": "brk-french-toast",
@@ -188,7 +221,9 @@
       "category": "Breakfast",
       "subcategory": "Sweet & Savory",
       "price": 450,
-      "tags": ["V"]
+      "tags": [
+        "V"
+      ]
     },
     {
       "id": "brk-arrow-root",
@@ -198,7 +233,10 @@
       "category": "Breakfast",
       "subcategory": "Traditional Treats",
       "price": 350,
-      "tags": ["V", "VG"]
+      "tags": [
+        "V",
+        "VG"
+      ]
     },
     {
       "id": "brk-sweet-potato",
@@ -208,7 +246,10 @@
       "category": "Breakfast",
       "subcategory": "Traditional Treats",
       "price": 350,
-      "tags": ["V", "VG"]
+      "tags": [
+        "V",
+        "VG"
+      ]
     },
     {
       "id": "brk-wimbi-porridge",
@@ -218,7 +259,10 @@
       "category": "Breakfast",
       "subcategory": "Traditional Treats",
       "price": 250,
-      "tags": ["V", "VG"]
+      "tags": [
+        "V",
+        "VG"
+      ]
     },
     {
       "id": "brk-oats-porridge",
@@ -228,7 +272,9 @@
       "category": "Breakfast",
       "subcategory": "Traditional Treats",
       "price": 300,
-      "tags": ["V"]
+      "tags": [
+        "V"
+      ]
     },
     {
       "id": "brk-black-tea",
@@ -238,7 +284,10 @@
       "category": "Breakfast",
       "subcategory": "Tea & Coffee",
       "price": 150,
-      "tags": ["V", "VG"]
+      "tags": [
+        "V",
+        "VG"
+      ]
     },
     {
       "id": "brk-kenyan-tea",
@@ -248,7 +297,9 @@
       "category": "Breakfast",
       "subcategory": "Tea & Coffee",
       "price": 200,
-      "tags": ["V"]
+      "tags": [
+        "V"
+      ]
     },
     {
       "id": "brk-masala-tea",
@@ -258,7 +309,9 @@
       "category": "Breakfast",
       "subcategory": "Tea & Coffee",
       "price": 200,
-      "tags": ["V"]
+      "tags": [
+        "V"
+      ]
     },
     {
       "id": "brk-dawa-tea",
@@ -268,7 +321,9 @@
       "category": "Breakfast",
       "subcategory": "Tea & Coffee",
       "price": 200,
-      "tags": ["V"]
+      "tags": [
+        "V"
+      ]
     },
     {
       "id": "brk-flat-white",
@@ -278,7 +333,9 @@
       "category": "Breakfast",
       "subcategory": "Tea & Coffee",
       "price": 200,
-      "tags": ["V"]
+      "tags": [
+        "V"
+      ]
     },
     {
       "id": "brk-caffe-mocha",
@@ -288,7 +345,9 @@
       "category": "Breakfast",
       "subcategory": "Tea & Coffee",
       "price": 250,
-      "tags": ["V"]
+      "tags": [
+        "V"
+      ]
     },
     {
       "id": "brk-latte-macchiato",
@@ -298,7 +357,9 @@
       "category": "Breakfast",
       "subcategory": "Tea & Coffee",
       "price": 250,
-      "tags": ["V"]
+      "tags": [
+        "V"
+      ]
     },
     {
       "id": "brk-caramel-macchiato",
@@ -308,7 +369,9 @@
       "category": "Breakfast",
       "subcategory": "Tea & Coffee",
       "price": 300,
-      "tags": ["V"]
+      "tags": [
+        "V"
+      ]
     },
     {
       "id": "brk-caffe-americano",
@@ -318,7 +381,10 @@
       "category": "Breakfast",
       "subcategory": "Tea & Coffee",
       "price": 250,
-      "tags": ["V", "VG"]
+      "tags": [
+        "V",
+        "VG"
+      ]
     },
     {
       "id": "brk-vanilla-latte",
@@ -328,7 +394,9 @@
       "category": "Breakfast",
       "subcategory": "Tea & Coffee",
       "price": 250,
-      "tags": ["V"]
+      "tags": [
+        "V"
+      ]
     },
     {
       "id": "brk-milk",
@@ -338,7 +406,9 @@
       "category": "Breakfast",
       "subcategory": "Tea & Coffee",
       "price": 150,
-      "tags": ["V"]
+      "tags": [
+        "V"
+      ]
     },
     {
       "id": "brk-hot-chocolate",
@@ -348,7 +418,9 @@
       "category": "Breakfast",
       "subcategory": "Tea & Coffee",
       "price": 250,
-      "tags": ["V"]
+      "tags": [
+        "V"
+      ]
     },
     {
       "id": "brk-extra-mahamri",
@@ -358,7 +430,10 @@
       "category": "Breakfast",
       "subcategory": "Extras",
       "price": 150,
-      "tags": ["V", "VG"]
+      "tags": [
+        "V",
+        "VG"
+      ]
     },
     {
       "id": "brk-extra-kaimati",
@@ -368,7 +443,10 @@
       "category": "Breakfast",
       "subcategory": "Extras",
       "price": 150,
-      "tags": ["V", "VG"]
+      "tags": [
+        "V",
+        "VG"
+      ]
     },
     {
       "id": "brk-extra-toast",
@@ -378,7 +456,10 @@
       "category": "Breakfast",
       "subcategory": "Extras",
       "price": 100,
-      "tags": ["V", "VG"]
+      "tags": [
+        "V",
+        "VG"
+      ]
     },
     {
       "id": "brk-extra-sausages",
@@ -388,9 +469,10 @@
       "category": "Breakfast",
       "subcategory": "Extras",
       "price": 180,
-      "tags": ["halal"]
+      "tags": [
+        "halal"
+      ]
     },
-
     {
       "id": "str-tomato-soup",
       "name": "Sun-Dried Tomato Soup",
@@ -399,7 +481,10 @@
       "category": "Starters & Salads",
       "subcategory": "Starters",
       "price": 400,
-      "tags": ["V", "VG"]
+      "tags": [
+        "V",
+        "VG"
+      ]
     },
     {
       "id": "str-butternut-soup",
@@ -409,7 +494,10 @@
       "category": "Starters & Salads",
       "subcategory": "Starters",
       "price": 400,
-      "tags": ["V", "VG"]
+      "tags": [
+        "V",
+        "VG"
+      ]
     },
     {
       "id": "str-fish-fingers",
@@ -419,7 +507,11 @@
       "category": "Starters & Salads",
       "subcategory": "Starters",
       "price": 750,
-      "tags": ["seafood", "halal"]
+      "tags": [
+        "seafood",
+        "halal"
+      ],
+      "imageId": "dish-croquettes"
     },
     {
       "id": "str-chicken-lollipop",
@@ -429,7 +521,9 @@
       "category": "Starters & Salads",
       "subcategory": "Starters",
       "price": 400,
-      "tags": ["halal"]
+      "tags": [
+        "halal"
+      ]
     },
     {
       "id": "str-mini-samosas",
@@ -439,7 +533,9 @@
       "category": "Starters & Salads",
       "subcategory": "Starters",
       "price": 200,
-      "tags": ["halal"]
+      "tags": [
+        "halal"
+      ]
     },
     {
       "id": "str-spring-rolls",
@@ -449,7 +545,9 @@
       "category": "Starters & Salads",
       "subcategory": "Starters",
       "price": 400,
-      "tags": ["halal"]
+      "tags": [
+        "halal"
+      ]
     },
     {
       "id": "str-mbaazi-mahamri",
@@ -459,7 +557,11 @@
       "category": "Starters & Salads",
       "subcategory": "Starters",
       "price": 400,
-      "tags": ["V", "VG", "signature"]
+      "tags": [
+        "V",
+        "VG",
+        "signature"
+      ]
     },
     {
       "id": "sal-chicken-caesar",
@@ -469,7 +571,9 @@
       "category": "Starters & Salads",
       "subcategory": "Salads",
       "price": 850,
-      "tags": ["halal"]
+      "tags": [
+        "halal"
+      ]
     },
     {
       "id": "sal-garden",
@@ -479,7 +583,10 @@
       "category": "Starters & Salads",
       "subcategory": "Salads",
       "price": 850,
-      "tags": ["V", "VG"]
+      "tags": [
+        "V",
+        "VG"
+      ]
     },
     {
       "id": "sal-greek",
@@ -489,7 +596,9 @@
       "category": "Starters & Salads",
       "subcategory": "Salads",
       "price": 850,
-      "tags": ["V"]
+      "tags": [
+        "V"
+      ]
     },
     {
       "id": "sal-fruit",
@@ -499,7 +608,10 @@
       "category": "Starters & Salads",
       "subcategory": "Salads",
       "price": 500,
-      "tags": ["V", "VG"],
+      "tags": [
+        "V",
+        "VG"
+      ],
       "needsReview": true,
       "reviewNote": "KES 500 on Breakfast & Salads vs KES 400 on Dessert."
     },
@@ -511,9 +623,10 @@
       "category": "Starters & Salads",
       "subcategory": "Salads",
       "price": 650,
-      "tags": ["V"]
+      "tags": [
+        "V"
+      ]
     },
-
     {
       "id": "swa-chicken-pilau",
       "name": "Chicken Pilau",
@@ -522,8 +635,10 @@
       "category": "Swahili Mains",
       "subcategory": "Pilau & Biryani",
       "price": 900,
-      "tags": ["halal", "signature"],
-      "imageId": "dish-pilau"
+      "tags": [
+        "halal",
+        "signature"
+      ]
     },
     {
       "id": "swa-beef-pilau",
@@ -533,7 +648,10 @@
       "category": "Swahili Mains",
       "subcategory": "Pilau & Biryani",
       "price": 900,
-      "tags": ["halal", "signature"],
+      "tags": [
+        "halal",
+        "signature"
+      ],
       "imageId": "dish-pilau"
     },
     {
@@ -544,11 +662,19 @@
       "category": "Swahili Mains",
       "subcategory": "Coastal Curries",
       "variants": [
-        { "label": "With Coconut Rice", "price": 900 },
-        { "label": "With 2 Chapatis (white, brown or carrot)", "price": 850 }
+        {
+          "label": "With Coconut Rice",
+          "price": 900
+        },
+        {
+          "label": "With 2 Chapatis (white, brown or carrot)",
+          "price": 850
+        }
       ],
-      "tags": ["halal", "signature"],
-      "imageId": "dish-curry"
+      "tags": [
+        "halal",
+        "signature"
+      ]
     },
     {
       "id": "swa-coconut-beef-curry",
@@ -558,11 +684,19 @@
       "category": "Swahili Mains",
       "subcategory": "Coastal Curries",
       "variants": [
-        { "label": "With Coconut Rice", "price": 900 },
-        { "label": "With 2 Chapatis", "price": 850 }
+        {
+          "label": "With Coconut Rice",
+          "price": 900
+        },
+        {
+          "label": "With 2 Chapatis",
+          "price": 850
+        }
       ],
-      "tags": ["halal", "signature"],
-      "imageId": "dish-curry"
+      "tags": [
+        "halal",
+        "signature"
+      ]
     },
     {
       "id": "swa-maharagwe-ya-nazi",
@@ -572,11 +706,20 @@
       "category": "Swahili Mains",
       "subcategory": "Coastal Curries",
       "variants": [
-        { "label": "With 2 Chapatis", "price": 500 },
-        { "label": "With Coconut Rice", "price": 650 }
+        {
+          "label": "With 2 Chapatis",
+          "price": 500
+        },
+        {
+          "label": "With Coconut Rice",
+          "price": 650
+        }
       ],
-      "tags": ["V", "VG", "signature"],
-      "imageId": "dish-maharagwe"
+      "tags": [
+        "V",
+        "VG",
+        "signature"
+      ]
     },
     {
       "id": "swa-chicken-biryani",
@@ -586,7 +729,10 @@
       "category": "Swahili Mains",
       "subcategory": "Pilau & Biryani",
       "price": 950,
-      "tags": ["halal", "signature"],
+      "tags": [
+        "halal",
+        "signature"
+      ],
       "imageId": "dish-biryani"
     },
     {
@@ -597,8 +743,10 @@
       "category": "Swahili Mains",
       "subcategory": "Pilau & Biryani",
       "price": 1000,
-      "tags": ["halal", "signature"],
-      "imageId": "dish-biryani"
+      "tags": [
+        "halal",
+        "signature"
+      ]
     },
     {
       "id": "swa-veggie-biryani",
@@ -608,8 +756,10 @@
       "category": "Swahili Mains",
       "subcategory": "Pilau & Biryani",
       "price": 700,
-      "tags": ["V", "signature"],
-      "imageId": "dish-biryani"
+      "tags": [
+        "V",
+        "signature"
+      ]
     },
     {
       "id": "swa-chicken-tikka",
@@ -619,7 +769,9 @@
       "category": "Swahili Mains",
       "subcategory": "Swahili Grills & Fries",
       "price": 800,
-      "tags": ["halal"]
+      "tags": [
+        "halal"
+      ]
     },
     {
       "id": "swa-mbuzi-dry-fry",
@@ -629,7 +781,9 @@
       "category": "Swahili Mains",
       "subcategory": "Swahili Grills & Fries",
       "price": 800,
-      "tags": ["halal"]
+      "tags": [
+        "halal"
+      ]
     },
     {
       "id": "swa-mbuzi-wet-fry",
@@ -639,9 +793,10 @@
       "category": "Swahili Mains",
       "subcategory": "Swahili Grills & Fries",
       "price": 800,
-      "tags": ["halal"]
+      "tags": [
+        "halal"
+      ]
     },
-
     {
       "id": "ld-tbone",
       "name": "T-Bone Steak",
@@ -650,8 +805,10 @@
       "category": "Lunch & Dinner",
       "subcategory": "Steaks",
       "price": 1700,
-      "tags": ["halal", "signature"],
-      "imageId": "bbq-tbone"
+      "tags": [
+        "halal",
+        "signature"
+      ]
     },
     {
       "id": "ld-fillet",
@@ -661,7 +818,9 @@
       "category": "Lunch & Dinner",
       "subcategory": "Steaks",
       "price": 1400,
-      "tags": ["halal"]
+      "tags": [
+        "halal"
+      ]
     },
     {
       "id": "ld-sirloin",
@@ -671,7 +830,9 @@
       "category": "Lunch & Dinner",
       "subcategory": "Steaks",
       "price": 1400,
-      "tags": ["halal"]
+      "tags": [
+        "halal"
+      ]
     },
     {
       "id": "ld-ribeye",
@@ -681,7 +842,9 @@
       "category": "Lunch & Dinner",
       "subcategory": "Steaks",
       "price": 1600,
-      "tags": ["halal"]
+      "tags": [
+        "halal"
+      ]
     },
     {
       "id": "ld-chicken-breast",
@@ -691,7 +854,9 @@
       "category": "Lunch & Dinner",
       "subcategory": "Steaks",
       "price": 1300,
-      "tags": ["halal"]
+      "tags": [
+        "halal"
+      ]
     },
     {
       "id": "ld-tilapia-coconut",
@@ -701,7 +866,11 @@
       "category": "Lunch & Dinner",
       "subcategory": "Fish",
       "price": 850,
-      "tags": ["seafood", "halal", "signature"],
+      "tags": [
+        "seafood",
+        "halal",
+        "signature"
+      ],
       "imageId": "dish-tilapia"
     },
     {
@@ -712,8 +881,12 @@
       "category": "Lunch & Dinner",
       "subcategory": "Fish",
       "price": 850,
-      "tags": ["seafood", "halal", "signature"],
-      "imageId": "dish-tilapia"
+      "tags": [
+        "seafood",
+        "halal",
+        "signature"
+      ],
+      "imageId": "dish-tilapia-tomato"
     },
     {
       "id": "ld-tilapia-fried",
@@ -723,8 +896,12 @@
       "category": "Lunch & Dinner",
       "subcategory": "Fish",
       "price": 850,
-      "tags": ["seafood", "halal", "signature"],
-      "imageId": "dish-tilapia"
+      "tags": [
+        "seafood",
+        "halal",
+        "signature"
+      ],
+      "imageId": "dish-tilapia-fried"
     },
     {
       "id": "ld-snapper-curry",
@@ -734,7 +911,11 @@
       "category": "Lunch & Dinner",
       "subcategory": "Fish",
       "price": 1300,
-      "tags": ["seafood", "halal", "signature"]
+      "tags": [
+        "seafood",
+        "halal",
+        "signature"
+      ]
     },
     {
       "id": "ld-fish-fingers-fries",
@@ -744,7 +925,10 @@
       "category": "Lunch & Dinner",
       "subcategory": "Fish",
       "price": 1000,
-      "tags": ["seafood", "halal"],
+      "tags": [
+        "seafood",
+        "halal"
+      ],
       "needsReview": true,
       "reviewNote": "Main menu lists KES 1,000 ('Fish Fingers with Fries') vs BBQ menu KES 950 ('Fish Fingers and Chips')."
     },
@@ -756,7 +940,9 @@
       "category": "Lunch & Dinner",
       "subcategory": "Pastas",
       "price": 950,
-      "tags": ["V"]
+      "tags": [
+        "V"
+      ]
     },
     {
       "id": "ld-spaghetti-bolognese",
@@ -766,7 +952,9 @@
       "category": "Lunch & Dinner",
       "subcategory": "Pastas",
       "price": 900,
-      "tags": ["halal"]
+      "tags": [
+        "halal"
+      ]
     },
     {
       "id": "ld-penne-arrabbiata",
@@ -776,7 +964,10 @@
       "category": "Lunch & Dinner",
       "subcategory": "Pastas",
       "price": 900,
-      "tags": ["V", "S"]
+      "tags": [
+        "V",
+        "S"
+      ]
     },
     {
       "id": "ld-fusilli-ricotta",
@@ -786,7 +977,9 @@
       "category": "Lunch & Dinner",
       "subcategory": "Pastas",
       "price": 900,
-      "tags": ["V"]
+      "tags": [
+        "V"
+      ]
     },
     {
       "id": "ld-bbq-wings",
@@ -796,10 +989,18 @@
       "category": "Lunch & Dinner",
       "subcategory": "Wings",
       "variants": [
-        { "label": "6 pcs", "price": 750 },
-        { "label": "12 pcs", "price": 1400 }
+        {
+          "label": "6 pcs",
+          "price": 750
+        },
+        {
+          "label": "12 pcs",
+          "price": 1400
+        }
       ],
-      "tags": ["halal"]
+      "tags": [
+        "halal"
+      ]
     },
     {
       "id": "ld-buffalo-wings",
@@ -809,10 +1010,19 @@
       "category": "Lunch & Dinner",
       "subcategory": "Wings",
       "variants": [
-        { "label": "6 pcs", "price": 750 },
-        { "label": "12 pcs", "price": 1400 }
+        {
+          "label": "6 pcs",
+          "price": 750
+        },
+        {
+          "label": "12 pcs",
+          "price": 1400
+        }
       ],
-      "tags": ["halal", "S"]
+      "tags": [
+        "halal",
+        "S"
+      ]
     },
     {
       "id": "ld-dessert-fruit-salad",
@@ -822,7 +1032,10 @@
       "category": "Lunch & Dinner",
       "subcategory": "Dessert",
       "price": 400,
-      "tags": ["V", "VG"],
+      "tags": [
+        "V",
+        "VG"
+      ],
       "needsReview": true,
       "reviewNote": "KES 400 under Dessert vs KES 500 under Breakfast & Salads."
     },
@@ -834,7 +1047,9 @@
       "category": "Lunch & Dinner",
       "subcategory": "Dessert",
       "price": 500,
-      "tags": ["V"]
+      "tags": [
+        "V"
+      ]
     },
     {
       "id": "ld-fruit-salad-ice-cream",
@@ -844,7 +1059,9 @@
       "category": "Lunch & Dinner",
       "subcategory": "Dessert",
       "price": 650,
-      "tags": ["V"]
+      "tags": [
+        "V"
+      ]
     },
     {
       "id": "ld-side-kachumbari",
@@ -854,7 +1071,10 @@
       "category": "Lunch & Dinner",
       "subcategory": "Sides",
       "price": 140,
-      "tags": ["V", "VG"]
+      "tags": [
+        "V",
+        "VG"
+      ]
     },
     {
       "id": "ld-side-guacamole",
@@ -864,7 +1084,10 @@
       "category": "Lunch & Dinner",
       "subcategory": "Sides",
       "price": 200,
-      "tags": ["V", "VG"]
+      "tags": [
+        "V",
+        "VG"
+      ]
     },
     {
       "id": "ld-side-creamed-spinach",
@@ -874,7 +1097,9 @@
       "category": "Lunch & Dinner",
       "subcategory": "Sides",
       "price": 200,
-      "tags": ["V"]
+      "tags": [
+        "V"
+      ]
     },
     {
       "id": "ld-side-fried-rice",
@@ -884,9 +1109,10 @@
       "category": "Lunch & Dinner",
       "subcategory": "Sides",
       "price": 300,
-      "tags": ["V"]
+      "tags": [
+        "V"
+      ]
     },
-
     {
       "id": "snk-plain-fries",
       "name": "Plain Fries",
@@ -895,7 +1121,10 @@
       "category": "Snacks",
       "subcategory": "Swahili & Street Bites",
       "price": 300,
-      "tags": ["V", "VG"]
+      "tags": [
+        "V",
+        "VG"
+      ]
     },
     {
       "id": "snk-chips-masala",
@@ -905,7 +1134,11 @@
       "category": "Snacks",
       "subcategory": "Swahili & Street Bites",
       "price": 400,
-      "tags": ["V", "VG", "S"]
+      "tags": [
+        "V",
+        "VG",
+        "S"
+      ]
     },
     {
       "id": "snk-bhajia",
@@ -915,7 +1148,10 @@
       "category": "Snacks",
       "subcategory": "Swahili & Street Bites",
       "price": 400,
-      "tags": ["V", "VG"]
+      "tags": [
+        "V",
+        "VG"
+      ]
     },
     {
       "id": "snk-viazi-karai",
@@ -925,7 +1161,11 @@
       "category": "Snacks",
       "subcategory": "Swahili & Street Bites",
       "price": 400,
-      "tags": ["V", "VG", "signature"]
+      "tags": [
+        "V",
+        "VG",
+        "signature"
+      ]
     },
     {
       "id": "snk-beef-samosa",
@@ -935,7 +1175,9 @@
       "category": "Snacks",
       "subcategory": "Savory Pastries & Grills",
       "price": 180,
-      "tags": ["halal"]
+      "tags": [
+        "halal"
+      ]
     },
     {
       "id": "snk-ndengu-samosas",
@@ -945,7 +1187,10 @@
       "category": "Snacks",
       "subcategory": "Savory Pastries & Grills",
       "price": 180,
-      "tags": ["V", "VG"]
+      "tags": [
+        "V",
+        "VG"
+      ]
     },
     {
       "id": "snk-kebabs",
@@ -955,7 +1200,9 @@
       "category": "Snacks",
       "subcategory": "Savory Pastries & Grills",
       "price": 700,
-      "tags": ["halal"]
+      "tags": [
+        "halal"
+      ]
     },
     {
       "id": "snk-mahamris",
@@ -965,10 +1212,19 @@
       "category": "Snacks",
       "subcategory": "Coastal Bakes & Chapatis",
       "variants": [
-        { "label": "5 pcs", "price": 250 },
-        { "label": "10 pcs", "price": 400 }
+        {
+          "label": "5 pcs",
+          "price": 250
+        },
+        {
+          "label": "10 pcs",
+          "price": 400
+        }
       ],
-      "tags": ["V", "VG"]
+      "tags": [
+        "V",
+        "VG"
+      ]
     },
     {
       "id": "snk-kaimati",
@@ -978,10 +1234,19 @@
       "category": "Snacks",
       "subcategory": "Coastal Bakes & Chapatis",
       "variants": [
-        { "label": "5 pcs", "price": 250 },
-        { "label": "10 pcs", "price": 400 }
+        {
+          "label": "5 pcs",
+          "price": 250
+        },
+        {
+          "label": "10 pcs",
+          "price": 400
+        }
       ],
-      "tags": ["V", "VG"]
+      "tags": [
+        "V",
+        "VG"
+      ]
     },
     {
       "id": "snk-sugar-kaimati",
@@ -991,10 +1256,19 @@
       "category": "Snacks",
       "subcategory": "Coastal Bakes & Chapatis",
       "variants": [
-        { "label": "5 pcs", "price": 300 },
-        { "label": "10 pcs", "price": 450 }
+        {
+          "label": "5 pcs",
+          "price": 300
+        },
+        {
+          "label": "10 pcs",
+          "price": 450
+        }
       ],
-      "tags": ["V", "VG"]
+      "tags": [
+        "V",
+        "VG"
+      ]
     },
     {
       "id": "snk-carrot-chapati",
@@ -1004,7 +1278,11 @@
       "category": "Snacks",
       "subcategory": "Coastal Bakes & Chapatis",
       "price": 90,
-      "tags": ["V", "VG"]
+      "tags": [
+        "V",
+        "VG"
+      ],
+      "imageId": "dish-chapatis"
     },
     {
       "id": "snk-white-brown-chapati",
@@ -1014,7 +1292,10 @@
       "category": "Snacks",
       "subcategory": "Coastal Bakes & Chapatis",
       "price": 90,
-      "tags": ["V", "VG"]
+      "tags": [
+        "V",
+        "VG"
+      ]
     },
     {
       "id": "snk-beef-sausages",
@@ -1024,7 +1305,9 @@
       "category": "Snacks",
       "subcategory": "Savory Pastries & Grills",
       "price": 180,
-      "tags": ["halal"]
+      "tags": [
+        "halal"
+      ]
     },
     {
       "id": "snk-chicken-sausages",
@@ -1034,7 +1317,9 @@
       "category": "Snacks",
       "subcategory": "Savory Pastries & Grills",
       "price": 180,
-      "tags": ["halal"]
+      "tags": [
+        "halal"
+      ]
     },
     {
       "id": "snk-mbaazi-mahamri-10",
@@ -1044,9 +1329,12 @@
       "category": "Snacks",
       "subcategory": "Coastal Bakes & Chapatis",
       "price": 600,
-      "tags": ["V", "VG", "signature"]
+      "tags": [
+        "V",
+        "VG",
+        "signature"
+      ]
     },
-
     {
       "id": "soft-shake-vanilla",
       "name": "Vanilla Milkshake",
@@ -1055,7 +1343,9 @@
       "category": "Shakes, Juices & Softs",
       "subcategory": "Shakes",
       "price": 550,
-      "tags": ["V"]
+      "tags": [
+        "V"
+      ]
     },
     {
       "id": "soft-shake-blueberry",
@@ -1065,7 +1355,9 @@
       "category": "Shakes, Juices & Softs",
       "subcategory": "Shakes",
       "price": 600,
-      "tags": ["V"]
+      "tags": [
+        "V"
+      ]
     },
     {
       "id": "soft-shake-strawberry",
@@ -1075,7 +1367,9 @@
       "category": "Shakes, Juices & Softs",
       "subcategory": "Shakes",
       "price": 600,
-      "tags": ["V"]
+      "tags": [
+        "V"
+      ]
     },
     {
       "id": "soft-shake-chocolate",
@@ -1085,7 +1379,9 @@
       "category": "Shakes, Juices & Softs",
       "subcategory": "Shakes",
       "price": 600,
-      "tags": ["V"]
+      "tags": [
+        "V"
+      ]
     },
     {
       "id": "soft-shake-oreo",
@@ -1095,7 +1391,9 @@
       "category": "Shakes, Juices & Softs",
       "subcategory": "Shakes",
       "price": 700,
-      "tags": ["V"]
+      "tags": [
+        "V"
+      ]
     },
     {
       "id": "soft-shake-caramel",
@@ -1105,7 +1403,9 @@
       "category": "Shakes, Juices & Softs",
       "subcategory": "Shakes",
       "price": 650,
-      "tags": ["V"]
+      "tags": [
+        "V"
+      ]
     },
     {
       "id": "soft-juice-mango",
@@ -1115,7 +1415,10 @@
       "category": "Shakes, Juices & Softs",
       "subcategory": "Fresh Juices",
       "price": 400,
-      "tags": ["V", "VG"]
+      "tags": [
+        "V",
+        "VG"
+      ]
     },
     {
       "id": "soft-juice-passion",
@@ -1125,7 +1428,10 @@
       "category": "Shakes, Juices & Softs",
       "subcategory": "Fresh Juices",
       "price": 400,
-      "tags": ["V", "VG"]
+      "tags": [
+        "V",
+        "VG"
+      ]
     },
     {
       "id": "soft-juice-pineapple",
@@ -1135,7 +1441,10 @@
       "category": "Shakes, Juices & Softs",
       "subcategory": "Fresh Juices",
       "price": 400,
-      "tags": ["V", "VG"]
+      "tags": [
+        "V",
+        "VG"
+      ]
     },
     {
       "id": "soft-juice-minty-pineapple",
@@ -1145,7 +1454,10 @@
       "category": "Shakes, Juices & Softs",
       "subcategory": "Fresh Juices",
       "price": 400,
-      "tags": ["V", "VG"]
+      "tags": [
+        "V",
+        "VG"
+      ]
     },
     {
       "id": "soft-juice-watermelon",
@@ -1155,7 +1467,10 @@
       "category": "Shakes, Juices & Softs",
       "subcategory": "Fresh Juices",
       "price": 400,
-      "tags": ["V", "VG"]
+      "tags": [
+        "V",
+        "VG"
+      ]
     },
     {
       "id": "soft-juice-tamarind",
@@ -1165,7 +1480,11 @@
       "category": "Shakes, Juices & Softs",
       "subcategory": "Fresh Juices",
       "price": 400,
-      "tags": ["V", "VG", "signature"]
+      "tags": [
+        "V",
+        "VG",
+        "signature"
+      ]
     },
     {
       "id": "soft-juice-orange",
@@ -1175,7 +1494,10 @@
       "category": "Shakes, Juices & Softs",
       "subcategory": "Fresh Juices",
       "price": 500,
-      "tags": ["V", "VG"],
+      "tags": [
+        "V",
+        "VG"
+      ],
       "needsReview": true,
       "reviewNote": "Main menu lists KES 500 vs BBQ menu KES 400."
     },
@@ -1187,7 +1509,9 @@
       "category": "Shakes, Juices & Softs",
       "subcategory": "Yoghurt Smoothies",
       "price": 600,
-      "tags": ["V"]
+      "tags": [
+        "V"
+      ]
     },
     {
       "id": "soft-smoothie-strawberry",
@@ -1197,7 +1521,9 @@
       "category": "Shakes, Juices & Softs",
       "subcategory": "Yoghurt Smoothies",
       "price": 600,
-      "tags": ["V"],
+      "tags": [
+        "V"
+      ],
       "needsReview": true,
       "reviewNote": "Main menu lists KES 600 vs BBQ menu KES 700."
     },
@@ -1209,7 +1535,9 @@
       "category": "Shakes, Juices & Softs",
       "subcategory": "Yoghurt Smoothies",
       "price": 600,
-      "tags": ["V"]
+      "tags": [
+        "V"
+      ]
     },
     {
       "id": "soft-still-water",
@@ -1219,7 +1547,10 @@
       "category": "Shakes, Juices & Softs",
       "subcategory": "Water & Sodas",
       "price": 150,
-      "tags": ["V", "VG"]
+      "tags": [
+        "V",
+        "VG"
+      ]
     },
     {
       "id": "soft-sparkling-water",
@@ -1229,7 +1560,10 @@
       "category": "Shakes, Juices & Softs",
       "subcategory": "Water & Sodas",
       "price": 200,
-      "tags": ["V", "VG"]
+      "tags": [
+        "V",
+        "VG"
+      ]
     },
     {
       "id": "soft-sodas",
@@ -1239,9 +1573,11 @@
       "category": "Shakes, Juices & Softs",
       "subcategory": "Water & Sodas",
       "price": 150,
-      "tags": ["V", "VG"]
+      "tags": [
+        "V",
+        "VG"
+      ]
     },
-
     {
       "id": "bbq-wings",
       "name": "Flame-Grilled Chicken Wings",
@@ -1250,10 +1586,19 @@
       "category": "Wings",
       "subcategory": "BBQ, Buffalo or Peri Peri",
       "variants": [
-        { "label": "6 pcs", "price": 750 },
-        { "label": "12 pcs", "price": 1400 }
+        {
+          "label": "6 pcs",
+          "price": 750
+        },
+        {
+          "label": "12 pcs",
+          "price": 1400
+        }
       ],
-      "tags": ["halal", "S"]
+      "tags": [
+        "halal",
+        "S"
+      ]
     },
     {
       "id": "bbq-mini-samosa",
@@ -1263,7 +1608,9 @@
       "category": "Tasty Bittings",
       "subcategory": "Starters & Skewers",
       "price": 200,
-      "tags": ["halal"]
+      "tags": [
+        "halal"
+      ]
     },
     {
       "id": "bbq-fish-fingers",
@@ -1273,7 +1620,10 @@
       "category": "Tasty Bittings",
       "subcategory": "Starters & Skewers",
       "price": 750,
-      "tags": ["seafood", "halal"]
+      "tags": [
+        "seafood",
+        "halal"
+      ]
     },
     {
       "id": "bbq-beef-skewers",
@@ -1283,7 +1633,11 @@
       "category": "Tasty Bittings",
       "subcategory": "Starters & Skewers",
       "price": 700,
-      "tags": ["halal", "bestSeller", "signature"],
+      "tags": [
+        "halal",
+        "bestSeller",
+        "signature"
+      ],
       "imageId": "bbq-skewers"
     },
     {
@@ -1294,7 +1648,10 @@
       "category": "Tasty Bittings",
       "subcategory": "Starters & Skewers",
       "price": 500,
-      "tags": ["V", "VG"]
+      "tags": [
+        "V",
+        "VG"
+      ]
     },
     {
       "id": "bbq-choma-sausages",
@@ -1304,7 +1661,9 @@
       "category": "Tasty Bittings",
       "subcategory": "Starters & Skewers",
       "price": 300,
-      "tags": ["halal"]
+      "tags": [
+        "halal"
+      ]
     },
     {
       "id": "bbq-beef-sausages",
@@ -1314,7 +1673,9 @@
       "category": "Tasty Bittings",
       "subcategory": "Starters & Skewers",
       "price": 180,
-      "tags": ["halal"]
+      "tags": [
+        "halal"
+      ]
     },
     {
       "id": "bbq-chicken-sausages",
@@ -1324,7 +1685,9 @@
       "category": "Tasty Bittings",
       "subcategory": "Starters & Skewers",
       "price": 180,
-      "tags": ["halal"]
+      "tags": [
+        "halal"
+      ]
     },
     {
       "id": "bbq-beef-sandwich",
@@ -1334,7 +1697,9 @@
       "category": "Sandwiches & Burgers",
       "subcategory": "Sandwiches",
       "price": 700,
-      "tags": ["halal"]
+      "tags": [
+        "halal"
+      ]
     },
     {
       "id": "bbq-chicken-sandwich",
@@ -1344,7 +1709,9 @@
       "category": "Sandwiches & Burgers",
       "subcategory": "Sandwiches",
       "price": 700,
-      "tags": ["halal"]
+      "tags": [
+        "halal"
+      ]
     },
     {
       "id": "bbq-veggie-sandwich",
@@ -1354,7 +1721,9 @@
       "category": "Sandwiches & Burgers",
       "subcategory": "Sandwiches",
       "price": 550,
-      "tags": ["V"]
+      "tags": [
+        "V"
+      ]
     },
     {
       "id": "bbq-cheese-burger",
@@ -1364,7 +1733,9 @@
       "category": "Sandwiches & Burgers",
       "subcategory": "Burgers",
       "price": 850,
-      "tags": ["halal"]
+      "tags": [
+        "halal"
+      ]
     },
     {
       "id": "bbq-beef-burger",
@@ -1374,7 +1745,9 @@
       "category": "Sandwiches & Burgers",
       "subcategory": "Burgers",
       "price": 850,
-      "tags": ["halal"]
+      "tags": [
+        "halal"
+      ]
     },
     {
       "id": "bbq-chicken-burger",
@@ -1384,7 +1757,9 @@
       "category": "Sandwiches & Burgers",
       "subcategory": "Burgers",
       "price": 850,
-      "tags": ["halal"]
+      "tags": [
+        "halal"
+      ]
     },
     {
       "id": "bbq-veggie-burger",
@@ -1394,7 +1769,9 @@
       "category": "Sandwiches & Burgers",
       "subcategory": "Burgers",
       "price": 850,
-      "tags": ["V"]
+      "tags": [
+        "V"
+      ]
     },
     {
       "id": "bbq-wrap-beef",
@@ -1404,7 +1781,9 @@
       "category": "Chapati Wraps",
       "subcategory": "House Wraps",
       "price": 750,
-      "tags": ["halal"]
+      "tags": [
+        "halal"
+      ]
     },
     {
       "id": "bbq-wrap-chicken",
@@ -1414,7 +1793,9 @@
       "category": "Chapati Wraps",
       "subcategory": "House Wraps",
       "price": 750,
-      "tags": ["halal"]
+      "tags": [
+        "halal"
+      ]
     },
     {
       "id": "bbq-wrap-veggie",
@@ -1424,7 +1805,9 @@
       "category": "Chapati Wraps",
       "subcategory": "House Wraps",
       "price": 600,
-      "tags": ["V"]
+      "tags": [
+        "V"
+      ]
     },
     {
       "id": "bbq-fish-fingers-chips",
@@ -1434,7 +1817,10 @@
       "category": "Choma Zone",
       "subcategory": "From the Sea",
       "price": 950,
-      "tags": ["seafood", "halal"],
+      "tags": [
+        "seafood",
+        "halal"
+      ],
       "needsReview": true,
       "reviewNote": "BBQ menu lists KES 950 vs Main menu KES 1,000 ('Fish Fingers with Fries')."
     },
@@ -1446,7 +1832,10 @@
       "category": "Choma Zone",
       "subcategory": "From the Sea",
       "price": 1250,
-      "tags": ["seafood", "halal"]
+      "tags": [
+        "seafood",
+        "halal"
+      ]
     },
     {
       "id": "bbq-calamari-salad",
@@ -1456,7 +1845,10 @@
       "category": "Choma Zone",
       "subcategory": "From the Sea",
       "price": 1250,
-      "tags": ["seafood", "halal"]
+      "tags": [
+        "seafood",
+        "halal"
+      ]
     },
     {
       "id": "bbq-calamari-side-salad",
@@ -1466,7 +1858,10 @@
       "category": "Choma Zone",
       "subcategory": "From the Sea",
       "price": 1600,
-      "tags": ["seafood", "halal"]
+      "tags": [
+        "seafood",
+        "halal"
+      ]
     },
     {
       "id": "bbq-grilled-salmon",
@@ -1476,8 +1871,12 @@
       "category": "Choma Zone",
       "subcategory": "From the Sea",
       "price": 2800,
-      "tags": ["seafood", "halal", "bestSeller", "signature"],
-      "imageId": "bbq-salmon"
+      "tags": [
+        "seafood",
+        "halal",
+        "bestSeller",
+        "signature"
+      ]
     },
     {
       "id": "bbq-grilled-prawns",
@@ -1487,7 +1886,10 @@
       "category": "Choma Zone",
       "subcategory": "From the Sea",
       "price": 2600,
-      "tags": ["seafood", "halal"]
+      "tags": [
+        "seafood",
+        "halal"
+      ]
     },
     {
       "id": "bbq-lamb-chops",
@@ -1497,7 +1899,9 @@
       "category": "Choma Zone",
       "subcategory": "Steaks & Choma",
       "price": 1250,
-      "tags": ["halal"]
+      "tags": [
+        "halal"
+      ]
     },
     {
       "id": "bbq-goat-ribs",
@@ -1507,8 +1911,11 @@
       "category": "Choma Zone",
       "subcategory": "Steaks & Choma",
       "price": 1300,
-      "tags": ["halal", "signature"],
-      "imageId": "dish-ribs"
+      "tags": [
+        "halal",
+        "signature"
+      ],
+      "imageId": "bbq-ribs-closeup"
     },
     {
       "id": "bbq-chicken-breast",
@@ -1518,7 +1925,9 @@
       "category": "Choma Zone",
       "subcategory": "Steaks & Choma",
       "price": 1300,
-      "tags": ["halal"]
+      "tags": [
+        "halal"
+      ]
     },
     {
       "id": "bbq-tbone",
@@ -1528,8 +1937,11 @@
       "category": "Choma Zone",
       "subcategory": "Steaks & Choma",
       "price": 1700,
-      "tags": ["halal", "bestSeller", "signature"],
-      "imageId": "bbq-tbone"
+      "tags": [
+        "halal",
+        "bestSeller",
+        "signature"
+      ]
     },
     {
       "id": "bbq-ribeye",
@@ -1539,7 +1951,9 @@
       "category": "Choma Zone",
       "subcategory": "Steaks & Choma",
       "price": 1600,
-      "tags": ["halal"]
+      "tags": [
+        "halal"
+      ]
     },
     {
       "id": "bbq-fillet",
@@ -1549,7 +1963,9 @@
       "category": "Choma Zone",
       "subcategory": "Steaks & Choma",
       "price": 1400,
-      "tags": ["halal"]
+      "tags": [
+        "halal"
+      ]
     },
     {
       "id": "bbq-sirloin",
@@ -1559,7 +1975,9 @@
       "category": "Choma Zone",
       "subcategory": "Steaks & Choma",
       "price": 1400,
-      "tags": ["halal"]
+      "tags": [
+        "halal"
+      ]
     },
     {
       "id": "bbq-red-snapper",
@@ -1569,7 +1987,11 @@
       "category": "Choma Zone",
       "subcategory": "From the Sea",
       "price": 1700,
-      "tags": ["seafood", "halal", "signature"]
+      "tags": [
+        "seafood",
+        "halal",
+        "signature"
+      ]
     },
     {
       "id": "bbq-side-kachumbari",
@@ -1579,7 +2001,10 @@
       "category": "Sides & Refreshments",
       "subcategory": "Grill Sides",
       "price": 150,
-      "tags": ["V", "VG"]
+      "tags": [
+        "V",
+        "VG"
+      ]
     },
     {
       "id": "bbq-side-spinach",
@@ -1589,7 +2014,9 @@
       "category": "Sides & Refreshments",
       "subcategory": "Grill Sides",
       "price": 200,
-      "tags": ["V"]
+      "tags": [
+        "V"
+      ]
     },
     {
       "id": "bbq-side-guacamole",
@@ -1599,7 +2026,10 @@
       "category": "Sides & Refreshments",
       "subcategory": "Grill Sides",
       "price": 200,
-      "tags": ["V", "VG"]
+      "tags": [
+        "V",
+        "VG"
+      ]
     },
     {
       "id": "bbq-side-coconut-rice",
@@ -1609,7 +2039,10 @@
       "category": "Sides & Refreshments",
       "subcategory": "Grill Sides",
       "price": 300,
-      "tags": ["V", "VG"]
+      "tags": [
+        "V",
+        "VG"
+      ]
     },
     {
       "id": "bbq-side-fries",
@@ -1619,7 +2052,10 @@
       "category": "Sides & Refreshments",
       "subcategory": "Grill Sides",
       "price": 300,
-      "tags": ["V", "VG"]
+      "tags": [
+        "V",
+        "VG"
+      ]
     },
     {
       "id": "bbq-side-bhajia",
@@ -1629,7 +2065,10 @@
       "category": "Sides & Refreshments",
       "subcategory": "Grill Sides",
       "price": 400,
-      "tags": ["V", "VG"]
+      "tags": [
+        "V",
+        "VG"
+      ]
     },
     {
       "id": "bbq-side-viazi-karai",
@@ -1639,7 +2078,10 @@
       "category": "Sides & Refreshments",
       "subcategory": "Grill Sides",
       "price": 400,
-      "tags": ["V", "VG"]
+      "tags": [
+        "V",
+        "VG"
+      ]
     },
     {
       "id": "bbq-orange-juice",
@@ -1649,7 +2091,10 @@
       "category": "Sides & Refreshments",
       "subcategory": "BBQ Cold Drinks",
       "price": 400,
-      "tags": ["V", "VG"],
+      "tags": [
+        "V",
+        "VG"
+      ],
       "needsReview": true,
       "reviewNote": "BBQ menu lists KES 400 vs Main menu KES 500."
     },
@@ -1661,11 +2106,12 @@
       "category": "Sides & Refreshments",
       "subcategory": "BBQ Cold Drinks",
       "price": 700,
-      "tags": ["V"],
+      "tags": [
+        "V"
+      ],
       "needsReview": true,
       "reviewNote": "BBQ menu lists KES 700 vs Main menu KES 600."
     },
-
     {
       "id": "drk-classic-margarita",
       "name": "Classic Margarita",
@@ -1674,8 +2120,14 @@
       "category": "Cocktails",
       "subcategory": "House & Classic Cocktails",
       "variants": [
-        { "label": "Single", "price": 1000 },
-        { "label": "Happy Hour (For 2)", "price": 1700 }
+        {
+          "label": "Single",
+          "price": 1000
+        },
+        {
+          "label": "Happy Hour (For 2)",
+          "price": 1700
+        }
       ],
       "tags": []
     },
@@ -1687,8 +2139,14 @@
       "category": "Cocktails",
       "subcategory": "House & Classic Cocktails",
       "variants": [
-        { "label": "Single", "price": 750 },
-        { "label": "Happy Hour (For 2)", "price": 1300 }
+        {
+          "label": "Single",
+          "price": 750
+        },
+        {
+          "label": "Happy Hour (For 2)",
+          "price": 1300
+        }
       ],
       "tags": []
     },
@@ -1700,8 +2158,14 @@
       "category": "Cocktails",
       "subcategory": "House & Classic Cocktails",
       "variants": [
-        { "label": "Single", "price": 1100 },
-        { "label": "Happy Hour (For 2)", "price": 2000 }
+        {
+          "label": "Single",
+          "price": 1100
+        },
+        {
+          "label": "Happy Hour (For 2)",
+          "price": 2000
+        }
       ],
       "tags": []
     },
@@ -1713,11 +2177,18 @@
       "category": "Cocktails",
       "subcategory": "House & Classic Cocktails",
       "variants": [
-        { "label": "Single", "price": 800 },
-        { "label": "Happy Hour (For 2)", "price": 1350 }
+        {
+          "label": "Single",
+          "price": 800
+        },
+        {
+          "label": "Happy Hour (For 2)",
+          "price": 1350
+        }
       ],
-      "tags": ["signature"],
-      "imageId": "drinks-bar"
+      "tags": [
+        "signature"
+      ]
     },
     {
       "id": "drk-blue-lagoon",
@@ -1727,8 +2198,14 @@
       "category": "Cocktails",
       "subcategory": "House & Classic Cocktails",
       "variants": [
-        { "label": "Single", "price": 750 },
-        { "label": "Happy Hour (For 2)", "price": 1350 }
+        {
+          "label": "Single",
+          "price": 750
+        },
+        {
+          "label": "Happy Hour (For 2)",
+          "price": 1350
+        }
       ],
       "tags": []
     },
@@ -1740,8 +2217,14 @@
       "category": "Cocktails",
       "subcategory": "House & Classic Cocktails",
       "variants": [
-        { "label": "Single", "price": 750 },
-        { "label": "Happy Hour (For 2)", "price": 1300 }
+        {
+          "label": "Single",
+          "price": 750
+        },
+        {
+          "label": "Happy Hour (For 2)",
+          "price": 1300
+        }
       ],
       "tags": []
     },
@@ -1753,8 +2236,14 @@
       "category": "Cocktails",
       "subcategory": "House & Classic Cocktails",
       "variants": [
-        { "label": "Single", "price": 850 },
-        { "label": "Happy Hour (For 2)", "price": 1400 }
+        {
+          "label": "Single",
+          "price": 850
+        },
+        {
+          "label": "Happy Hour (For 2)",
+          "price": 1400
+        }
       ],
       "tags": []
     },
@@ -1766,8 +2255,14 @@
       "category": "Cocktails",
       "subcategory": "House & Classic Cocktails",
       "variants": [
-        { "label": "Single", "price": 800 },
-        { "label": "Happy Hour (For 2)", "price": 1350 }
+        {
+          "label": "Single",
+          "price": 800
+        },
+        {
+          "label": "Happy Hour (For 2)",
+          "price": 1350
+        }
       ],
       "tags": []
     },
@@ -1779,8 +2274,14 @@
       "category": "Cocktails",
       "subcategory": "House & Classic Cocktails",
       "variants": [
-        { "label": "Single", "price": 1100 },
-        { "label": "Happy Hour (For 2)", "price": 1950 }
+        {
+          "label": "Single",
+          "price": 1100
+        },
+        {
+          "label": "Happy Hour (For 2)",
+          "price": 1950
+        }
       ],
       "tags": []
     },
@@ -1792,8 +2293,14 @@
       "category": "Cocktails",
       "subcategory": "House & Classic Cocktails",
       "variants": [
-        { "label": "Single", "price": 1100 },
-        { "label": "Happy Hour (For 2)", "price": 1950 }
+        {
+          "label": "Single",
+          "price": 1100
+        },
+        {
+          "label": "Happy Hour (For 2)",
+          "price": 1950
+        }
       ],
       "tags": []
     },
@@ -1805,8 +2312,14 @@
       "category": "Cocktails",
       "subcategory": "House & Classic Cocktails",
       "variants": [
-        { "label": "Single", "price": 1200 },
-        { "label": "Happy Hour (For 2)", "price": 2000 }
+        {
+          "label": "Single",
+          "price": 1200
+        },
+        {
+          "label": "Happy Hour (For 2)",
+          "price": 2000
+        }
       ],
       "tags": []
     },
@@ -1818,8 +2331,14 @@
       "category": "Cocktails",
       "subcategory": "House & Classic Cocktails",
       "variants": [
-        { "label": "Single", "price": 900 },
-        { "label": "Happy Hour (For 2)", "price": 1150 }
+        {
+          "label": "Single",
+          "price": 900
+        },
+        {
+          "label": "Happy Hour (For 2)",
+          "price": 1150
+        }
       ],
       "tags": []
     },
@@ -1831,9 +2350,10 @@
       "category": "Cocktails",
       "subcategory": "Sharing Pitcher",
       "price": 2400,
-      "tags": ["signature"]
+      "tags": [
+        "signature"
+      ]
     },
-
     {
       "id": "drk-mock-pina-colada",
       "name": "Virgin Pina Colada",
@@ -1842,7 +2362,10 @@
       "category": "Mocktails",
       "subcategory": "Zero-Proof Refreshers",
       "price": 650,
-      "tags": ["V", "VG"]
+      "tags": [
+        "V",
+        "VG"
+      ]
     },
     {
       "id": "drk-mock-strawberry-mojito",
@@ -1852,7 +2375,10 @@
       "category": "Mocktails",
       "subcategory": "Zero-Proof Refreshers",
       "price": 600,
-      "tags": ["V", "VG"]
+      "tags": [
+        "V",
+        "VG"
+      ]
     },
     {
       "id": "drk-mock-morning-sunrise",
@@ -1862,7 +2388,10 @@
       "category": "Mocktails",
       "subcategory": "Zero-Proof Refreshers",
       "price": 600,
-      "tags": ["V", "VG"]
+      "tags": [
+        "V",
+        "VG"
+      ]
     },
     {
       "id": "drk-mock-dreamy-blue",
@@ -1872,7 +2401,10 @@
       "category": "Mocktails",
       "subcategory": "Zero-Proof Refreshers",
       "price": 600,
-      "tags": ["V", "VG"]
+      "tags": [
+        "V",
+        "VG"
+      ]
     },
     {
       "id": "drk-mock-tropical-breeze",
@@ -1882,7 +2414,10 @@
       "category": "Mocktails",
       "subcategory": "Zero-Proof Refreshers",
       "price": 600,
-      "tags": ["V", "VG"]
+      "tags": [
+        "V",
+        "VG"
+      ]
     },
     {
       "id": "drk-mock-strawberry-daiquiri",
@@ -1892,7 +2427,10 @@
       "category": "Mocktails",
       "subcategory": "Zero-Proof Refreshers",
       "price": 600,
-      "tags": ["V", "VG"]
+      "tags": [
+        "V",
+        "VG"
+      ]
     },
     {
       "id": "drk-mock-kicu",
@@ -1902,9 +2440,12 @@
       "category": "Mocktails",
       "subcategory": "Zero-Proof Refreshers",
       "price": 700,
-      "tags": ["V", "VG", "signature"]
+      "tags": [
+        "V",
+        "VG",
+        "signature"
+      ]
     },
-
     {
       "id": "drk-wine-bordeaux",
       "name": "Louis Eschenauer Futs de Chene Bordeaux (Red)",
@@ -1912,7 +2453,12 @@
       "brandSection": "drinks",
       "category": "Wine",
       "subcategory": "Red & White Wines",
-      "variants": [{ "label": "Bottle", "price": 7500 }],
+      "variants": [
+        {
+          "label": "Bottle",
+          "price": 7500
+        }
+      ],
       "tags": []
     },
     {
@@ -1922,7 +2468,12 @@
       "brandSection": "drinks",
       "category": "Wine",
       "subcategory": "Red & White Wines",
-      "variants": [{ "label": "Bottle", "price": 6000 }],
+      "variants": [
+        {
+          "label": "Bottle",
+          "price": 6000
+        }
+      ],
       "tags": []
     },
     {
@@ -1932,7 +2483,12 @@
       "brandSection": "drinks",
       "category": "Wine",
       "subcategory": "Red & White Wines",
-      "variants": [{ "label": "Bottle", "price": 6000 }],
+      "variants": [
+        {
+          "label": "Bottle",
+          "price": 6000
+        }
+      ],
       "tags": []
     },
     {
@@ -1942,7 +2498,12 @@
       "brandSection": "drinks",
       "category": "Wine",
       "subcategory": "Red & White Wines",
-      "variants": [{ "label": "Bottle", "price": 3200 }],
+      "variants": [
+        {
+          "label": "Bottle",
+          "price": 3200
+        }
+      ],
       "tags": []
     },
     {
@@ -1952,7 +2513,12 @@
       "brandSection": "drinks",
       "category": "Wine",
       "subcategory": "Red & White Wines",
-      "variants": [{ "label": "Bottle", "price": 3200 }],
+      "variants": [
+        {
+          "label": "Bottle",
+          "price": 3200
+        }
+      ],
       "tags": []
     },
     {
@@ -1963,8 +2529,14 @@
       "category": "Wine",
       "subcategory": "By the Bottle or Glass",
       "variants": [
-        { "label": "Bottle", "price": 3000 },
-        { "label": "Glass", "price": 800 }
+        {
+          "label": "Bottle",
+          "price": 3000
+        },
+        {
+          "label": "Glass",
+          "price": 800
+        }
       ],
       "tags": []
     },
@@ -1976,8 +2548,14 @@
       "category": "Wine",
       "subcategory": "By the Bottle or Glass",
       "variants": [
-        { "label": "Bottle", "price": 3000 },
-        { "label": "Glass", "price": 800 }
+        {
+          "label": "Bottle",
+          "price": 3000
+        },
+        {
+          "label": "Glass",
+          "price": 800
+        }
       ],
       "tags": []
     },
@@ -1989,12 +2567,17 @@
       "category": "Wine",
       "subcategory": "By the Bottle or Glass",
       "variants": [
-        { "label": "Bottle", "price": 3000 },
-        { "label": "Glass", "price": 800 }
+        {
+          "label": "Bottle",
+          "price": 3000
+        },
+        {
+          "label": "Glass",
+          "price": 800
+        }
       ],
       "tags": []
     },
-
     {
       "id": "drk-champ-moet-brut",
       "name": "Moet and Chandon Brut",
@@ -2003,7 +2586,9 @@
       "category": "Sparkling & Champagne",
       "subcategory": "Celebration Bottles",
       "price": 15000,
-      "tags": ["signature"]
+      "tags": [
+        "signature"
+      ]
     },
     {
       "id": "drk-champ-moet-rose",
@@ -2035,7 +2620,6 @@
       "price": 5500,
       "tags": []
     },
-
     {
       "id": "drk-sp-don-julio",
       "name": "Don Julio Blanco (750ml)",
@@ -2044,8 +2628,14 @@
       "category": "Spirits",
       "subcategory": "Tequila",
       "variants": [
-        { "label": "Bottle", "price": 12500 },
-        { "label": "Shot", "price": 700 }
+        {
+          "label": "Bottle",
+          "price": 12500
+        },
+        {
+          "label": "Shot",
+          "price": 700
+        }
       ],
       "tags": []
     },
@@ -2057,8 +2647,14 @@
       "category": "Spirits",
       "subcategory": "Tequila",
       "variants": [
-        { "label": "Bottle", "price": 6500 },
-        { "label": "Shot", "price": 450 }
+        {
+          "label": "Bottle",
+          "price": 6500
+        },
+        {
+          "label": "Shot",
+          "price": 450
+        }
       ],
       "tags": []
     },
@@ -2070,8 +2666,14 @@
       "category": "Spirits",
       "subcategory": "Tequila",
       "variants": [
-        { "label": "Bottle", "price": 6500 },
-        { "label": "Shot", "price": 450 }
+        {
+          "label": "Bottle",
+          "price": 6500
+        },
+        {
+          "label": "Shot",
+          "price": 450
+        }
       ],
       "tags": []
     },
@@ -2083,8 +2685,14 @@
       "category": "Spirits",
       "subcategory": "Tequila",
       "variants": [
-        { "label": "Bottle", "price": 7000 },
-        { "label": "Shot", "price": 450 }
+        {
+          "label": "Bottle",
+          "price": 7000
+        },
+        {
+          "label": "Shot",
+          "price": 450
+        }
       ],
       "tags": []
     },
@@ -2096,8 +2704,14 @@
       "category": "Spirits",
       "subcategory": "Tequila",
       "variants": [
-        { "label": "Bottle", "price": 7000 },
-        { "label": "Shot", "price": 450 }
+        {
+          "label": "Bottle",
+          "price": 7000
+        },
+        {
+          "label": "Shot",
+          "price": 450
+        }
       ],
       "tags": []
     },
@@ -2109,8 +2723,14 @@
       "category": "Spirits",
       "subcategory": "Whiskey & Cognac",
       "variants": [
-        { "label": "Bottle", "price": 7500 },
-        { "label": "Shot", "price": 500 }
+        {
+          "label": "Bottle",
+          "price": 7500
+        },
+        {
+          "label": "Shot",
+          "price": 500
+        }
       ],
       "tags": []
     },
@@ -2122,8 +2742,14 @@
       "category": "Spirits",
       "subcategory": "Whiskey & Cognac",
       "variants": [
-        { "label": "Bottle", "price": 10000 },
-        { "label": "Shot", "price": 500 }
+        {
+          "label": "Bottle",
+          "price": 10000
+        },
+        {
+          "label": "Shot",
+          "price": 500
+        }
       ],
       "tags": []
     },
@@ -2135,8 +2761,14 @@
       "category": "Spirits",
       "subcategory": "Whiskey & Cognac",
       "variants": [
-        { "label": "Bottle", "price": 11500 },
-        { "label": "Shot", "price": 600 }
+        {
+          "label": "Bottle",
+          "price": 11500
+        },
+        {
+          "label": "Shot",
+          "price": 600
+        }
       ],
       "tags": []
     },
@@ -2148,8 +2780,14 @@
       "category": "Spirits",
       "subcategory": "Whiskey & Cognac",
       "variants": [
-        { "label": "Bottle", "price": 7500 },
-        { "label": "Shot", "price": 500 }
+        {
+          "label": "Bottle",
+          "price": 7500
+        },
+        {
+          "label": "Shot",
+          "price": 500
+        }
       ],
       "tags": []
     },
@@ -2161,8 +2799,14 @@
       "category": "Spirits",
       "subcategory": "Whiskey & Cognac",
       "variants": [
-        { "label": "Bottle", "price": 6500 },
-        { "label": "Shot", "price": 450 }
+        {
+          "label": "Bottle",
+          "price": 6500
+        },
+        {
+          "label": "Shot",
+          "price": 450
+        }
       ],
       "tags": []
     },
@@ -2174,8 +2818,14 @@
       "category": "Spirits",
       "subcategory": "Vodka",
       "variants": [
-        { "label": "Bottle", "price": 6000 },
-        { "label": "Shot", "price": 400 }
+        {
+          "label": "Bottle",
+          "price": 6000
+        },
+        {
+          "label": "Shot",
+          "price": 400
+        }
       ],
       "tags": []
     },
@@ -2187,8 +2837,14 @@
       "category": "Spirits",
       "subcategory": "Vodka",
       "variants": [
-        { "label": "Bottle", "price": 4000 },
-        { "label": "Shot", "price": 350 }
+        {
+          "label": "Bottle",
+          "price": 4000
+        },
+        {
+          "label": "Shot",
+          "price": 350
+        }
       ],
       "tags": []
     },
@@ -2200,8 +2856,14 @@
       "category": "Spirits",
       "subcategory": "Vodka",
       "variants": [
-        { "label": "Bottle", "price": 7200 },
-        { "label": "Shot", "price": 450 }
+        {
+          "label": "Bottle",
+          "price": 7200
+        },
+        {
+          "label": "Shot",
+          "price": 450
+        }
       ],
       "tags": []
     },
@@ -2213,8 +2875,14 @@
       "category": "Spirits",
       "subcategory": "Gin",
       "variants": [
-        { "label": "Bottle", "price": 7500 },
-        { "label": "Shot", "price": 500 }
+        {
+          "label": "Bottle",
+          "price": 7500
+        },
+        {
+          "label": "Shot",
+          "price": 500
+        }
       ],
       "tags": []
     },
@@ -2226,8 +2894,14 @@
       "category": "Spirits",
       "subcategory": "Gin",
       "variants": [
-        { "label": "Bottle", "price": 7500 },
-        { "label": "Shot", "price": 500 }
+        {
+          "label": "Bottle",
+          "price": 7500
+        },
+        {
+          "label": "Shot",
+          "price": 500
+        }
       ],
       "tags": []
     },
@@ -2239,8 +2913,14 @@
       "category": "Spirits",
       "subcategory": "Gin",
       "variants": [
-        { "label": "Bottle", "price": 5500 },
-        { "label": "Shot", "price": 400 }
+        {
+          "label": "Bottle",
+          "price": 5500
+        },
+        {
+          "label": "Shot",
+          "price": 400
+        }
       ],
       "tags": []
     },
@@ -2252,8 +2932,14 @@
       "category": "Spirits",
       "subcategory": "Gin",
       "variants": [
-        { "label": "Bottle", "price": 7000 },
-        { "label": "Shot", "price": 400 }
+        {
+          "label": "Bottle",
+          "price": 7000
+        },
+        {
+          "label": "Shot",
+          "price": 400
+        }
       ],
       "tags": []
     },
@@ -2265,10 +2951,18 @@
       "category": "Spirits",
       "subcategory": "Gin",
       "variants": [
-        { "label": "Bottle", "price": 6900 },
-        { "label": "Shot", "price": 400 }
+        {
+          "label": "Bottle",
+          "price": 6900
+        },
+        {
+          "label": "Shot",
+          "price": 400
+        }
       ],
-      "tags": ["signature"]
+      "tags": [
+        "signature"
+      ]
     },
     {
       "id": "drk-sp-bacardi-oro",
@@ -2278,8 +2972,14 @@
       "category": "Spirits",
       "subcategory": "Rum",
       "variants": [
-        { "label": "Bottle", "price": 5250 },
-        { "label": "Shot", "price": 400 }
+        {
+          "label": "Bottle",
+          "price": 5250
+        },
+        {
+          "label": "Shot",
+          "price": 400
+        }
       ],
       "tags": []
     },
@@ -2291,8 +2991,14 @@
       "category": "Spirits",
       "subcategory": "Rum",
       "variants": [
-        { "label": "Bottle", "price": 5500 },
-        { "label": "Shot", "price": 400 }
+        {
+          "label": "Bottle",
+          "price": 5500
+        },
+        {
+          "label": "Shot",
+          "price": 400
+        }
       ],
       "tags": []
     },
@@ -2304,12 +3010,17 @@
       "category": "Spirits",
       "subcategory": "Rum",
       "variants": [
-        { "label": "Bottle", "price": 6000 },
-        { "label": "Shot", "price": 350 }
+        {
+          "label": "Bottle",
+          "price": 6000
+        },
+        {
+          "label": "Shot",
+          "price": 350
+        }
       ],
       "tags": []
     },
-
     {
       "id": "drk-beer-tusker-lager",
       "name": "Tusker Lager",

@@ -1,99 +1,492 @@
 {
-  "_instructions": "Drop supplied brand logos and real food photography into public/assets/ and set the path string (e.g., '/assets/brand/nana-logo.png'). Keep null to display the clean non-misleading editorial SVG placeholder.",
+  "_instructions": "Auto-synced with media-manifest.json. Replace any path or set null to use fallback framing.",
   "logos": {
-    "nanaMain": null,
+    "nanaMain": "/media/brand/nana-logo-full@2x.webp",
+    "nanaFull1x": "/media/brand/nana-logo-full.webp",
+    "nanaEmblem": "/media/brand/nana-emblem.webp",
+    "nanaWordmark": "/media/brand/nana-wordmark.webp",
     "bbqByNana": null
+  },
+  "videos": {
+    "vid-hero-dining": {
+      "id": "vid-hero-dining",
+      "originalFilename": "Your cozy little corner for Swahili comfort food 🍛✨ Lunch plans Dinner plans Nana’s got you..mp4",
+      "mp4Src": "/media/videos/hero/nana-hero-reel.mp4",
+      "webmSrc": "/media/videos/hero/nana-hero-reel.webm",
+      "mp4Bytes": 2287882,
+      "webmBytes": 1180283,
+      "posterSrc": "/media/video-stills/hero-tilapia-biryani-spread.webp",
+      "posterBlurDataURL": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADwAQCdASoJABAAAwBSJbACdAELY7gMpUAA/k1tikDJT9FsLmFf6iud9BmS/hjSibhqslj938Xa1sLcFIDYTlPa2abn2aiHkqA1AAAA",
+      "durationSec": 14.5,
+      "width": 720,
+      "height": 1280,
+      "mutedLoop": true,
+      "title": "Inside Nana Swahili Restaurant — Dishes & Cozy Dining Room",
+      "alt": "Silent highlight clip showcasing plated Swahili chicken, tilapia, biryani, and cozy interior seating"
+    },
+    "vid-bbq-ribs": {
+      "id": "vid-bbq-ribs",
+      "originalFilename": "🔥 Easter Weekend BBQ Feast – Don’t Miss Out! 🔥 Celebrate Easter in style with our Bottomless B.mp4",
+      "mp4Src": "/media/videos/bbq/bbq-ribs-plating.mp4",
+      "webmSrc": "/media/videos/bbq/bbq-ribs-plating.webm",
+      "mp4Bytes": 1852565,
+      "webmBytes": 463153,
+      "posterSrc": "/media/video-stills/bbq-ribs-butcher-paper.webp",
+      "posterBlurDataURL": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAAAQAgCdASoJABAAAwBSJbACdAEOeITofWCAAP7s322OIDwwnH0KVxdZri5EKhjOxc73dO+9Kj4eAj+iBupP4TORuKX6B9O7AAA=",
+      "durationSec": 5.7,
+      "width": 720,
+      "height": 1280,
+      "mutedLoop": true,
+      "title": "BBQ by Nana — Glazed Ribs & Choma Plating",
+      "alt": "Silent clip of chef plating glazed BBQ ribs, chicken wings, and roast potatoes onto butcher paper"
+    },
+    "vid-drinks-bar": {
+      "id": "vid-drinks-bar",
+      "originalFilename": "Good food. Great cocktails. Unmatched Swahili vibes 🍹🔥 Your table is waiting at Nana Swahili R.mp4",
+      "mp4Src": "/media/videos/drinks/bartender-cocktails-pour.mp4",
+      "webmSrc": null,
+      "mp4Bytes": 1855740,
+      "webmBytes": null,
+      "posterSrc": "/media/video-stills/drinks-bartender-strain.webp",
+      "posterBlurDataURL": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAACwAQCdASoJABAAAwBSJYgCdAD0XXTgAP7lrT7SR0cvJ3mbRQ9Aw4wPLmRWn3Lhs9iAtHlGO/J4EAAA",
+      "durationSec": 11,
+      "width": 720,
+      "height": 1280,
+      "mutedLoop": true,
+      "title": "Nana Cocktail Bar Craft",
+      "alt": "Silent clip of Nana's bartender shaking, straining, and pouring signature cocktails"
+    },
+    "vid-events-jazz": {
+      "id": "vid-events-jazz",
+      "originalFilename": "AQN-iiaU_aCaqYsgxAynXv6xGMnrkU6A5fnNEunUt8es-7UuX4xD3eE26__K-ZFLDIHncddNQeKGhG7RJvrglg-nULr3O60R.mp4",
+      "mp4Src": "/media/videos/events/jazz-nights-live.mp4",
+      "webmSrc": null,
+      "mp4Bytes": 1431065,
+      "webmBytes": null,
+      "posterSrc": "/media/video-stills/events-jazz-saxophonist.webp",
+      "posterBlurDataURL": "data:image/webp;base64,UklGRi4AAABXRUJQVlA4ICIAAABwAQCdASoJABAAAwBSJZwCdAFAAAD+9WC8oJqbXF1g6rAA",
+      "durationSec": 10,
+      "width": 720,
+      "height": 1280,
+      "mutedLoop": false,
+      "title": "Friday Jazz Nights — Live Saxophone & Cocktails",
+      "alt": "Video clip of live saxophone performance and candlelit cocktails during Jazz Night at Nana"
+    }
   },
   "slots": {
     "hero-main": {
-      "src": null,
-      "alt": "Coastal Swahili feast with spiced pilau, coconut curries, whole tilapia, and grilled platters at Nana Swahili Restaurant",
-      "theme": "coastal-feast",
-      "label": "Hero Platter Photography"
+      "src": "/media/images/hero/nana-hero-dining-spread.webp",
+      "fallbackSrc": "/media/images/hero/nana-hero-dining-spread.jpg",
+      "width": 1440,
+      "height": 1440,
+      "blurDataURL": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQAgCdASoQABAAAwBSJbACdADpNG4eVbfAAP7tHrifeP9YUHBiW7H3Z/07fA1Gr5qWqiNygaN3Uk1t7GbzC2OX/AOoCl88gjiUef2u/apqkJKzOubWGc/WV1uGuAAA",
+      "alt": "Whole tilapia in coconut sauce plated on a fish dish with ugali, creamed spinach, fruit salad, and fresh mango juice at Nana Swahili Restaurant",
+      "label": "Coastal Tilapia & Feast",
+      "objectPosition": "center"
+    },
+    "westlands-interior": {
+      "src": "/media/images/hero/nana-westlands-interior-wide.webp",
+      "fallbackSrc": "/media/images/hero/nana-westlands-interior-wide.jpg",
+      "width": 1440,
+      "height": 960,
+      "blurDataURL": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAACwAQCdASoQAAsAAwBSJQBOgA2t9t4AAP67aW4B6+beFZ0Z330W6UOqwkgA34D44nDRhG6j9XFtYll5OQAAAA==",
+      "alt": "Sunny dining room at Nana Swahili Restaurant in Westlands with colourful Ankara chairs, woven pendant lamps, and Nana wall signage",
+      "label": "Westlands Dining Room",
+      "objectPosition": "center"
     },
     "story-coastal": {
-      "src": null,
-      "alt": "Women-owned kitchen hospitality and coastal Kenyan spice bowls at Nana Swahili Restaurant in Westlands",
-      "theme": "spices-heritage",
-      "label": "Kitchen & Heritage Photo"
+      "src": "/media/images/about/nana-chef-platters-portrait.webp",
+      "fallbackSrc": "/media/images/about/nana-chef-platters-portrait.jpg",
+      "width": 1200,
+      "height": 1600,
+      "blurDataURL": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAAAQAgCdASoMABAAAwBSJbACdAELZKT8JW9AAP65wdKh6rlyqT79eqKvfuJpLSLfGek8+ZFs8mqP81QPLQAAAA==",
+      "alt": "Smiling Nana Swahili Restaurant chef in branded black apron holding wooden platters of grilled beef skewers and glazed fish fillet",
+      "label": "Nana Chef Hospitality",
+      "objectPosition": "50% 20%"
     },
     "jazz-nights": {
-      "src": null,
-      "alt": "Warm candlelit Friday Jazz Night evening in Westlands with cocktails and live acoustic music",
-      "theme": "jazz-evening",
-      "label": "Friday Jazz Nights Photo"
+      "src": "/media/images/events/jazz-nights-friday.webp",
+      "fallbackSrc": "/media/images/events/jazz-nights-friday.jpg",
+      "width": 1170,
+      "height": 1560,
+      "blurDataURL": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAABwAQCdASoMABAAAwBSJZQCdAFAAAD+9JyZNbFrMAyGzavz0WxgPiweoaza2eMx4AA=",
+      "alt": "Live saxophonist performing at Nana Swahili Restaurant Friday Jazz Nights with wine glasses on candlelit table",
+      "label": "Friday Jazz Nights",
+      "objectPosition": "center"
+    },
+    "jazz-sax-still": {
+      "src": "/media/video-stills/events-jazz-saxophonist.webp",
+      "fallbackSrc": "/media/video-stills/events-jazz-saxophonist.jpg",
+      "width": 720,
+      "height": 1280,
+      "blurDataURL": "data:image/webp;base64,UklGRi4AAABXRUJQVlA4ICIAAABwAQCdASoJABAAAwBSJZwCdAFAAAD+9WC8oJqbXF1g6rAA",
+      "alt": "Live Kenyan saxophonist performing during Friday Jazz Nights at Nana Swahili Restaurant",
+      "label": "Live Jazz Saxophone",
+      "objectPosition": "50% 25%"
+    },
+    "jazz-cocktails-still": {
+      "src": "/media/video-stills/events-jazz-cocktails-table.webp",
+      "fallbackSrc": "/media/video-stills/events-jazz-cocktails-table.jpg",
+      "width": 720,
+      "height": 1280,
+      "blurDataURL": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAADwAQCdASoJABAAAwBSJaACdAEfbhHCaZAA/u9oZ2mFyFlkDWJA8pIb3aF0yIXklcqdoPQ9OCdp9pMPPrQAAA==",
+      "alt": "Two chilled lime cocktails glowing on a candlelit Friday Jazz Night table",
+      "label": "Candlelit Cocktails",
+      "objectPosition": "center"
     },
     "private-dining": {
-      "src": null,
-      "alt": "Long celebration table set with Swahili sharing platters and private dining hospitality",
-      "theme": "private-table",
-      "label": "Private Dining Table Photo"
+      "src": "/media/video-stills/events-swahili-table-pairing.webp",
+      "fallbackSrc": "/media/video-stills/events-swahili-table-pairing.jpg",
+      "width": 720,
+      "height": 1280,
+      "blurDataURL": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAACwAQCdASoJABAAAwBSJQBOgB8vRQAAAP2shi/AJ4BzY0Eb0pNQX/9FpArFdIcZiOoon4AA",
+      "alt": "The Swahili Table long celebration table dressed with coastal blue-and-white fabric runner and wine glasses",
+      "label": "The Swahili Table",
+      "objectPosition": "center"
+    },
+    "corporate-dinner": {
+      "src": "/media/video-stills/events-corporate-group-dinner.webp",
+      "fallbackSrc": "/media/video-stills/events-corporate-group-dinner.jpg",
+      "width": 720,
+      "height": 1280,
+      "blurDataURL": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADQAQCdASoJABAAAwBSJaACdADZYLtakgD503fmcykrd3oJ1E+Dgf1xinX2vn12DinWBd4O6KsTnJWAAAA=",
+      "alt": "Guests enjoying a lively corporate group dinner inside Nana Swahili Restaurant Westlands",
+      "label": "Group & Corporate Dining",
+      "objectPosition": "center"
+    },
+    "corporate-buffet": {
+      "src": "/media/video-stills/events-corporate-buffet-trays.webp",
+      "fallbackSrc": "/media/video-stills/events-corporate-buffet-trays.jpg",
+      "width": 720,
+      "height": 1280,
+      "blurDataURL": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAACQAQCdASoJABAAAwBSJaACdADYHAAA/uUlCHuxEe50nekTyud0RxUJNpz66STfnVCDK16xa8a601F1sKfvC/SUAAA=",
+      "alt": "Chafing dishes filled with spiced pilau, creamed spinach, wet fry, and sausages for group catering",
+      "label": "Group Buffet Platters",
+      "objectPosition": "center"
+    },
+    "sunday-brunch": {
+      "src": "/media/images/events/sunday-brunch-westlands.webp",
+      "fallbackSrc": "/media/images/events/sunday-brunch-westlands.jpg",
+      "width": 1254,
+      "height": 1254,
+      "blurDataURL": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAAAQAgCdASoQABAAAwBSJagCdADvbA8uCngAAPyP5dSCV1h815cZkQY4yPsDe0ptJKZJ3UJl+X6Ci+DgPQgsK1NE0yBnhBb5AAA=",
+      "alt": "Sunday Brunch at Nana Swahili Restaurant Westlands flyer showing brunch platters, mocktails, and 11 AM to 4 PM schedule",
+      "label": "Sunday Brunch Westlands",
+      "objectPosition": "center"
     },
     "dish-pilau": {
-      "src": null,
-      "alt": "Fragrant Chicken and Beef Pilau served with kachumbari, banana, and homemade chilli sauce",
-      "theme": "pilau",
-      "label": "Chicken & Beef Pilau"
+      "src": "/media/images/menu/swahili-mains/beef-pilau-plated.webp",
+      "fallbackSrc": "/media/images/menu/swahili-mains/beef-pilau-plated.jpg",
+      "width": 1170,
+      "height": 1560,
+      "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADQAQCdASoMABAAAwBSJbACdAEObixLgAD+7R2ZAsP9qM+E3sezwG3mSTFIx5PO9Q/LEaeZ7O3qtK2l84qpvmZcB6Cw7GPfpu43ZBGeYgpWcv9/dAAAAA==",
+      "alt": "Plated Swahili Beef Pilau served with tender spiced beef, fresh kachumbari, whole sweet banana, and two chilli sauce ramekins",
+      "label": "Beef Pilau Plated",
+      "objectPosition": "center"
+    },
+    "dish-pilau-table": {
+      "src": "/media/images/menu/swahili-mains/beef-pilau-table.webp",
+      "fallbackSrc": "/media/images/menu/swahili-mains/beef-pilau-table.jpg",
+      "width": 1170,
+      "height": 1560,
+      "blurDataURL": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAAAQAgCdASoMABAAAwBSJbACdAELXrTnYeIAAP7mdEtt1C5W/tm689fyOYUdgcyOZJlss7CxBPrZh7OSEeOG8psAsLvtua3lu4gZW4AA",
+      "alt": "Swahili Beef Pilau plated on a warm wooden bistro table beside dried floral decor and colourful kitenge chair",
+      "label": "Swahili Pilau Table",
+      "objectPosition": "center"
+    },
+    "dish-biryani": {
+      "src": "/media/images/menu/swahili-mains/chicken-biryani-plated.webp",
+      "fallbackSrc": "/media/images/menu/swahili-mains/chicken-biryani-plated.jpg",
+      "width": 1170,
+      "height": 1560,
+      "blurDataURL": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAwAgCdASoMABAAAwBSJbACdADdlqi12c/AAAD+qjl/uj44/frbfZfmcAsgeD6VA3wdbV0xIiSBJNPi5GLRMtLIT69Ut7BnVVt2iHrrwr3eFYAA",
+      "alt": "Vibrant saffron-spiced Swahili Chicken Biryani with tender braised chicken on a white ceramic plate",
+      "label": "Chicken Biryani",
+      "objectPosition": "center"
+    },
+    "dish-chapatis": {
+      "src": "/media/images/menu/swahili-mains/carrot-chapatis-spread.webp",
+      "fallbackSrc": "/media/images/menu/swahili-mains/carrot-chapatis-spread.jpg",
+      "width": 1170,
+      "height": 1560,
+      "blurDataURL": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADwAQCdASoMABAAAwBSJbACdADck5aQjdoA/cTlKjEEVjTTOx72bD4iLabm6KV+EA7X1zWKmHjatFzH8VeaL+m9h+lmfbUgwTHuHQxj+ePRyQ4AAAA=",
+      "alt": "Flaky golden Kenyan carrot chapatis held over a Swahili lunch table of biryani, pilau, and katlesi",
+      "label": "Golden Carrot Chapatis",
+      "objectPosition": "center"
+    },
+    "dish-tilapia": {
+      "src": "/media/images/hero/nana-hero-dining-spread.webp",
+      "fallbackSrc": "/media/images/hero/nana-hero-dining-spread.jpg",
+      "width": 1440,
+      "height": 1440,
+      "blurDataURL": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQAgCdASoQABAAAwBSJbACdADpNG4eVbfAAP7tHrifeP9YUHBiW7H3Z/07fA1Gr5qWqiNygaN3Uk1t7GbzC2OX/AOoCl88gjiUef2u/apqkJKzOubWGc/WV1uGuAAA",
+      "alt": "Whole tilapia in coconut sauce plated on a fish dish with ugali, creamed spinach, fruit salad, and fresh mango juice at Nana Swahili Restaurant",
+      "label": "Whole Tilapia Coconut Spread",
+      "objectPosition": "center"
+    },
+    "dish-tilapia-tomato": {
+      "src": "/media/images/menu/lunch-dinner/tilapia-samosas-feast.webp",
+      "fallbackSrc": "/media/images/menu/lunch-dinner/tilapia-samosas-feast.jpg",
+      "width": 1170,
+      "height": 1560,
+      "blurDataURL": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAwAgCdASoMABAAAwBSJagCdAEQLTRFY7gQAAD+yeNNSTUEZwsKa94zv1HwrN6ZUGCdOJqdyujGXr7LKaiJMtjeHpGcu/lt4FO663KModpDkqPYAAA=",
+      "alt": "Nana lunch spread featuring whole tilapia in rich tomato-coconut sauce, creamed spinach, ugali, crispy beef samosas, and sausages",
+      "label": "Whole Tilapia & Samosas",
+      "objectPosition": "center"
+    },
+    "dish-tilapia-fried": {
+      "src": "/media/video-stills/hero-tilapia-biryani-spread.webp",
+      "fallbackSrc": "/media/video-stills/hero-tilapia-biryani-spread.jpg",
+      "width": 720,
+      "height": 1280,
+      "blurDataURL": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADwAQCdASoJABAAAwBSJbACdAELY7gMpUAA/k1tikDJT9FsLmFf6iud9BmS/hjSibhqslj938Xa1sLcFIDYTlPa2abn2aiHkqA1AAAA",
+      "alt": "Overhead spread of whole fried tilapia with chilli dip and saffron chicken biryani on Nana's dining table",
+      "label": "Whole Tilapia & Biryani",
+      "objectPosition": "center"
+    },
+    "dish-croquettes": {
+      "src": "/media/images/menu/starters/croquettes-fish-fingers.webp",
+      "fallbackSrc": "/media/images/menu/starters/croquettes-fish-fingers.jpg",
+      "width": 1200,
+      "height": 1600,
+      "blurDataURL": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAQAgCdASoMABAAAwBSJagCdADdqx7xRpYAAPzjP9X3SBTsUZbOq6NLraM9KI9BChWV1HdUNVmqtIRRJxgqDHis9FkhnBdSO2haaCcNwroNLMZ0gAA=",
+      "alt": "Wooden serving paddles holding crispy red snapper fish fingers and golden chicken croquettes with three dipping sauces",
+      "label": "Fish Fingers & Croquettes",
+      "objectPosition": "center"
+    },
+    "dish-katlesi": {
+      "src": "/media/images/menu/starters/katlesi-croquettes-plate.webp",
+      "fallbackSrc": "/media/images/menu/starters/katlesi-croquettes-plate.jpg",
+      "width": 1170,
+      "height": 1560,
+      "blurDataURL": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADQAQCdASoMABAAAwBSJbACdAEDfRGlcAD9tYz+VOyDawhc+YWtgpvEImCpOkhl4LYMZNX+162a3qDH14PefpWsupH3w7dfdoMiV3PE78LDUAAA",
+      "alt": "Plate of five crisp Swahili katlesi croquettes arranged around a spiced dipping sauce",
+      "label": "Swahili Katlesi",
+      "objectPosition": "center"
+    },
+    "dish-platter": {
+      "src": "/media/images/menu/lunch-dinner/chicken-sharing-platter.webp",
+      "fallbackSrc": "/media/images/menu/lunch-dinner/chicken-sharing-platter.jpg",
+      "width": 1280,
+      "height": 1280,
+      "blurDataURL": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAQAgCdASoQABAAAwBSJbACdLoAAq44DjgAAM4lWOj8409IbcZ4IPdL+HBTsWHNiKEksSXTExYk5igdunTZoL9/uicjZZ4zOnQ/Dj15QPnIVygA",
+      "alt": "Generous wooden bowl chicken sharing platter with grilled chicken, crispy tenders, glazed BBQ wings, and fresh slaw",
+      "label": "Chicken Sharing Platter",
+      "objectPosition": "center"
+    },
+    "dish-ribs": {
+      "src": "/media/video-stills/bbq-ribs-butcher-paper.webp",
+      "fallbackSrc": "/media/video-stills/bbq-ribs-butcher-paper.jpg",
+      "width": 720,
+      "height": 1280,
+      "blurDataURL": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAAAQAgCdASoJABAAAwBSJbACdAEOeITofWCAAP7s322OIDwwnH0KVxdZri5EKhjOxc73dO+9Kj4eAj+iBupP4TORuKX6B9O7AAA=",
+      "alt": "BBQ by Nana platter of glazed goat ribs, steak chop, wings, sausages, and fiery chilli dip plated on crisp butcher paper",
+      "label": "BBQ Ribs & Choma Platter",
+      "objectPosition": "center"
+    },
+    "bbq-ribs-closeup": {
+      "src": "/media/video-stills/bbq-ribs-closeup.webp",
+      "fallbackSrc": "/media/video-stills/bbq-ribs-closeup.jpg",
+      "width": 720,
+      "height": 1280,
+      "blurDataURL": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADwAQCdASoJABAAAwBSJZACdAEO9GmFqUAA/vQ1ga2bboZpY4lif9LCoMfaLY3D03Vj2vd+w6t6wHBVqAA=",
+      "alt": "Close-up of glossy flame-seared spiced goat ribs with roasted potato wedges and house chilli sauce",
+      "label": "Spiced Goat Ribs",
+      "objectPosition": "center"
+    },
+    "bbq-chef-plating": {
+      "src": "/media/video-stills/bbq-chef-plating.webp",
+      "fallbackSrc": "/media/video-stills/bbq-chef-plating.jpg",
+      "width": 720,
+      "height": 1280,
+      "blurDataURL": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAAAQAgCdASoJABAAAwBSJZACdAEXZt8ybDKIAP6tka6urtV7iYMwRCKhjOMNnDZh7APVMyhaHQ/acZJNA2/q0T5VUAA=",
+      "alt": "Chef plating freshly grilled BBQ wings and ribs onto butcher paper by the bar",
+      "label": "Chef Plating BBQ",
+      "objectPosition": "center"
+    },
+    "bbq-skewers": {
+      "src": "/media/images/bbq/bbq-beef-skewers.webp",
+      "fallbackSrc": "/media/images/bbq/bbq-beef-skewers.jpg",
+      "width": 1440,
+      "height": 960,
+      "blurDataURL": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADwAQCdASoQAAsAAwBSJbACdAC4dYovZcgA+MDCWUElWwAGSn+n3FseT6cq2WDrPainb+RCS2dhxRq9tW4cA/RhZIk1QAAA",
+      "alt": "Flame-charred marinated beef skewers threaded with bell peppers and red onions on dark slate beside crisp salad",
+      "label": "BBQ Beef Skewers",
+      "objectPosition": "center"
+    },
+    "drinks-bar": {
+      "src": "/media/images/drinks/spicy-pineapple-margarita.webp",
+      "fallbackSrc": "/media/images/drinks/spicy-pineapple-margarita.jpg",
+      "width": 1200,
+      "height": 1600,
+      "blurDataURL": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAAAQAgCdASoMABAAAwBSJbACdAEPDKoz1j+AAP7zKuKbm+MUqsjiDHGjYOX+SaW/HxneWZw7VQPK6WEO5ejAAAAA",
+      "alt": "Chilled Spicy Pineapple Margarita cocktail glowing beside a brass table lamp in Nana's moody evening bar",
+      "label": "Spicy Pineapple Margarita",
+      "objectPosition": "center"
+    },
+    "drinks-bartender-strain": {
+      "src": "/media/video-stills/drinks-bartender-strain.webp",
+      "fallbackSrc": "/media/video-stills/drinks-bartender-strain.jpg",
+      "width": 720,
+      "height": 1280,
+      "blurDataURL": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAACwAQCdASoJABAAAwBSJYgCdAD0XXTgAP7lrT7SR0cvJ3mbRQ9Aw4wPLmRWn3Lhs9iAtHlGO/J4EAAA",
+      "alt": "Nana bartender straining a freshly shaken cocktail into a chilled martini glass",
+      "label": "Bartender Crafting Cocktail",
+      "objectPosition": "50% 20%"
+    },
+    "drinks-bartender-pour": {
+      "src": "/media/video-stills/drinks-bartender-pour.webp",
+      "fallbackSrc": "/media/video-stills/drinks-bartender-pour.jpg",
+      "width": 720,
+      "height": 1280,
+      "blurDataURL": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADQAQCdASoJABAAAwBSJbACdAELXMrUAAD+49YVag0E7PG78qn1E0DujxlY3xuiaM2J8OC/7mAAAA==",
+      "alt": "Nana bartender in branded polo pouring a bright berry cocktail over ice",
+      "label": "Cocktail Pour at Nana Bar",
+      "objectPosition": "50% 20%"
+    },
+    "drinks-wine-lamp": {
+      "src": "/media/video-stills/drinks-wine-candlelight.webp",
+      "fallbackSrc": "/media/video-stills/drinks-wine-candlelight.jpg",
+      "width": 720,
+      "height": 1280,
+      "blurDataURL": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADwAQCdASoJABAAAwBSJbACdAEPDmnkWcAA/vnELDnAQNv+ecMzD7MSU1HHILunub+KL5uoOQQlQAAA",
+      "alt": "White wine poured at a warm lamp-lit evening table at Nana Swahili Restaurant",
+      "label": "Evening Wine Service",
+      "objectPosition": "center"
+    },
+    "breakfast-spread": {
+      "src": "/media/images/menu/breakfast/breakfast-spread-flyer.webp",
+      "fallbackSrc": "/media/images/menu/breakfast/breakfast-spread-flyer.jpg",
+      "width": 1170,
+      "height": 1560,
+      "blurDataURL": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAAAQAgCdASoMABAAAwBSJbACdAEVjWFRZhOQAP7BhPPvyXcqZLbTjL/b8KU3+pFsiL+TEhKAvowb+fiz1V1Bpu/wLO1hG3Dy0AAAAA==",
+      "alt": "Breakfast at Nana featuring iced caramel smoothie, stuffed crepes, and avocado toast with poached egg",
+      "label": "Breakfast at Nana",
+      "objectPosition": "center"
+    },
+    "breakfast-coffee": {
+      "src": "/media/images/menu/breakfast/banana-bread-iced-coffee.webp",
+      "fallbackSrc": "/media/images/menu/breakfast/banana-bread-iced-coffee.jpg",
+      "width": 1170,
+      "height": 1541,
+      "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAwAgCdASoMABAAAwBSJbACdAEXY5RLU8liwAD+ti/4xJ44iqw+peEFeJrC8AIcwZP3krxCOkDLTpWAZigUWj6+yR07ZYEf4D/3NhDgQIAAAA==",
+      "alt": "Iced coffee, latte art cappuccino, and freshly baked banana bread with berries on the Westlands balcony",
+      "label": "Banana Bread & Coffee",
+      "objectPosition": "center"
+    },
+    "waffles-neon": {
+      "src": "/media/images/home/nana-waffles-neon-backdrop.webp",
+      "fallbackSrc": "/media/images/home/nana-waffles-neon-backdrop.jpg",
+      "width": 1170,
+      "height": 1170,
+      "blurDataURL": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADQAQCdASoQABAAAwBSJbACdAEI6vUwAAD+tAimjgry299W9PKPHE6sLp5k37wB3Cagrdh3uXruwBAkobFbNK+2YogItOA11WeRpjm2NqGy5KPgcXcNzl2BvLIAAA==",
+      "alt": "Golden crisp waffles topped with vanilla ice cream and strawberries with the illuminated Nana Swahili Restaurant sign in background",
+      "label": "Waffles & Nana Sign",
+      "objectPosition": "center"
+    },
+    "waffles-overhead": {
+      "src": "/media/images/menu/breakfast/waffles-ice-cream-overhead.webp",
+      "fallbackSrc": "/media/images/menu/breakfast/waffles-ice-cream-overhead.jpg",
+      "width": 1170,
+      "height": 1170,
+      "blurDataURL": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAwAgCdASoQABAAAwBSJaACdAD6fNMuBCfZAAD+fRwhE0fXqlAcVFanG7scmyi6GiruDL838P5XyyXLv0mn917GS6zDBhm8PNNvt+DdXLRlpVLvVAJiB0GwAAA=",
+      "alt": "Overhead view of warm waffles dusted with icing sugar, fresh strawberries, grapes, and two ice cream scoops",
+      "label": "Waffles & Ice Cream",
+      "objectPosition": "center"
+    },
+    "interior-lattice": {
+      "src": "/media/images/gallery/interior-lattice-nook.webp",
+      "fallbackSrc": "/media/images/gallery/interior-lattice-nook.jpg",
+      "width": 1440,
+      "height": 960,
+      "blurDataURL": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAAAQAgCdASoQAAsAAwBSJZACdAD2PPmdDE8AAPucqBpSiLQD8VcoOs8tHVxkpfJvcBxFhdgrhSRj88AA",
+      "alt": "Intimate dark-wood dining corner framed by geometric lattice partitions and woven rattan seating at Nana Swahili Restaurant",
+      "label": "Lattice Indoor Nook",
+      "objectPosition": "center"
+    },
+    "outdoor-terrace": {
+      "src": "/media/images/gallery/outdoor-balcony-terrace.webp",
+      "fallbackSrc": "/media/images/gallery/outdoor-balcony-terrace.jpg",
+      "width": 1200,
+      "height": 1600,
+      "blurDataURL": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADwAQCdASoMABAAAwBSJbACdADcl6Ejv8AA/uRleJ2Y/6x0crGsdaqyC+e9puIGeBU9eQtBpseIWm7ecs6ImzWS+6IAAA==",
+      "alt": "Outdoor balcony terrace tables with trailing greenery and bright natural light at Nana Swahili Restaurant Westlands",
+      "label": "Westlands Balcony Terrace",
+      "objectPosition": "center"
+    },
+    "delivery-bowls": {
+      "src": "/media/video-stills/order-delivery-biryani-bowls.webp",
+      "fallbackSrc": "/media/video-stills/order-delivery-biryani-bowls.jpg",
+      "width": 720,
+      "height": 1280,
+      "blurDataURL": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAAAwAgCdASoJABAAAwBSJbACdEf/gbarXFEKgAD+ztBmMs/v6sON+9nKB1BkG2LVYvB3VgNmP+cRMuWC3QBbCC1aurRHMaJMq7ZdAAAA",
+      "alt": "Freshly packed takeaway bowls of Swahili biryani and rich beef curry ready for dispatch",
+      "label": "Packed Biryani Takeaway Bowls",
+      "objectPosition": "center"
+    },
+    "delivery-rider": {
+      "src": "/media/video-stills/order-glovo-rider-dispatch.webp",
+      "fallbackSrc": "/media/video-stills/order-glovo-rider-dispatch.jpg",
+      "width": 720,
+      "height": 1280,
+      "blurDataURL": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAADwAQCdASoJABAAAwBSJZACdAD5ist5MAAA/nikEOJCfhTw68Tdc1W/vdcmo5mg4+cQhl34aiapcScauMEAAA==",
+      "alt": "Delivery rider receiving a branded Nana Swahili Restaurant takeaway order outside the restaurant",
+      "label": "Delivery Dispatch at Nana",
+      "objectPosition": "50% 20%"
+    },
+    "kilimani-promo": {
+      "src": "/media/images/home/nana-kilimani-branch-promo.webp",
+      "fallbackSrc": "/media/images/home/nana-kilimani-branch-promo.jpg",
+      "width": 1200,
+      "height": 1600,
+      "blurDataURL": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADwAQCdASoMABAAAwBSJbACdADyn9lMzUAA/vXqFNccr+2Y0uXJXd+khO9YnbDRrIR4iCHgNMC0YDTkC6rEtAJXm1o1ywJLdwrGQ/7hktZAwAAA",
+      "alt": "Nana Swahili Restaurant Kilimani branch flyer showing Timau Plaza location, Uber Eats availability, and 0741 305 098 direct order line",
+      "label": "Kilimani Branch — Timau Plaza",
+      "objectPosition": "center"
+    },
+    "hero-chicken-fries": {
+      "src": "/media/video-stills/hero-glazed-chicken-fries.webp",
+      "fallbackSrc": "/media/video-stills/hero-glazed-chicken-fries.jpg",
+      "width": 720,
+      "height": 1280,
+      "blurDataURL": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAAAQAgCdASoJABAAAwBSJbACdADcoeuPQMbcAP033b8+VSJ85TZklcMT6xcTsA8sw5WjJu6CPeV9f6/eVx8eHt88MMiBw7uR7OAAAA==",
+      "alt": "Glazed sesame roast chicken with golden fries in a wire basket and fresh kachumbari at Nana Swahili Restaurant",
+      "label": "Glazed Chicken & Fries",
+      "objectPosition": "center"
+    },
+    "interior-lattice-stools": {
+      "src": "/media/video-stills/hero-interior-lattice-stools.webp",
+      "fallbackSrc": "/media/video-stills/hero-interior-lattice-stools.jpg",
+      "width": 720,
+      "height": 1280,
+      "blurDataURL": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAACwAQCdASoJABAAAwBSJQBOgBs2AX7gAPVRpFdcfOnT4IkiVIAJ0hbHoD3V7wpbzAil71QA",
+      "alt": "Warm indoor dining nook with geometric black lattice screen and woven bar stools",
+      "label": "Lattice Dining Bar Corner",
+      "objectPosition": "center"
     },
     "dish-curry": {
       "src": null,
       "alt": "Creamy Coconut Chicken and Beef Curry with warm chapatis and coconut rice",
       "theme": "coconut-curry",
-      "label": "Coconut Curries"
-    },
-    "dish-biryani": {
-      "src": null,
-      "alt": "Layered Swahili Chicken and Mutton Biryani aromatic with coastal spices",
-      "theme": "biryani",
-      "label": "Swahili Biryani"
+      "label": "Coconut Curries (Photo pending)"
     },
     "dish-maharagwe": {
       "src": null,
       "alt": "Maharagwe ya Nazi — coastal yellow beans simmered in rich coconut cream with chapati",
       "theme": "maharagwe",
-      "label": "Maharagwe ya Nazi"
-    },
-    "dish-tilapia": {
-      "src": null,
-      "alt": "Whole Tilapia in Coconut Sauce served with ugali and creamed spinach",
-      "theme": "whole-tilapia",
-      "label": "Whole Tilapia"
-    },
-    "dish-ribs": {
-      "src": null,
-      "alt": "Flame-grilled spiced goat ribs and T-bone choma platter from BBQ by Nana",
-      "theme": "bbq-grill",
-      "label": "Spiced Ribs & Choma"
-    },
-    "dish-platter": {
-      "src": null,
-      "alt": "Generous Swahili & BBQ sharing platter for groups and celebrations",
-      "theme": "sharing-platter",
-      "label": "Group Sharing Platter"
+      "label": "Maharagwe ya Nazi (Photo pending)"
     },
     "bbq-tbone": {
       "src": null,
       "alt": "BBQ by Nana signature flame-seared T-Bone steak with choma sides",
       "theme": "bbq-grill",
-      "label": "BBQ T-Bone Steak"
-    },
-    "bbq-skewers": {
-      "src": null,
-      "alt": "Spiced marinated Beef Skewers grilled over glowing charcoal embers",
-      "theme": "bbq-skewers",
-      "label": "BBQ Beef Skewers"
+      "label": "BBQ T-Bone Steak (Photo pending)"
     },
     "bbq-salmon": {
       "src": null,
       "alt": "Char-grilled Salmon fillet served with crisp garden side salad",
       "theme": "bbq-salmon",
-      "label": "BBQ Grilled Salmon"
-    },
-    "drinks-bar": {
-      "src": null,
-      "alt": "Handcrafted Dawa cocktail, Sangria jar, and chilled Happy Hour drinks at Nana's bar",
-      "theme": "bar-cocktails",
-      "label": "Bar & Happy Hour Cocktails"
+      "label": "BBQ Grilled Salmon (Photo pending)"
     }
   }
 }

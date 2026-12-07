@@ -1,74 +1,100 @@
 [
   {
+    "id": "gal-interior-wide",
+    "title": "Westlands Dining Room",
+    "caption": "Bright, contemporary dining space at Four Greenway, Westlands Road featuring kitenge cushions, woven pendant lamps, and Nana wall signage.",
+    "category": "Interior",
+    "aspect": "wide",
+    "imageId": "westlands-interior"
+  },
+  {
     "id": "gal-pilau",
-    "title": "Westlands Signature Beef Pilau",
-    "caption": "Slow-cooked coastal spiced rice on the bone with kachumbari, banana, and homemade chilli sauce.",
+    "title": "Swahili Beef Pilau",
+    "caption": "Slow-cooked coastal spiced rice on the bone with kachumbari, sweet banana, and two homemade chilli sauces.",
     "category": "Food",
     "aspect": "tall",
     "imageId": "dish-pilau"
   },
   {
-    "id": "gal-tilapia",
-    "title": "Whole Tilapia in Coconut Sauce",
-    "caption": "Crisp lake tilapia bathed in creamy coastal coconut gravy with creamed spinach and ugali.",
-    "category": "Food",
-    "aspect": "wide",
-    "imageId": "dish-tilapia"
+    "id": "gal-jazz-video",
+    "title": "Friday Jazz Nights (Video)",
+    "caption": "Live saxophone sessions and candlelit Happy Hour cocktails in Westlands.",
+    "category": "Jazz Nights",
+    "aspect": "tall",
+    "imageId": "jazz-sax-still",
+    "videoKey": "vid-events-jazz"
   },
   {
     "id": "gal-terrace",
-    "title": "Greenway Garden Terrace",
-    "caption": "Breezy outdoor seating at Four Greenway, Westlands Road — ideal for sunny lunches and dinner.",
+    "title": "Balcony Outdoor Seating",
+    "caption": "Breezy garden-edge balcony tables overlooking Westlands — sunlit for breakfast and breezy for evening dining.",
     "category": "Outdoor",
-    "aspect": "square",
-    "imageId": "private-dining"
-  },
-  {
-    "id": "gal-jazz",
-    "title": "Friday Jazz Nights",
-    "caption": "Live Nairobi jazz ensembles, warm lighting, and Happy Hour cocktails for two every Friday evening.",
-    "category": "Jazz Nights",
     "aspect": "tall",
-    "imageId": "jazz-nights"
+    "imageId": "outdoor-terrace"
   },
   {
-    "id": "gal-bbq",
-    "title": "BBQ by Nana — Flame Grill",
-    "caption": "Signature T-Bone steaks, beef skewers, and spiced goat ribs straight from the choma grill.",
+    "id": "gal-skewers",
+    "title": "BBQ by Nana — Beef Skewers",
+    "caption": "Char-grilled beef skewers with sweet peppers and red onions on dark slate.",
     "category": "Food",
     "aspect": "wide",
-    "imageId": "bbq-tbone"
+    "imageId": "bbq-skewers"
   },
   {
-    "id": "gal-interior",
-    "title": "Cozy Swahili Dining Room",
-    "caption": "Contemporary dark-wood seating, warm coastal palette, and family-friendly hospitality.",
+    "id": "gal-bbq-video",
+    "title": "BBQ by Nana — Platter Plating (Video)",
+    "caption": "Watch spiced goat ribs, wings, and roast potatoes plated hot onto butcher paper.",
+    "category": "Food",
+    "aspect": "tall",
+    "imageId": "dish-ribs",
+    "videoKey": "vid-bbq-ribs"
+  },
+  {
+    "id": "gal-lattice",
+    "title": "Cozy Lattice Dining Corner",
+    "caption": "Intimate geometric lattice partition tables ideal for date nights and small group dinners.",
     "category": "Interior",
-    "aspect": "square",
-    "imageId": "story-coastal"
+    "aspect": "wide",
+    "imageId": "interior-lattice"
   },
   {
-    "id": "gal-bar",
-    "title": "Dawa & Cocktail Bar",
-    "caption": "Signature Dawa cocktails, Sangria jars, mocktails, and fine wines poured nightly.",
+    "id": "gal-margarita",
+    "title": "Spicy Pineapple Margarita",
+    "caption": "Handcrafted cocktails under warm brass table lamps at Nana's evening bar.",
     "category": "Jazz Nights",
-    "aspect": "square",
+    "aspect": "tall",
     "imageId": "drinks-bar"
   },
   {
-    "id": "gal-platter",
-    "title": "Swahili Sharing Platters",
-    "caption": "Mahamri, mbaazi, grilled meats, curries, and biryani curated for celebrations and corporate tables.",
-    "category": "Food",
-    "aspect": "wide",
-    "imageId": "dish-platter"
-  },
-  {
-    "id": "gal-maharagwe",
-    "title": "Maharagwe ya Nazi & Chapati",
-    "caption": "Beloved coastal yellow beans simmered in coconut cream with flaky pan-griddled chapatis.",
+    "id": "gal-tilapia",
+    "title": "Whole Tilapia Coconut Spread",
+    "caption": "Whole lake tilapia bathed in rich coastal sauce with ugali, creamed spinach, fruit salad, and fresh mango juice.",
     "category": "Food",
     "aspect": "square",
-    "imageId": "dish-maharagwe"
+    "imageId": "dish-tilapia"
+  },
+  {
+    "id": "gal-chef",
+    "title": "Hospitality From Our Kitchen",
+    "caption": "Nana's chef presenting grilled skewers and glazed fish platters fresh off the pass.",
+    "category": "Interior",
+    "aspect": "tall",
+    "imageId": "story-coastal"
+  },
+  {
+    "id": "gal-waffles",
+    "title": "Warm Waffles & Ice Cream",
+    "caption": "Freshly griddled waffles with strawberries, grapes, and two scoops under Nana's warm dining glow.",
+    "category": "Food",
+    "aspect": "square",
+    "imageId": "waffles-neon"
+  },
+  {
+    "id": "gal-swahili-table",
+    "title": "The Swahili Table — Private Dining",
+    "caption": "Custom group tables dressed with coastal runners for wine pairings, birthdays, and corporate dinners.",
+    "category": "Interior",
+    "aspect": "tall",
+    "imageId": "private-dining"
   }
 ]

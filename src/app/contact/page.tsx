@@ -19,6 +19,8 @@ import {
   siteConfig,
 } from "@/lib/site-config";
 import { SwahiliPattern } from "@/components/brand/SwahiliPattern";
+import { MediaSlot } from "@/components/ui/MediaSlot";
+import { LocationMapEmbed } from "@/components/ui/LocationMapEmbed";
 
 export const metadata = buildPageMetadata({
   title: "Contact & Locations — Westlands Road & Kilimani, Nairobi",
@@ -202,20 +204,26 @@ export default function ContactPage() {
               </div>
             </div>
 
-            <div className="overflow-hidden rounded-3xl border border-[#DFD0BA] bg-[#F1E6D4]">
-              <iframe
-                title="Westlands location map for Nana Swahili Restaurant"
-                src={`https://www.openstreetmap.org/export/embed.html?bbox=${primary.osmEmbedBounds}&layer=mapnik&marker=${primary.coordinates.lat},${primary.coordinates.lng}`}
-                className="h-72 w-full border-0"
-                loading="lazy"
+            <div className="overflow-hidden rounded-3xl border border-[#DFD0BA] bg-white shadow-xs">
+              <MediaSlot
+                slotId="westlands-interior"
+                aspectClass="aspect-[16/10]"
+                sizes="(max-width: 1024px) 100vw, 45vw"
               />
-              <div className="flex items-center justify-between bg-[#0D090A] px-5 py-3 text-xs text-[#FAF5EB]">
-                <span>{primary.addressLine}, Nairobi</span>
-                <Link href="/reservations" className="font-bold text-[#EAB32E] hover:underline">
-                  Book a table &rarr;
-                </Link>
-              </div>
+              <p className="px-5 py-3 text-xs font-medium text-[#58494C]">
+                Inside our sunlit Westlands dining room at Four Greenway, Westlands Road.
+              </p>
             </div>
+
+            <LocationMapEmbed
+              title="Westlands location map for Nana Swahili Restaurant"
+              address={`${primary.addressLine}, Nairobi`}
+              osmEmbedBounds={primary.osmEmbedBounds}
+              lat={primary.coordinates.lat}
+              lng={primary.coordinates.lng}
+              googleMapsUrl={primary.googleMapsUrl}
+              heightClass="h-72"
+            />
           </div>
         </div>
       </section>

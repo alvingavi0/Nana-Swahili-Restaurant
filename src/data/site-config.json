@@ -42,7 +42,7 @@
     ],
     "happyHour": {
       "display": "Happy Hour Cocktail Specials (For 2)",
-      "note": "TODO: Confirm exact daily Happy Hour window with restaurant management."
+      "note": "TODO: Confirm exact daily Happy Hour window & days with management (supplied reels cite everyday 4-7 PM, Mon-Fri 4-7 PM, and Tue/Thu 4-7 PM)."
     }
   },
   "locations": [
@@ -73,11 +73,11 @@
     },
     {
       "id": "kilimani",
-      "name": "Kilimani Branch (Reported)",
+      "name": "Kilimani Branch (Timau Plaza)",
       "isPrimary": false,
       "enabled": true,
-      "confirmed": false,
-      "statusNote": "Second branch reported at Timau Plaza, Kilimani — confirm operating status, hours, and exact suite with owner.",
+      "confirmed": true,
+      "statusNote": "Open at Timau Plaza, Kilimani — delivery daily 8:00 AM – 9:30 PM & Uber Eats. Call +254 741 305 098 for Kilimani direct orders.",
       "addressLine": "Timau Plaza, Kilimani",
       "neighborhood": "Kilimani",
       "city": "Nairobi",
@@ -85,13 +85,14 @@
       "coordinates": {
         "lat": -1.2921,
         "lng": 36.7875,
-        "TODO_VERIFY_PIN": "Verify Timau Plaza Kilimani branch pin and active hours."
+        "TODO_VERIFY_PIN": "Verify Timau Plaza Kilimani branch rooftop GPS pin."
       },
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Timau+Plaza+Kilimani+Nairobi",
       "osmEmbedBounds": "36.780,-1.298,36.795,-1.286",
       "amenities": [
-        "Kilimani dining room (details pending confirmation)",
-        "Call +254 712 105 127 to confirm seating & availability"
+        "Open daily for delivery 8:00 AM – 9:30 PM",
+        "Direct order line: +254 741 305 098",
+        "Available on Uber Eats"
       ]
     }
   ],
@@ -120,7 +121,7 @@
       "name": "Uber Eats",
       "url": "https://www.ubereats.com/ke",
       "isPlaceholderUrl": true,
-      "note": "Placeholder link — replace with Nana Swahili Restaurant's live Uber Eats store URL.",
+      "note": "Confirmed active partner (store deep-link URL pending from owner).",
       "eta": "25–40 min in Westlands & Kilimani"
     },
     {

@@ -2,9 +2,10 @@ import React from "react";
 import Link from "next/link";
 import { Wine, Sparkles, CalendarCheck } from "lucide-react";
 import { buildPageMetadata } from "@/lib/seo";
-import { getMenuBySection, siteConfig } from "@/lib/site-config";
+import { getMenuBySection, siteConfig, assetsManifest } from "@/lib/site-config";
 import { DrinksExplorer } from "@/components/drinks/DrinksExplorer";
 import { MediaSlot } from "@/components/ui/MediaSlot";
+import { SmartVideo } from "@/components/ui/SmartVideo";
 
 export const metadata = buildPageMetadata({
   title: "Drinks, Cocktails, Happy Hour, Wine & Bar Menu",
@@ -57,9 +58,15 @@ export default function DrinksPage() {
             </div>
 
             <div className="lg:col-span-5">
-              <MediaSlot
-                slotId="drinks-bar"
-                aspectClass="aspect-[16/10]"
+              <SmartVideo
+                mp4Src={assetsManifest.videos["vid-drinks-bar"].mp4Src}
+                posterSrc={assetsManifest.videos["vid-drinks-bar"].posterSrc}
+                posterBlurDataURL={assetsManifest.videos["vid-drinks-bar"].posterBlurDataURL}
+                alt={assetsManifest.videos["vid-drinks-bar"].alt}
+                title={assetsManifest.videos["vid-drinks-bar"].title}
+                priorityPoster
+                ambientLoop
+                aspectClass="aspect-[4/3]"
                 sizes="(max-width: 1024px) 100vw, 42vw"
                 className="rounded-3xl border border-[#EAB32E]/35 shadow-2xl"
               />
@@ -68,7 +75,31 @@ export default function DrinksPage() {
         </div>
       </section>
 
-      <section className="mx-auto max-w-7xl px-4 py-12 pb-20 sm:px-6 lg:px-8">
+      <section className="mx-auto max-w-7xl px-4 pt-10 sm:px-6 lg:px-8">
+        <div className="grid gap-4 sm:grid-cols-3">
+          {[
+            { slot: "drinks-bar", caption: "Spicy Pineapple Margarita" },
+            { slot: "drinks-bartender-pour", caption: "Signature Cocktails Mixed Fresh" },
+            { slot: "drinks-wine-lamp", caption: "Evening Wine Service" },
+          ].map((b) => (
+            <div
+              key={b.slot}
+              className="overflow-hidden rounded-2xl border border-white/12 bg-white/[0.03]"
+            >
+              <MediaSlot
+                slotId={b.slot}
+                aspectClass="aspect-[16/10]"
+                sizes="(max-width: 640px) 100vw, 33vw"
+              />
+              <p className="px-4 py-2.5 text-xs font-semibold text-[#EAB32E]">
+                {b.caption}
+              </p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-7xl px-4 py-10 pb-20 sm:px-6 lg:px-8">
         <DrinksExplorer
           barItems={barItems}
           softAndCafeItems={softAndCafeItems}

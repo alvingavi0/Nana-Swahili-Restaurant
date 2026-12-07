@@ -2,12 +2,16 @@ import React from "react";
 import Link from "next/link";
 import { UtensilsCrossed, CalendarCheck, Home } from "lucide-react";
 import { SwahiliPattern } from "@/components/brand/SwahiliPattern";
+import { BrandLogo } from "@/components/brand/BrandLogo";
 
 export default function NotFound() {
   return (
     <div className="hero-gradient relative flex min-h-[70vh] items-center justify-center overflow-hidden px-4 py-20 text-center text-[#FAF5EB]">
       <SwahiliPattern variant="backdrop" className="absolute inset-0 opacity-45" />
       <div className="relative max-w-xl space-y-6">
+        <div className="flex justify-center">
+          <BrandLogo tone="light" size="lg" />
+        </div>
         <p className="font-script text-3xl text-[#EAB32E]">Pole sana!</p>
         <h1 className="font-display text-5xl font-bold text-white sm:text-6xl">
           404 &mdash; Table Not Found

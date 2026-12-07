@@ -86,6 +86,41 @@ export class LocalJsonReservationProvider implements ReservationProvider {
   }
 }
 
+export function buildBrandedEmailHtml(subject: string, summaryLines: string[]): string {
+  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") || "http://localhost:3000";
+  const esc = (s: string) =>
+    s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  const listItems = summaryLines
+    .map((line) => `<li style="margin:6px 0;color:#1A1415;">${esc(line)}</li>`)
+    .join("");
+
+  return `<!DOCTYPE html>
+<html lang="en">
+<body style="margin:0;padding:24px;background:#FAF5EB;font-family:Arial,Helvetica,sans-serif;">
+  <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="max-width:580px;margin:0 auto;background:#FFFFFF;border-radius:16px;overflow:hidden;border:1px solid #DFD0BA;">
+    <tr>
+      <td style="background:#000000;padding:20px 24px;text-align:center;border-bottom:3px solid #EAB32E;">
+        <img src="${siteUrl}/media/brand/nana-logo-full@2x.png" alt="Nana Swahili Restaurant" width="110" height="110" style="display:block;margin:0 auto;border:0;" />
+      </td>
+    </tr>
+    <tr>
+      <td style="padding:24px;">
+        <h1 style="margin:0 0 12px;font-size:20px;color:#2B0810;">${esc(subject)}</h1>
+        <ul style="margin:0;padding-left:18px;font-size:14px;line-height:1.6;">
+          ${listItems}
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td style="background:#2B0810;color:#FAF5EB;padding:14px 24px;font-size:12px;text-align:center;">
+        Nana Swahili Restaurant &bull; Four Greenway, Westlands Road, Nairobi &bull; +254 712 105 127
+      </td>
+    </tr>
+  </table>
+</body>
+</html>`;
+}
+
 export async function sendNotificationEmail(payload: {
   subject: string;
   summaryLines: string[];
@@ -93,6 +128,7 @@ export async function sendNotificationEmail(payload: {
   const mode = process.env.EMAIL_PROVIDER ?? "console";
   const to = process.env.NOTIFICATION_TO_EMAIL ?? "reservations@dinewithnana.example";
   const from = process.env.NOTIFICATION_FROM_EMAIL ?? "noreply@dinewithnana.example";
+  const html = buildBrandedEmailHtml(payload.subject, payload.summaryLines);
 
   if (mode === "resend" && process.env.RESEND_API_KEY) {
     const res = await fetch("https://api.resend.com/emails", {
@@ -106,6 +142,7 @@ export async function sendNotificationEmail(payload: {
         to: [to],
         subject: payload.subject,
         text: payload.summaryLines.join("\n"),
+        html,
       }),
     }).catch(() => null);
 
@@ -116,7 +153,7 @@ export async function sendNotificationEmail(payload: {
     const res = await fetch(process.env.NOTIFICATION_WEBHOOK_URL, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ to, from, ...payload }),
+      body: JSON.stringify({ to, from, ...payload, html }),
     }).catch(() => null);
 
     return { delivered: Boolean(res?.ok), mode: "webhook" };
@@ -128,6 +165,7 @@ export async function sendNotificationEmail(payload: {
     from,
     subject: payload.subject,
     body: payload.summaryLines.join("\n"),
+    html,
     queuedAt: new Date().toISOString(),
   });
 

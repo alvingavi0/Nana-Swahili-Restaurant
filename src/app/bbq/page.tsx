@@ -2,12 +2,13 @@ import React from "react";
 import Link from "next/link";
 import { Flame, Phone, MessageCircle, Award } from "lucide-react";
 import { buildPageMetadata } from "@/lib/seo";
-import { buildWhatsAppUrl, getMenuBySection, siteConfig } from "@/lib/site-config";
+import { buildWhatsAppUrl, getMenuBySection, siteConfig, assetsManifest } from "@/lib/site-config";
 import { formatKES } from "@/lib/menu-schema";
 import { BbqLogo } from "@/components/brand/BrandLogo";
 import { FlameMotif } from "@/components/brand/FlameMotif";
 import { BbqMenuExplorer } from "@/components/bbq/BbqMenuExplorer";
 import { MediaSlot } from "@/components/ui/MediaSlot";
+import { SmartVideo } from "@/components/ui/SmartVideo";
 
 export const metadata = buildPageMetadata({
   title: "BBQ by Nana — Choma, Steaks, Skewers & Grills in Westlands",
@@ -66,8 +67,15 @@ export default function BbqPage() {
 
             <div className="lg:col-span-5">
               <div className="rounded-3xl border-2 border-[#1C1917] bg-white p-3 shadow-lg">
-                <MediaSlot
-                  slotId="bbq-tbone"
+                <SmartVideo
+                  mp4Src={assetsManifest.videos["vid-bbq-ribs"].mp4Src}
+                  webmSrc={assetsManifest.videos["vid-bbq-ribs"].webmSrc}
+                  posterSrc={assetsManifest.videos["vid-bbq-ribs"].posterSrc}
+                  posterBlurDataURL={assetsManifest.videos["vid-bbq-ribs"].posterBlurDataURL}
+                  alt={assetsManifest.videos["vid-bbq-ribs"].alt}
+                  title={assetsManifest.videos["vid-bbq-ribs"].title}
+                  priorityPoster
+                  ambientLoop
                   aspectClass="aspect-[4/3]"
                   sizes="(max-width: 1024px) 100vw, 42vw"
                   className="rounded-2xl"

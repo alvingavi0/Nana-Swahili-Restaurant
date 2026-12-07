@@ -29,6 +29,9 @@ import {
 import { SwahiliPattern } from "@/components/brand/SwahiliPattern";
 import { FlameMotif } from "@/components/brand/FlameMotif";
 import { MediaSlot } from "@/components/ui/MediaSlot";
+import { SmartVideo } from "@/components/ui/SmartVideo";
+import { LocationMapEmbed } from "@/components/ui/LocationMapEmbed";
+import { assetsManifest } from "@/lib/site-config";
 import {
   SignatureCarousel,
   type SignatureCardData,
@@ -53,16 +56,6 @@ const SIGNATURE_CARDS: SignatureCardData[] = [
     href: "/menu",
   },
   {
-    id: "sig-curries",
-    title: "Coconut Chicken & Beef Curries",
-    subtitle:
-      "Slow-simmered coastal curries rich with fresh coconut cream, paired with Coconut Rice or 2 flaky Chapatis.",
-    priceLabel: "From KES 850",
-    badge: "Coastal Favorite",
-    imageId: "dish-curry",
-    href: "/menu",
-  },
-  {
     id: "sig-biryani",
     title: "Chicken, Mutton & Veggie Biryani",
     subtitle:
@@ -70,16 +63,6 @@ const SIGNATURE_CARDS: SignatureCardData[] = [
     priceLabel: "From KES 700",
     badge: "Chef's Choice",
     imageId: "dish-biryani",
-    href: "/menu",
-  },
-  {
-    id: "sig-maharagwe",
-    title: "Maharagwe ya Nazi",
-    subtitle:
-      "Beloved coastal yellow beans simmered gently in cardamom-infused coconut milk. Comforting, vegan, unforgettable.",
-    priceLabel: "From KES 500",
-    badge: "Vegan Classic",
-    imageId: "dish-maharagwe",
     href: "/menu",
   },
   {
@@ -106,11 +89,31 @@ const SIGNATURE_CARDS: SignatureCardData[] = [
     id: "sig-platter",
     title: "Group & Sharing Platters",
     subtitle:
-      "Curated feasts of mahamri, mbaazi, skewers, pilau, and choma built for celebrations, families, and Friday nights.",
+      "Curated feasts of chicken tenders, glazed wings, samosas, pilau, and choma built for celebrations and families.",
     priceLabel: "Custom / Group",
     badge: "Celebrations",
     imageId: "dish-platter",
     href: "/events",
+  },
+  {
+    id: "sig-curries",
+    title: "Carrot Chapatis & Coastal Starters",
+    subtitle:
+      "Flaky hand-rolled chapatis, crispy red snapper fish fingers, and katlesi paired with coastal coconut curries.",
+    priceLabel: "From KES 90",
+    badge: "Coastal Kitchen",
+    imageId: "dish-chapatis",
+    href: "/menu",
+  },
+  {
+    id: "sig-skewers",
+    title: "Flame-Grilled Beef Skewers",
+    subtitle:
+      "Marinated tender beef cubes threaded with sweet peppers and red onions straight off the BBQ by Nana grill.",
+    priceLabel: "KES 700",
+    badge: "BBQ Best Seller",
+    imageId: "bbq-skewers",
+    href: "/bbq",
   },
 ];
 
@@ -193,9 +196,15 @@ export default function HomePage() {
 
             <div className="lg:col-span-5">
               <div className="relative rounded-3xl border border-[#EAB32E]/35 bg-[#1B090E] p-2.5 shadow-2xl">
-                <MediaSlot
-                  slotId="hero-main"
-                  priority
+                <SmartVideo
+                  mp4Src={assetsManifest.videos["vid-hero-dining"].mp4Src}
+                  webmSrc={assetsManifest.videos["vid-hero-dining"].webmSrc}
+                  posterSrc={assetsManifest.videos["vid-hero-dining"].posterSrc}
+                  posterBlurDataURL={assetsManifest.videos["vid-hero-dining"].posterBlurDataURL}
+                  alt={assetsManifest.videos["vid-hero-dining"].alt}
+                  title={assetsManifest.videos["vid-hero-dining"].title}
+                  priorityPoster
+                  ambientLoop
                   aspectClass="aspect-[4/4.3]"
                   sizes="(max-width: 1024px) 100vw, 42vw"
                   className="rounded-2xl"
@@ -377,7 +386,7 @@ export default function HomePage() {
             </div>
             <div className="lg:col-span-5">
               <MediaSlot
-                slotId="bbq-tbone"
+                slotId="bbq-skewers"
                 aspectClass="aspect-[4/3]"
                 sizes="(max-width: 1024px) 100vw, 40vw"
                 className="rounded-2xl border border-[#1C1917]/20"
@@ -505,7 +514,7 @@ export default function HomePage() {
         </div>
 
         <div className="mt-7 grid grid-cols-2 gap-4 md:grid-cols-4">
-          {["dish-pilau", "dish-tilapia", "drinks-bar", "jazz-nights"].map((slot) => (
+          {["dish-pilau-table", "drinks-bar", "waffles-neon", "outdoor-terrace"].map((slot) => (
             <Link
               key={slot}
               href="/gallery"
@@ -592,25 +601,14 @@ export default function HomePage() {
             </div>
 
             <div className="lg:col-span-7">
-              <div className="overflow-hidden rounded-3xl border border-[#DFD0BA] bg-[#F1E6D4] shadow-sm">
-                <iframe
-                  title="Map showing Nana Swahili Restaurant at Four Greenway, Westlands Road, Nairobi"
-                  src={`https://www.openstreetmap.org/export/embed.html?bbox=${primary.osmEmbedBounds}&layer=mapnik&marker=${primary.coordinates.lat},${primary.coordinates.lng}`}
-                  className="h-[340px] w-full border-0 sm:h-[400px]"
-                  loading="lazy"
-                />
-                <div className="flex flex-wrap items-center justify-between gap-3 bg-[#0D090A] px-5 py-3 text-xs text-[#FAF5EB]">
-                  <span>{primary.addressLine}, Westlands, Nairobi</span>
-                  <a
-                    href={primary.googleMapsUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="font-bold text-[#EAB32E] hover:underline"
-                  >
-                    Open in Google Maps &rarr;
-                  </a>
-                </div>
-              </div>
+              <LocationMapEmbed
+                title="Map showing Nana Swahili Restaurant at Four Greenway, Westlands Road, Nairobi"
+                address={`${primary.addressLine}, Westlands, Nairobi`}
+                osmEmbedBounds={primary.osmEmbedBounds}
+                lat={primary.coordinates.lat}
+                lng={primary.coordinates.lng}
+                googleMapsUrl={primary.googleMapsUrl}
+              />
             </div>
           </div>
         </div>

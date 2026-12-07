@@ -5,6 +5,7 @@ import { buildPageMetadata } from "@/lib/seo";
 import { getPrimaryLocation, siteConfig } from "@/lib/site-config";
 import { SwahiliPattern } from "@/components/brand/SwahiliPattern";
 import { ReservationForm } from "@/components/reservations/ReservationForm";
+import { MediaSlot } from "@/components/ui/MediaSlot";
 
 export const metadata = buildPageMetadata({
   title: "Reserve a Table — Westlands, Nairobi",
@@ -82,6 +83,17 @@ export default function ReservationsPage() {
                   Call {siteConfig.contact.phoneDisplay}
                 </a>
               </div>
+            </div>
+
+            <div className="overflow-hidden rounded-3xl border border-[#DFD0BA] bg-white shadow-xs">
+              <MediaSlot
+                slotId="outdoor-terrace"
+                aspectClass="aspect-[4/3]"
+                sizes="(max-width: 1024px) 100vw, 33vw"
+              />
+              <p className="px-5 py-3 text-xs font-medium text-[#58494C]">
+                Breezy outdoor balcony seating available alongside cozy indoor booths.
+              </p>
             </div>
 
             <div className="rounded-3xl border border-[#DFD0BA] bg-[#F1E6D4]/70 p-6 space-y-2">

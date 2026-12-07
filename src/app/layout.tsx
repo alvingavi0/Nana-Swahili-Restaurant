@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import "@fontsource/plus-jakarta-sans/400.css";
 import "@fontsource/plus-jakarta-sans/500.css";
 import "@fontsource/plus-jakarta-sans/600.css";
@@ -16,6 +16,12 @@ import { MobileBottomBar } from "@/components/layout/MobileBottomBar";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { buildRestaurantJsonLd, getSiteUrl } from "@/lib/seo";
 import { siteConfig } from "@/lib/site-config";
+
+export const viewport: Viewport = {
+  themeColor: "#0D090A",
+  width: "device-width",
+  initialScale: 1,
+};
 
 export const metadata: Metadata = {
   metadataBase: new URL(getSiteUrl()),
@@ -35,13 +41,39 @@ export const metadata: Metadata = {
     "Friday Jazz Nights Nairobi",
     "Maharagwe ya Nazi Nairobi",
   ],
+  manifest: "/site.webmanifest",
+  icons: {
+    icon: [
+      { url: "/favicon.ico", sizes: "any" },
+      { url: "/media/brand/favicon-16x16.png", sizes: "16x16", type: "image/png" },
+      { url: "/media/brand/favicon-32x32.png", sizes: "32x32", type: "image/png" },
+    ],
+    apple: [
+      { url: "/media/brand/apple-touch-icon.png", sizes: "180x180", type: "image/png" },
+    ],
+  },
   openGraph: {
     type: "website",
     locale: "en_KE",
     siteName: `${siteConfig.brand.name} (${siteConfig.brand.onlineBrand})`,
+    images: [
+      {
+        url: "/media/brand/og-image.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Nana Swahili Restaurant — Bringing joy to food in Westlands, Nairobi",
+      },
+      {
+        url: "/media/brand/og-square.jpg",
+        width: 1200,
+        height: 1200,
+        alt: "Nana Swahili Restaurant — Dine with Nana",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
+    images: ["/media/brand/og-image.jpg"],
   },
 };
 

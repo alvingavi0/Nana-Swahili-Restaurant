@@ -3,6 +3,7 @@ import Link from "next/link";
 import { buildPageMetadata } from "@/lib/seo";
 import { SwahiliPattern } from "@/components/brand/SwahiliPattern";
 import { DeliveryPartnerCards } from "@/components/order/DeliveryPartnerCards";
+import { MediaSlot } from "@/components/ui/MediaSlot";
 
 export const metadata = buildPageMetadata({
   title: "Order & Delivery — Uber Eats, Glovo, Bolt Food & Direct",
@@ -37,8 +38,33 @@ export default function OrderPage() {
         </div>
       </section>
 
-      <section className="mx-auto max-w-7xl px-4 py-12 pb-20 sm:px-6 lg:px-8">
+      <section className="mx-auto max-w-7xl px-4 py-12 pb-20 sm:px-6 lg:px-8 space-y-12">
         <DeliveryPartnerCards />
+
+        <div className="space-y-4">
+          <h2 className="font-display text-2xl font-bold text-[#1A1415]">
+            Packed fresh from our Westlands &amp; Kilimani kitchens
+          </h2>
+          <div className="grid gap-5 md:grid-cols-3">
+            {[
+              { slot: "delivery-bowls", label: "Freshly packed Swahili Biryani & Curry bowls" },
+              { slot: "delivery-rider", label: "Partner riders & direct dispatch" },
+              { slot: "kilimani-promo", label: "Kilimani branch delivery (0741 305 098)" },
+            ].map((item) => (
+              <div
+                key={item.slot}
+                className="overflow-hidden rounded-2xl border border-[#DFD0BA] bg-white shadow-xs"
+              >
+                <MediaSlot
+                  slotId={item.slot}
+                  aspectClass="aspect-[4/3]"
+                  sizes="(max-width: 768px) 100vw, 33vw"
+                />
+                <p className="p-4 text-sm font-semibold text-[#1A1415]">{item.label}</p>
+              </div>
+            ))}
+          </div>
+        </div>
       </section>
     </div>
   );

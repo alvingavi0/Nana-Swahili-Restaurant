@@ -5,6 +5,7 @@ import { buildPageMetadata } from "@/lib/seo";
 import { getMenuBySection } from "@/lib/site-config";
 import { SwahiliPattern } from "@/components/brand/SwahiliPattern";
 import { MenuExplorer } from "@/components/menu/MenuExplorer";
+import { MediaSlot } from "@/components/ui/MediaSlot";
 
 export const metadata = buildPageMetadata({
   title: "Menu — Swahili Mains, Pilau, Curries, Breakfast & Grill",
@@ -54,6 +55,31 @@ export default function MenuPage() {
               </Link>
             </div>
           </div>
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-7xl px-4 pt-8 pb-2 sm:px-6 lg:px-8">
+        <div className="grid grid-cols-2 gap-3 sm:grid-cols-4 sm:gap-4">
+          {[
+            { slot: "breakfast-spread", label: "Breakfast & Coffee" },
+            { slot: "dish-katlesi", label: "Coastal Starters" },
+            { slot: "hero-chicken-fries", label: "Lunch & Dinner" },
+            { slot: "breakfast-coffee", label: "Balcony Cafe" },
+          ].map((card) => (
+            <div
+              key={card.slot}
+              className="group relative overflow-hidden rounded-2xl border border-[#DFD0BA] bg-white shadow-xs"
+            >
+              <MediaSlot
+                slotId={card.slot}
+                aspectClass="aspect-[4/3]"
+                sizes="(max-width: 640px) 50vw, 25vw"
+              />
+              <div className="bg-white px-3 py-2 text-xs font-bold text-[#1A1415]">
+                {card.label}
+              </div>
+            </div>
+          ))}
         </div>
       </section>
 

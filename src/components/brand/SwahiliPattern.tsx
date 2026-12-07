@@ -93,7 +93,7 @@ export function SwahiliPattern({
   return (
     <div
       aria-hidden="true"
-      className={`relative w-full overflow-hidden bg-[#2B0810] border-y border-[#EAB32E]/30 ${className}`}
+      className={`relative w-full overflow-x-clip bg-[#2B0810] border-y border-[#EAB32E]/30 ${className}`}
     >
       <div className={animate ? "animate-squiggle flex w-[200%]" : "flex w-full"}>
         <svg
