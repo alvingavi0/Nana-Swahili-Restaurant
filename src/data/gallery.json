@@ -1,0 +1,74 @@
+[
+  {
+    "id": "gal-pilau",
+    "title": "Westlands Signature Beef Pilau",
+    "caption": "Slow-cooked coastal spiced rice on the bone with kachumbari, banana, and homemade chilli sauce.",
+    "category": "Food",
+    "aspect": "tall",
+    "imageId": "dish-pilau"
+  },
+  {
+    "id": "gal-tilapia",
+    "title": "Whole Tilapia in Coconut Sauce",
+    "caption": "Crisp lake tilapia bathed in creamy coastal coconut gravy with creamed spinach and ugali.",
+    "category": "Food",
+    "aspect": "wide",
+    "imageId": "dish-tilapia"
+  },
+  {
+    "id": "gal-terrace",
+    "title": "Greenway Garden Terrace",
+    "caption": "Breezy outdoor seating at Four Greenway, Westlands Road — ideal for sunny lunches and dinner.",
+    "category": "Outdoor",
+    "aspect": "square",
+    "imageId": "private-dining"
+  },
+  {
+    "id": "gal-jazz",
+    "title": "Friday Jazz Nights",
+    "caption": "Live Nairobi jazz ensembles, warm lighting, and Happy Hour cocktails for two every Friday evening.",
+    "category": "Jazz Nights",
+    "aspect": "tall",
+    "imageId": "jazz-nights"
+  },
+  {
+    "id": "gal-bbq",
+    "title": "BBQ by Nana — Flame Grill",
+    "caption": "Signature T-Bone steaks, beef skewers, and spiced goat ribs straight from the choma grill.",
+    "category": "Food",
+    "aspect": "wide",
+    "imageId": "bbq-tbone"
+  },
+  {
+    "id": "gal-interior",
+    "title": "Cozy Swahili Dining Room",
+    "caption": "Contemporary dark-wood seating, warm coastal palette, and family-friendly hospitality.",
+    "category": "Interior",
+    "aspect": "square",
+    "imageId": "story-coastal"
+  },
+  {
+    "id": "gal-bar",
+    "title": "Dawa & Cocktail Bar",
+    "caption": "Signature Dawa cocktails, Sangria jars, mocktails, and fine wines poured nightly.",
+    "category": "Jazz Nights",
+    "aspect": "square",
+    "imageId": "drinks-bar"
+  },
+  {
+    "id": "gal-platter",
+    "title": "Swahili Sharing Platters",
+    "caption": "Mahamri, mbaazi, grilled meats, curries, and biryani curated for celebrations and corporate tables.",
+    "category": "Food",
+    "aspect": "wide",
+    "imageId": "dish-platter"
+  },
+  {
+    "id": "gal-maharagwe",
+    "title": "Maharagwe ya Nazi & Chapati",
+    "caption": "Beloved coastal yellow beans simmered in coconut cream with flaky pan-griddled chapatis.",
+    "category": "Food",
+    "aspect": "square",
+    "imageId": "dish-maharagwe"
+  }
+]

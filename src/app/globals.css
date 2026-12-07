@@ -1,0 +1,153 @@
+@import "tailwindcss";
+
+:root {
+  /* Core Nana Swahili Restaurant Design Tokens */
+  --color-obsidian: #0d090a;
+  --color-maroon-deep: #2b0810;
+  --color-maroon: #4a0d19;
+  --color-maroon-soft: #641423;
+  --color-brand-red: #c81e2b;
+  --color-brand-red-hover: #a71622;
+  --color-brand-red-text: #b11723;
+  --color-brand-gold: #eab32e;
+  --color-gold-soft: #f5cd6b;
+  --color-gold-on-light: #8a5a00;
+  --color-cream: #faf5eb;
+  --color-sand: #f1e6d4;
+  --color-sand-strong: #e4d3b8;
+  --color-border: #dfd0ba;
+  --color-ink: #1a1415;
+  --color-muted: #58494c;
+
+  /* BBQ by Nana Sub-Brand Tokens */
+  --color-bbq-paper: #f6efe2;
+  --color-bbq-paper-alt: #ece0cc;
+  --color-bbq-charcoal: #1c1917;
+  --color-bbq-red: #b91c1c;
+  --color-bbq-ember: #c2410c;
+
+  /* Semantic Aliases */
+  --bg-page: var(--color-cream);
+  --text-page: var(--color-ink);
+  --focus-ring: #eab32e;
+}
+
+@theme inline {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Fraunces", ui-serif, Georgia, serif;
+  --font-script: "Pacifico", cursive;
+  --font-slab: "Zilla Slab", ui-serif, Georgia, serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--color-cream);
+  color: var(--color-ink);
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-cream);
+  color: var(--color-ink);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Visible accessible focus rings (WCAG 2.2 AA) */
+:where(a, button, input, select, textarea, [tabindex]):focus-visible {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+/* Atmospheric surfaces */
+.hero-gradient {
+  background: radial-gradient(
+      circle at 78% 22%,
+      rgba(200, 30, 43, 0.24) 0%,
+      rgba(200, 30, 43, 0) 48%
+    ),
+    radial-gradient(
+      circle at 18% 82%,
+      rgba(234, 179, 46, 0.14) 0%,
+      rgba(234, 179, 46, 0) 42%
+    ),
+    linear-gradient(140deg, #0d090a 0%, #2b0810 52%, #4a0d19 100%);
+}
+
+.bar-moody-surface {
+  background: radial-gradient(
+      circle at 80% 10%,
+      rgba(234, 179, 46, 0.13) 0%,
+      transparent 44%
+    ),
+    radial-gradient(
+      circle at 12% 60%,
+      rgba(200, 30, 43, 0.16) 0%,
+      transparent 45%
+    ),
+    linear-gradient(180deg, #0d090a 0%, #160a0e 55%, #0d090a 100%);
+}
+
+.bbq-paper-surface {
+  background-color: var(--color-bbq-paper);
+  background-image: radial-gradient(
+      rgba(28, 25, 23, 0.045) 1px,
+      transparent 0
+    ),
+    radial-gradient(rgba(185, 28, 28, 0.03) 1px, transparent 0);
+  background-size: 22px 22px;
+  background-position: 0 0, 11px 11px;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-script {
+  font-family: var(--font-script);
+}
+
+.font-slab {
+  font-family: var(--font-slab);
+}
+
+/* Subtle horizontal scroll container without harsh browser scrollbars */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Respect reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@keyframes gentle-squiggle-drift {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-80px);
+  }
+}
+
+.animate-squiggle {
+  animation: gentle-squiggle-drift 18s linear infinite;
+}

@@ -1,0 +1,2434 @@
+{
+  "version": "1.0.0",
+  "currency": "KES",
+  "conflictNotes": [
+    {
+      "item": "Orange Juice",
+      "mainMenuPrice": 500,
+      "bbqMenuPrice": 400,
+      "status": "Flagged with needsReview=true on both menus for owner confirmation."
+    },
+    {
+      "item": "Strawberry Smoothie",
+      "mainMenuPrice": 600,
+      "bbqMenuPrice": 700,
+      "status": "Flagged with needsReview=true on both menus for owner confirmation."
+    },
+    {
+      "item": "Fish Fingers with Fries / Chips",
+      "mainMenuPrice": 1000,
+      "bbqMenuPrice": 950,
+      "status": "Flagged with needsReview=true on both menus for owner confirmation."
+    },
+    {
+      "item": "Fruit Salad",
+      "mainMenuPrice": 500,
+      "dessertPrice": 400,
+      "status": "Breakfast & Salads list KES 500 while Dessert lists KES 400; both flagged with needsReview=true."
+    }
+  ],
+  "items": [
+    {
+      "id": "brk-full-breakfast",
+      "name": "Full Breakfast",
+      "description": "Sausage or beef bacon, omelette (Spanish or plain), baked beans, toast, roast potatoes, and tea, coffee, or fresh juice.",
+      "brandSection": "main",
+      "category": "Breakfast",
+      "subcategory": "Hearty Plates",
+      "price": 900,
+      "tags": ["halal"]
+    },
+    {
+      "id": "brk-swahili-breakfast",
+      "name": "Swahili Breakfast",
+      "description": "Kenyan tea paired with 4 warm mini mahamri, creamy mbaazi, and golden viazi karai.",
+      "brandSection": "main",
+      "category": "Breakfast",
+      "subcategory": "Hearty Plates",
+      "price": 650,
+      "tags": ["V", "signature"]
+    },
+    {
+      "id": "brk-african-breakfast",
+      "name": "African Breakfast",
+      "description": "Nutritious wimbi porridge served with boiled sweet potatoes or arrow roots and coconut beans.",
+      "brandSection": "main",
+      "category": "Breakfast",
+      "subcategory": "Hearty Plates",
+      "price": 500,
+      "tags": ["V", "VG"]
+    },
+    {
+      "id": "brk-granola",
+      "name": "Granola Bowl",
+      "description": "Toasted oats and nuts layered with chilled yoghurt and seasonal fresh fruits.",
+      "brandSection": "main",
+      "category": "Breakfast",
+      "subcategory": "Healthy Kick",
+      "price": 650,
+      "tags": ["V"]
+    },
+    {
+      "id": "brk-avo-toast",
+      "name": "Avo Toast",
+      "description": "Smashed ripe Kenyan avocado on warm toast topped with your choice of eggs.",
+      "brandSection": "main",
+      "category": "Breakfast",
+      "subcategory": "Healthy Kick",
+      "price": 700,
+      "tags": ["V"]
+    },
+    {
+      "id": "brk-fruit-salad",
+      "name": "Fruit Salad (Breakfast)",
+      "description": "Freshly sliced medley of seasonal coastal and highland fruits.",
+      "brandSection": "main",
+      "category": "Breakfast",
+      "subcategory": "Healthy Kick",
+      "price": 500,
+      "tags": ["V", "VG"],
+      "needsReview": true,
+      "reviewNote": "KES 500 on Breakfast & Salads vs KES 400 on Dessert."
+    },
+    {
+      "id": "brk-cereal",
+      "name": "Breakfast Cereal",
+      "description": "Crisp breakfast cereal served with a chilled or warm glass of milk.",
+      "brandSection": "main",
+      "category": "Breakfast",
+      "subcategory": "Healthy Kick",
+      "price": 400,
+      "tags": ["V"]
+    },
+    {
+      "id": "brk-spanish-omelette",
+      "name": "Spanish Omelette",
+      "description": "Fluffy three-egg omelette folded with diced tomatoes, onions, and fresh dhania.",
+      "brandSection": "main",
+      "category": "Breakfast",
+      "subcategory": "Eggs",
+      "price": 250,
+      "tags": ["V"]
+    },
+    {
+      "id": "brk-plain-omelette",
+      "name": "Plain Omelette",
+      "description": "Lightly seasoned classic golden omelette.",
+      "brandSection": "main",
+      "category": "Breakfast",
+      "subcategory": "Eggs",
+      "price": 200,
+      "tags": ["V"]
+    },
+    {
+      "id": "brk-boiled-eggs",
+      "name": "Boiled Eggs",
+      "description": "Farm-fresh eggs boiled soft or hard to order.",
+      "brandSection": "main",
+      "category": "Breakfast",
+      "subcategory": "Eggs",
+      "price": 200,
+      "tags": ["V"]
+    },
+    {
+      "id": "brk-poached-eggs",
+      "name": "Poached Eggs",
+      "description": "Gently poached eggs with tender set whites and rich yolk.",
+      "brandSection": "main",
+      "category": "Breakfast",
+      "subcategory": "Eggs",
+      "price": 200,
+      "tags": ["V"]
+    },
+    {
+      "id": "brk-fried-eggs",
+      "name": "Fried Eggs",
+      "description": "Pan-fried farm eggs cooked to your preference.",
+      "brandSection": "main",
+      "category": "Breakfast",
+      "subcategory": "Eggs",
+      "price": 200,
+      "tags": ["V"]
+    },
+    {
+      "id": "brk-sunny-side-up",
+      "name": "Sunny Side Up",
+      "description": "Bright golden-yolk sunny side up eggs.",
+      "brandSection": "main",
+      "category": "Breakfast",
+      "subcategory": "Eggs",
+      "price": 200,
+      "tags": ["V"]
+    },
+    {
+      "id": "brk-pancakes",
+      "name": "Pancakes",
+      "description": "Two fluffy pancakes (plain or cinnamon) served with a fresh fruit bowl.",
+      "brandSection": "main",
+      "category": "Breakfast",
+      "subcategory": "Sweet & Savory",
+      "price": 450,
+      "tags": ["V"]
+    },
+    {
+      "id": "brk-sweet-crepes",
+      "name": "Sweet Crepes",
+      "description": "Two delicate crepes (banana, strawberry, or plain) served with a fresh fruit bowl.",
+      "brandSection": "main",
+      "category": "Breakfast",
+      "subcategory": "Sweet & Savory",
+      "price": 450,
+      "tags": ["V"]
+    },
+    {
+      "id": "brk-french-toast",
+      "name": "French Toast",
+      "description": "Two thick slices of golden griddled French toast served with a fresh fruit bowl.",
+      "brandSection": "main",
+      "category": "Breakfast",
+      "subcategory": "Sweet & Savory",
+      "price": 450,
+      "tags": ["V"]
+    },
+    {
+      "id": "brk-arrow-root",
+      "name": "Arrow Root Slices",
+      "description": "Wholesome boiled arrow root (nduma) slices.",
+      "brandSection": "main",
+      "category": "Breakfast",
+      "subcategory": "Traditional Treats",
+      "price": 350,
+      "tags": ["V", "VG"]
+    },
+    {
+      "id": "brk-sweet-potato",
+      "name": "Sweet Potato Slices",
+      "description": "Warm, naturally sweet Kenyan sweet potato slices.",
+      "brandSection": "main",
+      "category": "Breakfast",
+      "subcategory": "Traditional Treats",
+      "price": 350,
+      "tags": ["V", "VG"]
+    },
+    {
+      "id": "brk-wimbi-porridge",
+      "name": "Wimbi Porridge",
+      "description": "Comforting warm finger millet porridge.",
+      "brandSection": "main",
+      "category": "Breakfast",
+      "subcategory": "Traditional Treats",
+      "price": 250,
+      "tags": ["V", "VG"]
+    },
+    {
+      "id": "brk-oats-porridge",
+      "name": "Oats Porridge",
+      "description": "Creamy warm rolled oats porridge.",
+      "brandSection": "main",
+      "category": "Breakfast",
+      "subcategory": "Traditional Treats",
+      "price": 300,
+      "tags": ["V"]
+    },
+    {
+      "id": "brk-black-tea",
+      "name": "Black Tea",
+      "description": "Freshly brewed Kenyan black tea.",
+      "brandSection": "main",
+      "category": "Breakfast",
+      "subcategory": "Tea & Coffee",
+      "price": 150,
+      "tags": ["V", "VG"]
+    },
+    {
+      "id": "brk-kenyan-tea",
+      "name": "Kenyan Tea",
+      "description": "Rich milky brewed Kenyan chai.",
+      "brandSection": "main",
+      "category": "Breakfast",
+      "subcategory": "Tea & Coffee",
+      "price": 200,
+      "tags": ["V"]
+    },
+    {
+      "id": "brk-masala-tea",
+      "name": "Masala Tea",
+      "description": "Aromatic Kenyan milk tea infused with cardamom, ginger, and cinnamon.",
+      "brandSection": "main",
+      "category": "Breakfast",
+      "subcategory": "Tea & Coffee",
+      "price": 200,
+      "tags": ["V"]
+    },
+    {
+      "id": "brk-dawa-tea",
+      "name": "Dawa Infusion",
+      "description": "Soothing hot Kenyan honey, crushed ginger, and fresh lemon infusion.",
+      "brandSection": "main",
+      "category": "Breakfast",
+      "subcategory": "Tea & Coffee",
+      "price": 200,
+      "tags": ["V"]
+    },
+    {
+      "id": "brk-flat-white",
+      "name": "Flat White",
+      "description": "Double espresso topped with velvety steamed microfoam.",
+      "brandSection": "main",
+      "category": "Breakfast",
+      "subcategory": "Tea & Coffee",
+      "price": 200,
+      "tags": ["V"]
+    },
+    {
+      "id": "brk-caffe-mocha",
+      "name": "Caffe Mocha",
+      "description": "Espresso blended with rich chocolate and steamed milk.",
+      "brandSection": "main",
+      "category": "Breakfast",
+      "subcategory": "Tea & Coffee",
+      "price": 250,
+      "tags": ["V"]
+    },
+    {
+      "id": "brk-latte-macchiato",
+      "name": "Latte Macchiato",
+      "description": "Layered steamed milk marked with rich Kenyan espresso.",
+      "brandSection": "main",
+      "category": "Breakfast",
+      "subcategory": "Tea & Coffee",
+      "price": 250,
+      "tags": ["V"]
+    },
+    {
+      "id": "brk-caramel-macchiato",
+      "name": "Caramel Macchiato",
+      "description": "Espresso and steamed milk finished with warm caramel drizzle.",
+      "brandSection": "main",
+      "category": "Breakfast",
+      "subcategory": "Tea & Coffee",
+      "price": 300,
+      "tags": ["V"]
+    },
+    {
+      "id": "brk-caffe-americano",
+      "name": "Caffe Americano",
+      "description": "Bold espresso lengthened with hot filtered water.",
+      "brandSection": "main",
+      "category": "Breakfast",
+      "subcategory": "Tea & Coffee",
+      "price": 250,
+      "tags": ["V", "VG"]
+    },
+    {
+      "id": "brk-vanilla-latte",
+      "name": "Vanilla Latte",
+      "description": "Smooth espresso with steamed milk and fragrant vanilla.",
+      "brandSection": "main",
+      "category": "Breakfast",
+      "subcategory": "Tea & Coffee",
+      "price": 250,
+      "tags": ["V"]
+    },
+    {
+      "id": "brk-milk",
+      "name": "Fresh Milk",
+      "description": "Chilled or warm glass of whole milk.",
+      "brandSection": "main",
+      "category": "Breakfast",
+      "subcategory": "Tea & Coffee",
+      "price": 150,
+      "tags": ["V"]
+    },
+    {
+      "id": "brk-hot-chocolate",
+      "name": "Hot Chocolate",
+      "description": "Comforting rich cocoa whisked with steamed milk.",
+      "brandSection": "main",
+      "category": "Breakfast",
+      "subcategory": "Tea & Coffee",
+      "price": 250,
+      "tags": ["V"]
+    },
+    {
+      "id": "brk-extra-mahamri",
+      "name": "Mini Mahamri (4 pcs)",
+      "description": "Four warm, cardamom-scented coastal fried dough triangles.",
+      "brandSection": "main",
+      "category": "Breakfast",
+      "subcategory": "Extras",
+      "price": 150,
+      "tags": ["V", "VG"]
+    },
+    {
+      "id": "brk-extra-kaimati",
+      "name": "Kaimati (2 pcs)",
+      "description": "Two crisp golden Swahili sweet dumplings.",
+      "brandSection": "main",
+      "category": "Breakfast",
+      "subcategory": "Extras",
+      "price": 150,
+      "tags": ["V", "VG"]
+    },
+    {
+      "id": "brk-extra-toast",
+      "name": "Plain Toast (2 slices)",
+      "description": "Two golden toasted slices served with butter.",
+      "brandSection": "main",
+      "category": "Breakfast",
+      "subcategory": "Extras",
+      "price": 100,
+      "tags": ["V", "VG"]
+    },
+    {
+      "id": "brk-extra-sausages",
+      "name": "Breakfast Sausages (2 pcs)",
+      "description": "Two grilled halal chicken or beef sausages.",
+      "brandSection": "main",
+      "category": "Breakfast",
+      "subcategory": "Extras",
+      "price": 180,
+      "tags": ["halal"]
+    },
+
+    {
+      "id": "str-tomato-soup",
+      "name": "Sun-Dried Tomato Soup",
+      "description": "Tangy sun-dried tomatoes simmered with herbs and pureed to perfection.",
+      "brandSection": "main",
+      "category": "Starters & Salads",
+      "subcategory": "Starters",
+      "price": 400,
+      "tags": ["V", "VG"]
+    },
+    {
+      "id": "str-butternut-soup",
+      "name": "Butternut Soup",
+      "description": "Roasted butternut squash infused with warming coastal spices.",
+      "brandSection": "main",
+      "category": "Starters & Salads",
+      "subcategory": "Starters",
+      "price": 400,
+      "tags": ["V", "VG"]
+    },
+    {
+      "id": "str-fish-fingers",
+      "name": "Fish Fingers (Red Snapper)",
+      "description": "Crunchy golden red snapper strips served with tangy house tartar sauce.",
+      "brandSection": "main",
+      "category": "Starters & Salads",
+      "subcategory": "Starters",
+      "price": 750,
+      "tags": ["seafood", "halal"]
+    },
+    {
+      "id": "str-chicken-lollipop",
+      "name": "Chicken Lollipop",
+      "description": "Crispy spiced halal chicken drumettes marinated in ginger and garlic.",
+      "brandSection": "main",
+      "category": "Starters & Salads",
+      "subcategory": "Starters",
+      "price": 400,
+      "tags": ["halal"]
+    },
+    {
+      "id": "str-mini-samosas",
+      "name": "Mini Samosas (4 pcs)",
+      "description": "Crisp handmade samosas filled with spiced beef, chicken, or ndengu.",
+      "brandSection": "main",
+      "category": "Starters & Salads",
+      "subcategory": "Starters",
+      "price": 200,
+      "tags": ["halal"]
+    },
+    {
+      "id": "str-spring-rolls",
+      "name": "Spring Rolls (4 pcs)",
+      "description": "Golden crispy spring rolls filled with beef, chicken, or seasoned vegetables.",
+      "brandSection": "main",
+      "category": "Starters & Salads",
+      "subcategory": "Starters",
+      "price": 400,
+      "tags": ["halal"]
+    },
+    {
+      "id": "str-mbaazi-mahamri",
+      "name": "Mbaazi with Mini Mahamris",
+      "description": "Coastal pigeon peas simmered in thick coconut sauce with freshly fried mini mahamris.",
+      "brandSection": "main",
+      "category": "Starters & Salads",
+      "subcategory": "Starters",
+      "price": 400,
+      "tags": ["V", "VG", "signature"]
+    },
+    {
+      "id": "sal-chicken-caesar",
+      "name": "Chicken Caesar Salad",
+      "description": "Crisp romaine lettuce, char-grilled halal chicken, crunchy croutons, parmesan, and Caesar dressing.",
+      "brandSection": "main",
+      "category": "Starters & Salads",
+      "subcategory": "Salads",
+      "price": 850,
+      "tags": ["halal"]
+    },
+    {
+      "id": "sal-garden",
+      "name": "Garden Salad",
+      "description": "Fresh mixed garden greens, tomatoes, cucumber, red onion, and light citrus dressing.",
+      "brandSection": "main",
+      "category": "Starters & Salads",
+      "subcategory": "Salads",
+      "price": 850,
+      "tags": ["V", "VG"]
+    },
+    {
+      "id": "sal-greek",
+      "name": "Greek Salad",
+      "description": "Crisp salad greens topped with Kalamata olives, creamy feta cheese, and olive oil.",
+      "brandSection": "main",
+      "category": "Starters & Salads",
+      "subcategory": "Salads",
+      "price": 850,
+      "tags": ["V"]
+    },
+    {
+      "id": "sal-fruit",
+      "name": "Fruit Salad",
+      "description": "Chilled seasonal Kenyan fruit medley.",
+      "brandSection": "main",
+      "category": "Starters & Salads",
+      "subcategory": "Salads",
+      "price": 500,
+      "tags": ["V", "VG"],
+      "needsReview": true,
+      "reviewNote": "KES 500 on Breakfast & Salads vs KES 400 on Dessert."
+    },
+    {
+      "id": "sal-fruit-ice-cream",
+      "name": "Fruit Salad with Ice Cream",
+      "description": "Fresh seasonal fruit bowl topped with creamy vanilla ice cream.",
+      "brandSection": "main",
+      "category": "Starters & Salads",
+      "subcategory": "Salads",
+      "price": 650,
+      "tags": ["V"]
+    },
+
+    {
+      "id": "swa-chicken-pilau",
+      "name": "Chicken Pilau",
+      "description": "Fragrant coastal spiced rice cooked with chicken on the bone, served with banana, kachumbari, and homemade chilli sauce.",
+      "brandSection": "main",
+      "category": "Swahili Mains",
+      "subcategory": "Pilau & Biryani",
+      "price": 900,
+      "tags": ["halal", "signature"],
+      "imageId": "dish-pilau"
+    },
+    {
+      "id": "swa-beef-pilau",
+      "name": "Beef Pilau",
+      "description": "Fragrant coastal spiced rice cooked with tender beef on the bone, served with banana, kachumbari, and homemade chilli sauce.",
+      "brandSection": "main",
+      "category": "Swahili Mains",
+      "subcategory": "Pilau & Biryani",
+      "price": 900,
+      "tags": ["halal", "signature"],
+      "imageId": "dish-pilau"
+    },
+    {
+      "id": "swa-coconut-chicken-curry",
+      "name": "Coconut Chicken Curry",
+      "description": "Slow-simmered coastal chicken curry enriched with fragrant Swahili spices and fresh coconut cream.",
+      "brandSection": "main",
+      "category": "Swahili Mains",
+      "subcategory": "Coastal Curries",
+      "variants": [
+        { "label": "With Coconut Rice", "price": 900 },
+        { "label": "With 2 Chapatis (white, brown or carrot)", "price": 850 }
+      ],
+      "tags": ["halal", "signature"],
+      "imageId": "dish-curry"
+    },
+    {
+      "id": "swa-coconut-beef-curry",
+      "name": "Coconut Beef Curry",
+      "description": "Tender beef braised gently in rich coastal coconut milk and aromatic whole spices.",
+      "brandSection": "main",
+      "category": "Swahili Mains",
+      "subcategory": "Coastal Curries",
+      "variants": [
+        { "label": "With Coconut Rice", "price": 900 },
+        { "label": "With 2 Chapatis", "price": 850 }
+      ],
+      "tags": ["halal", "signature"],
+      "imageId": "dish-curry"
+    },
+    {
+      "id": "swa-maharagwe-ya-nazi",
+      "name": "Maharagwe ya Nazi",
+      "description": "Velvety coastal yellow beans simmered in pure coconut cream and cardamom.",
+      "brandSection": "main",
+      "category": "Swahili Mains",
+      "subcategory": "Coastal Curries",
+      "variants": [
+        { "label": "With 2 Chapatis", "price": 500 },
+        { "label": "With Coconut Rice", "price": 650 }
+      ],
+      "tags": ["V", "VG", "signature"],
+      "imageId": "dish-maharagwe"
+    },
+    {
+      "id": "swa-chicken-biryani",
+      "name": "Chicken Biryani",
+      "description": "Layered basmati rice and spiced halal chicken cooked slow with caramelized onions and coastal aromatics.",
+      "brandSection": "main",
+      "category": "Swahili Mains",
+      "subcategory": "Pilau & Biryani",
+      "price": 950,
+      "tags": ["halal", "signature"],
+      "imageId": "dish-biryani"
+    },
+    {
+      "id": "swa-mutton-biryani",
+      "name": "Mutton Biryani",
+      "description": "Rich coastal celebration biryani layered with tender slow-braised mutton.",
+      "brandSection": "main",
+      "category": "Swahili Mains",
+      "subcategory": "Pilau & Biryani",
+      "price": 1000,
+      "tags": ["halal", "signature"],
+      "imageId": "dish-biryani"
+    },
+    {
+      "id": "swa-veggie-biryani",
+      "name": "Veggie Biryani",
+      "description": "Aromatic spiced basmati rice layered with roasted garden vegetables and coastal herbs.",
+      "brandSection": "main",
+      "category": "Swahili Mains",
+      "subcategory": "Pilau & Biryani",
+      "price": 700,
+      "tags": ["V", "signature"],
+      "imageId": "dish-biryani"
+    },
+    {
+      "id": "swa-chicken-tikka",
+      "name": "Chicken Tikka",
+      "description": "Quarter chicken marinated in spiced yoghurt, flame-grilled and served with crispy plain chips.",
+      "brandSection": "main",
+      "category": "Swahili Mains",
+      "subcategory": "Swahili Grills & Fries",
+      "price": 800,
+      "tags": ["halal"]
+    },
+    {
+      "id": "swa-mbuzi-dry-fry",
+      "name": "Mbuzi Dry Fry",
+      "description": "Marinated Kenyan goat meat pan-seared with sauteed onions, served with rice or ugali and kachumbari.",
+      "brandSection": "main",
+      "category": "Swahili Mains",
+      "subcategory": "Swahili Grills & Fries",
+      "price": 800,
+      "tags": ["halal"]
+    },
+    {
+      "id": "swa-mbuzi-wet-fry",
+      "name": "Mbuzi Wet Fry",
+      "description": "Tender goat braised in spiced tomato and coriander sauce, served with rice or ugali and kachumbari.",
+      "brandSection": "main",
+      "category": "Swahili Mains",
+      "subcategory": "Swahili Grills & Fries",
+      "price": 800,
+      "tags": ["halal"]
+    },
+
+    {
+      "id": "ld-tbone",
+      "name": "T-Bone Steak",
+      "description": "Choice of fries, sauteed or roast potatoes, plus mixed veggies or creamed spinach.",
+      "brandSection": "main",
+      "category": "Lunch & Dinner",
+      "subcategory": "Steaks",
+      "price": 1700,
+      "tags": ["halal", "signature"],
+      "imageId": "bbq-tbone"
+    },
+    {
+      "id": "ld-fillet",
+      "name": "Fillet Steak",
+      "description": "Tender beef fillet with choice of fries, sauteed or roast potatoes, plus mixed veggies or creamed spinach.",
+      "brandSection": "main",
+      "category": "Lunch & Dinner",
+      "subcategory": "Steaks",
+      "price": 1400,
+      "tags": ["halal"]
+    },
+    {
+      "id": "ld-sirloin",
+      "name": "Sirloin Steak",
+      "description": "Char-grilled sirloin with choice of fries, sauteed or roast potatoes, plus mixed veggies or creamed spinach.",
+      "brandSection": "main",
+      "category": "Lunch & Dinner",
+      "subcategory": "Steaks",
+      "price": 1400,
+      "tags": ["halal"]
+    },
+    {
+      "id": "ld-ribeye",
+      "name": "Rib-Eye Steak",
+      "description": "Juicy marbled rib-eye with choice of fries, sauteed or roast potatoes, plus mixed veggies or creamed spinach.",
+      "brandSection": "main",
+      "category": "Lunch & Dinner",
+      "subcategory": "Steaks",
+      "price": 1600,
+      "tags": ["halal"]
+    },
+    {
+      "id": "ld-chicken-breast",
+      "name": "Grilled Chicken Breast",
+      "description": "Herb-marinated chicken breast with choice of fries, sauteed or roast potatoes, plus mixed veggies or creamed spinach.",
+      "brandSection": "main",
+      "category": "Lunch & Dinner",
+      "subcategory": "Steaks",
+      "price": 1300,
+      "tags": ["halal"]
+    },
+    {
+      "id": "ld-tilapia-coconut",
+      "name": "Whole Tilapia in Coconut Sauce",
+      "description": "Whole crisp tilapia finished in creamy coconut curry sauce, served with ugali or coconut rice and creamed spinach.",
+      "brandSection": "main",
+      "category": "Lunch & Dinner",
+      "subcategory": "Fish",
+      "price": 850,
+      "tags": ["seafood", "halal", "signature"],
+      "imageId": "dish-tilapia"
+    },
+    {
+      "id": "ld-tilapia-tomato",
+      "name": "Whole Tilapia in Tomato Sauce",
+      "description": "Whole tilapia simmered in coastal spiced tomato sauce, served with ugali or coconut rice and creamed spinach.",
+      "brandSection": "main",
+      "category": "Lunch & Dinner",
+      "subcategory": "Fish",
+      "price": 850,
+      "tags": ["seafood", "halal", "signature"],
+      "imageId": "dish-tilapia"
+    },
+    {
+      "id": "ld-tilapia-fried",
+      "name": "Whole Tilapia Deep Fried",
+      "description": "Golden crispy whole tilapia served with ugali or coconut rice and fresh kachumbari.",
+      "brandSection": "main",
+      "category": "Lunch & Dinner",
+      "subcategory": "Fish",
+      "price": 850,
+      "tags": ["seafood", "halal", "signature"],
+      "imageId": "dish-tilapia"
+    },
+    {
+      "id": "ld-snapper-curry",
+      "name": "Red Snapper Coconut Fish Curry",
+      "description": "Ocean-fresh red snapper simmered in coastal coconut gravy, served with ugali, coconut rice or chapati, and mixed veggies.",
+      "brandSection": "main",
+      "category": "Lunch & Dinner",
+      "subcategory": "Fish",
+      "price": 1300,
+      "tags": ["seafood", "halal", "signature"]
+    },
+    {
+      "id": "ld-fish-fingers-fries",
+      "name": "Fish Fingers with Fries",
+      "description": "Golden breaded red snapper fingers served with crispy fries and tartar dip.",
+      "brandSection": "main",
+      "category": "Lunch & Dinner",
+      "subcategory": "Fish",
+      "price": 1000,
+      "tags": ["seafood", "halal"],
+      "needsReview": true,
+      "reviewNote": "Main menu lists KES 1,000 ('Fish Fingers with Fries') vs BBQ menu KES 950 ('Fish Fingers and Chips')."
+    },
+    {
+      "id": "ld-spaghetti-positano",
+      "name": "Spaghetti Positano",
+      "description": "Al dente spaghetti tossed with sweet tomatoes, olive oil, garlic, and basil.",
+      "brandSection": "main",
+      "category": "Lunch & Dinner",
+      "subcategory": "Pastas",
+      "price": 950,
+      "tags": ["V"]
+    },
+    {
+      "id": "ld-spaghetti-bolognese",
+      "name": "Spaghetti Bolognese",
+      "description": "Slow-cooked halal minced beef tomato ragu over spaghetti.",
+      "brandSection": "main",
+      "category": "Lunch & Dinner",
+      "subcategory": "Pastas",
+      "price": 900,
+      "tags": ["halal"]
+    },
+    {
+      "id": "ld-penne-arrabbiata",
+      "name": "Penne Arrabbiata",
+      "description": "Penne pasta in a fiery garlic, basil, and chili-infused tomato sauce.",
+      "brandSection": "main",
+      "category": "Lunch & Dinner",
+      "subcategory": "Pastas",
+      "price": 900,
+      "tags": ["V", "S"]
+    },
+    {
+      "id": "ld-fusilli-ricotta",
+      "name": "Fusilli Ricotta",
+      "description": "Fusilli tossed with creamy ricotta and tender roasted eggplant.",
+      "brandSection": "main",
+      "category": "Lunch & Dinner",
+      "subcategory": "Pastas",
+      "price": 900,
+      "tags": ["V"]
+    },
+    {
+      "id": "ld-bbq-wings",
+      "name": "BBQ Wings",
+      "description": "Smoky house-glazed chicken wings.",
+      "brandSection": "main",
+      "category": "Lunch & Dinner",
+      "subcategory": "Wings",
+      "variants": [
+        { "label": "6 pcs", "price": 750 },
+        { "label": "12 pcs", "price": 1400 }
+      ],
+      "tags": ["halal"]
+    },
+    {
+      "id": "ld-buffalo-wings",
+      "name": "Buffalo Wings",
+      "description": "Crispy chicken wings tossed in tangy, spicy Buffalo sauce.",
+      "brandSection": "main",
+      "category": "Lunch & Dinner",
+      "subcategory": "Wings",
+      "variants": [
+        { "label": "6 pcs", "price": 750 },
+        { "label": "12 pcs", "price": 1400 }
+      ],
+      "tags": ["halal", "S"]
+    },
+    {
+      "id": "ld-dessert-fruit-salad",
+      "name": "Fruit Salad (Dessert)",
+      "description": "Chilled seasonal tropical fruit bowl.",
+      "brandSection": "main",
+      "category": "Lunch & Dinner",
+      "subcategory": "Dessert",
+      "price": 400,
+      "tags": ["V", "VG"],
+      "needsReview": true,
+      "reviewNote": "KES 400 under Dessert vs KES 500 under Breakfast & Salads."
+    },
+    {
+      "id": "ld-ice-cream-scoops",
+      "name": "Ice Cream Scoops",
+      "description": "Creamy chilled ice cream scoops.",
+      "brandSection": "main",
+      "category": "Lunch & Dinner",
+      "subcategory": "Dessert",
+      "price": 500,
+      "tags": ["V"]
+    },
+    {
+      "id": "ld-fruit-salad-ice-cream",
+      "name": "Fruit Salad with Ice Cream Scoop",
+      "description": "Seasonal fresh fruit salad served with a scoop of ice cream.",
+      "brandSection": "main",
+      "category": "Lunch & Dinner",
+      "subcategory": "Dessert",
+      "price": 650,
+      "tags": ["V"]
+    },
+    {
+      "id": "ld-side-kachumbari",
+      "name": "Kachumbari",
+      "description": "Fresh diced tomatoes, red onion, dhania, and lime juice.",
+      "brandSection": "main",
+      "category": "Lunch & Dinner",
+      "subcategory": "Sides",
+      "price": 140,
+      "tags": ["V", "VG"]
+    },
+    {
+      "id": "ld-side-guacamole",
+      "name": "Guacamole",
+      "description": "Freshly mashed avocado with lime, tomato, and coriander.",
+      "brandSection": "main",
+      "category": "Lunch & Dinner",
+      "subcategory": "Sides",
+      "price": 200,
+      "tags": ["V", "VG"]
+    },
+    {
+      "id": "ld-side-creamed-spinach",
+      "name": "Creamed Spinach",
+      "description": "Tender Kenyan greens folded into rich savory cream.",
+      "brandSection": "main",
+      "category": "Lunch & Dinner",
+      "subcategory": "Sides",
+      "price": 200,
+      "tags": ["V"]
+    },
+    {
+      "id": "ld-side-fried-rice",
+      "name": "Fried Rice",
+      "description": "Fragrant wok-tossed rice with herbs and vegetables.",
+      "brandSection": "main",
+      "category": "Lunch & Dinner",
+      "subcategory": "Sides",
+      "price": 300,
+      "tags": ["V"]
+    },
+
+    {
+      "id": "snk-plain-fries",
+      "name": "Plain Fries",
+      "description": "Golden crispy hand-cut potato fries.",
+      "brandSection": "main",
+      "category": "Snacks",
+      "subcategory": "Swahili & Street Bites",
+      "price": 300,
+      "tags": ["V", "VG"]
+    },
+    {
+      "id": "snk-chips-masala",
+      "name": "Chips Masala",
+      "description": "Crispy fries tossed in spicy coastal tomato-garlic masala glaze.",
+      "brandSection": "main",
+      "category": "Snacks",
+      "subcategory": "Swahili & Street Bites",
+      "price": 400,
+      "tags": ["V", "VG", "S"]
+    },
+    {
+      "id": "snk-bhajia",
+      "name": "Bhajia",
+      "description": "Crispy spiced gram-flour battered potato slices with coastal chutney.",
+      "brandSection": "main",
+      "category": "Snacks",
+      "subcategory": "Swahili & Street Bites",
+      "price": 400,
+      "tags": ["V", "VG"]
+    },
+    {
+      "id": "snk-viazi-karai",
+      "name": "Viazi Karai",
+      "description": "Mombasa-style turmeric-battered fried potatoes served with tangy tamarind ukwaju sauce.",
+      "brandSection": "main",
+      "category": "Snacks",
+      "subcategory": "Swahili & Street Bites",
+      "price": 400,
+      "tags": ["V", "VG", "signature"]
+    },
+    {
+      "id": "snk-beef-samosa",
+      "name": "Beef Samosa (2 pcs)",
+      "description": "Two flaky triangular pastry pockets stuffed with spiced minced beef.",
+      "brandSection": "main",
+      "category": "Snacks",
+      "subcategory": "Savory Pastries & Grills",
+      "price": 180,
+      "tags": ["halal"]
+    },
+    {
+      "id": "snk-ndengu-samosas",
+      "name": "Ndengu Samosas (2 pcs)",
+      "description": "Two crisp pastry triangles stuffed with spiced green grams.",
+      "brandSection": "main",
+      "category": "Snacks",
+      "subcategory": "Savory Pastries & Grills",
+      "price": 180,
+      "tags": ["V", "VG"]
+    },
+    {
+      "id": "snk-kebabs",
+      "name": "Kebabs (4 pcs)",
+      "description": "Four spiced halal minced meat skewers.",
+      "brandSection": "main",
+      "category": "Snacks",
+      "subcategory": "Savory Pastries & Grills",
+      "price": 700,
+      "tags": ["halal"]
+    },
+    {
+      "id": "snk-mahamris",
+      "name": "Mahamris",
+      "description": "Warm, pillowy cardamom coastal doughnuts.",
+      "brandSection": "main",
+      "category": "Snacks",
+      "subcategory": "Coastal Bakes & Chapatis",
+      "variants": [
+        { "label": "5 pcs", "price": 250 },
+        { "label": "10 pcs", "price": 400 }
+      ],
+      "tags": ["V", "VG"]
+    },
+    {
+      "id": "snk-kaimati",
+      "name": "Kaimati",
+      "description": "Crisp outside, airy inside Swahili sweet dumplings.",
+      "brandSection": "main",
+      "category": "Snacks",
+      "subcategory": "Coastal Bakes & Chapatis",
+      "variants": [
+        { "label": "5 pcs", "price": 250 },
+        { "label": "10 pcs", "price": 400 }
+      ],
+      "tags": ["V", "VG"]
+    },
+    {
+      "id": "snk-sugar-kaimati",
+      "name": "Sugar Coated Kaimati",
+      "description": "Traditional Kaimati dipped in spiced cardamom sugar syrup.",
+      "brandSection": "main",
+      "category": "Snacks",
+      "subcategory": "Coastal Bakes & Chapatis",
+      "variants": [
+        { "label": "5 pcs", "price": 300 },
+        { "label": "10 pcs", "price": 450 }
+      ],
+      "tags": ["V", "VG"]
+    },
+    {
+      "id": "snk-carrot-chapati",
+      "name": "Carrot Chapati",
+      "description": "Soft layered chapati enriched with grated sweet carrots.",
+      "brandSection": "main",
+      "category": "Snacks",
+      "subcategory": "Coastal Bakes & Chapatis",
+      "price": 90,
+      "tags": ["V", "VG"]
+    },
+    {
+      "id": "snk-white-brown-chapati",
+      "name": "White or Brown Chapati",
+      "description": "Flaky hand-rolled pan-griddled Kenyan chapati.",
+      "brandSection": "main",
+      "category": "Snacks",
+      "subcategory": "Coastal Bakes & Chapatis",
+      "price": 90,
+      "tags": ["V", "VG"]
+    },
+    {
+      "id": "snk-beef-sausages",
+      "name": "Beef Sausages (2 pcs)",
+      "description": "Two grilled halal beef sausages.",
+      "brandSection": "main",
+      "category": "Snacks",
+      "subcategory": "Savory Pastries & Grills",
+      "price": 180,
+      "tags": ["halal"]
+    },
+    {
+      "id": "snk-chicken-sausages",
+      "name": "Chicken Sausages (2 pcs)",
+      "description": "Two grilled halal chicken sausages.",
+      "brandSection": "main",
+      "category": "Snacks",
+      "subcategory": "Savory Pastries & Grills",
+      "price": 180,
+      "tags": ["halal"]
+    },
+    {
+      "id": "snk-mbaazi-mahamri-10",
+      "name": "Mbaazi with Mahamri (10 pcs)",
+      "description": "Generous sharing bowl of creamy coconut mbaazi with 10 fresh mahamris.",
+      "brandSection": "main",
+      "category": "Snacks",
+      "subcategory": "Coastal Bakes & Chapatis",
+      "price": 600,
+      "tags": ["V", "VG", "signature"]
+    },
+
+    {
+      "id": "soft-shake-vanilla",
+      "name": "Vanilla Milkshake",
+      "description": "Thick hand-spun Madagascar vanilla ice cream shake.",
+      "brandSection": "main",
+      "category": "Shakes, Juices & Softs",
+      "subcategory": "Shakes",
+      "price": 550,
+      "tags": ["V"]
+    },
+    {
+      "id": "soft-shake-blueberry",
+      "name": "Blueberry Milkshake",
+      "description": "Creamy ice cream shake blended with tangy blueberries.",
+      "brandSection": "main",
+      "category": "Shakes, Juices & Softs",
+      "subcategory": "Shakes",
+      "price": 600,
+      "tags": ["V"]
+    },
+    {
+      "id": "soft-shake-strawberry",
+      "name": "Strawberry Milkshake",
+      "description": "Classic sweet strawberry ice cream shake.",
+      "brandSection": "main",
+      "category": "Shakes, Juices & Softs",
+      "subcategory": "Shakes",
+      "price": 600,
+      "tags": ["V"]
+    },
+    {
+      "id": "soft-shake-chocolate",
+      "name": "Chocolate Milkshake",
+      "description": "Rich cocoa and dairy ice cream shake.",
+      "brandSection": "main",
+      "category": "Shakes, Juices & Softs",
+      "subcategory": "Shakes",
+      "price": 600,
+      "tags": ["V"]
+    },
+    {
+      "id": "soft-shake-oreo",
+      "name": "Oreo Milkshake",
+      "description": "Thick vanilla shake loaded with crushed chocolate cookies.",
+      "brandSection": "main",
+      "category": "Shakes, Juices & Softs",
+      "subcategory": "Shakes",
+      "price": 700,
+      "tags": ["V"]
+    },
+    {
+      "id": "soft-shake-caramel",
+      "name": "Salted Caramel Milkshake",
+      "description": "Sweet cream shake swirled with house salted caramel.",
+      "brandSection": "main",
+      "category": "Shakes, Juices & Softs",
+      "subcategory": "Shakes",
+      "price": 650,
+      "tags": ["V"]
+    },
+    {
+      "id": "soft-juice-mango",
+      "name": "Fresh Mango Juice",
+      "description": "Cold-pressed ripe Kenyan mango juice.",
+      "brandSection": "main",
+      "category": "Shakes, Juices & Softs",
+      "subcategory": "Fresh Juices",
+      "price": 400,
+      "tags": ["V", "VG"]
+    },
+    {
+      "id": "soft-juice-passion",
+      "name": "Fresh Passion Juice",
+      "description": "Zesty freshly pressed Kenyan passion fruit juice.",
+      "brandSection": "main",
+      "category": "Shakes, Juices & Softs",
+      "subcategory": "Fresh Juices",
+      "price": 400,
+      "tags": ["V", "VG"]
+    },
+    {
+      "id": "soft-juice-pineapple",
+      "name": "Fresh Pineapple Juice",
+      "description": "Sweet pressed Thika pineapple juice.",
+      "brandSection": "main",
+      "category": "Shakes, Juices & Softs",
+      "subcategory": "Fresh Juices",
+      "price": 400,
+      "tags": ["V", "VG"]
+    },
+    {
+      "id": "soft-juice-minty-pineapple",
+      "name": "Minty Pineapple Juice",
+      "description": "Chilled fresh pineapple blended with garden mint.",
+      "brandSection": "main",
+      "category": "Shakes, Juices & Softs",
+      "subcategory": "Fresh Juices",
+      "price": 400,
+      "tags": ["V", "VG"]
+    },
+    {
+      "id": "soft-juice-watermelon",
+      "name": "Fresh Watermelon Juice",
+      "description": "Refreshing pressed watermelon juice.",
+      "brandSection": "main",
+      "category": "Shakes, Juices & Softs",
+      "subcategory": "Fresh Juices",
+      "price": 400,
+      "tags": ["V", "VG"]
+    },
+    {
+      "id": "soft-juice-tamarind",
+      "name": "Fresh Tamarind Juice (Ukwaju)",
+      "description": "Traditional coastal sweet-tangy ukwaju juice.",
+      "brandSection": "main",
+      "category": "Shakes, Juices & Softs",
+      "subcategory": "Fresh Juices",
+      "price": 400,
+      "tags": ["V", "VG", "signature"]
+    },
+    {
+      "id": "soft-juice-orange",
+      "name": "Fresh Orange Juice",
+      "description": "Freshly squeezed sweet orange juice.",
+      "brandSection": "main",
+      "category": "Shakes, Juices & Softs",
+      "subcategory": "Fresh Juices",
+      "price": 500,
+      "tags": ["V", "VG"],
+      "needsReview": true,
+      "reviewNote": "Main menu lists KES 500 vs BBQ menu KES 400."
+    },
+    {
+      "id": "soft-smoothie-mango",
+      "name": "Mango Yoghurt Smoothie",
+      "description": "Creamy yoghurt blended with sweet Kenyan mangoes.",
+      "brandSection": "main",
+      "category": "Shakes, Juices & Softs",
+      "subcategory": "Yoghurt Smoothies",
+      "price": 600,
+      "tags": ["V"]
+    },
+    {
+      "id": "soft-smoothie-strawberry",
+      "name": "Strawberry Yoghurt Smoothie",
+      "description": "Velvety yoghurt smoothie blended with strawberries.",
+      "brandSection": "main",
+      "category": "Shakes, Juices & Softs",
+      "subcategory": "Yoghurt Smoothies",
+      "price": 600,
+      "tags": ["V"],
+      "needsReview": true,
+      "reviewNote": "Main menu lists KES 600 vs BBQ menu KES 700."
+    },
+    {
+      "id": "soft-smoothie-banana",
+      "name": "Banana Yoghurt Smoothie",
+      "description": "Thick banana and natural yoghurt smoothie.",
+      "brandSection": "main",
+      "category": "Shakes, Juices & Softs",
+      "subcategory": "Yoghurt Smoothies",
+      "price": 600,
+      "tags": ["V"]
+    },
+    {
+      "id": "soft-still-water",
+      "name": "Still Water (500ml)",
+      "description": "Chilled or room-temperature bottled mineral water.",
+      "brandSection": "main",
+      "category": "Shakes, Juices & Softs",
+      "subcategory": "Water & Sodas",
+      "price": 150,
+      "tags": ["V", "VG"]
+    },
+    {
+      "id": "soft-sparkling-water",
+      "name": "Sparkling Water (500ml)",
+      "description": "Chilled effervescent mineral water.",
+      "brandSection": "main",
+      "category": "Shakes, Juices & Softs",
+      "subcategory": "Water & Sodas",
+      "price": 200,
+      "tags": ["V", "VG"]
+    },
+    {
+      "id": "soft-sodas",
+      "name": "Sodas (Assorted)",
+      "description": "Chilled 300ml sodas.",
+      "brandSection": "main",
+      "category": "Shakes, Juices & Softs",
+      "subcategory": "Water & Sodas",
+      "price": 150,
+      "tags": ["V", "VG"]
+    },
+
+    {
+      "id": "bbq-wings",
+      "name": "Flame-Grilled Chicken Wings",
+      "description": "Choose your glaze: Smoky BBQ, Tangy Buffalo, or Fiery Peri Peri.",
+      "brandSection": "bbq",
+      "category": "Wings",
+      "subcategory": "BBQ, Buffalo or Peri Peri",
+      "variants": [
+        { "label": "6 pcs", "price": 750 },
+        { "label": "12 pcs", "price": 1400 }
+      ],
+      "tags": ["halal", "S"]
+    },
+    {
+      "id": "bbq-mini-samosa",
+      "name": "Mini Samosa (4 pcs)",
+      "description": "Crispy samosas filled with spiced halal beef or ndengu.",
+      "brandSection": "bbq",
+      "category": "Tasty Bittings",
+      "subcategory": "Starters & Skewers",
+      "price": 200,
+      "tags": ["halal"]
+    },
+    {
+      "id": "bbq-fish-fingers",
+      "name": "Fish Fingers (Red Snapper, 6 pcs)",
+      "description": "Six golden crunchy red snapper strips with dipping sauce.",
+      "brandSection": "bbq",
+      "category": "Tasty Bittings",
+      "subcategory": "Starters & Skewers",
+      "price": 750,
+      "tags": ["seafood", "halal"]
+    },
+    {
+      "id": "bbq-beef-skewers",
+      "name": "Beef Skewers",
+      "description": "Tender marinated beef cuts threaded on skewers and seared over glowing charcoal.",
+      "brandSection": "bbq",
+      "category": "Tasty Bittings",
+      "subcategory": "Starters & Skewers",
+      "price": 700,
+      "tags": ["halal", "bestSeller", "signature"],
+      "imageId": "bbq-skewers"
+    },
+    {
+      "id": "bbq-veggie-skewers",
+      "name": "Veggie Skewers",
+      "description": "Char-grilled seasonal peppers, zucchini, red onion, and mushrooms with herb oil.",
+      "brandSection": "bbq",
+      "category": "Tasty Bittings",
+      "subcategory": "Starters & Skewers",
+      "price": 500,
+      "tags": ["V", "VG"]
+    },
+    {
+      "id": "bbq-choma-sausages",
+      "name": "Choma Sausages (2 pcs)",
+      "description": "Two smoky flame-grilled Kenyan choma sausages.",
+      "brandSection": "bbq",
+      "category": "Tasty Bittings",
+      "subcategory": "Starters & Skewers",
+      "price": 300,
+      "tags": ["halal"]
+    },
+    {
+      "id": "bbq-beef-sausages",
+      "name": "Beef Sausages (2 pcs)",
+      "description": "Two grilled halal beef sausages.",
+      "brandSection": "bbq",
+      "category": "Tasty Bittings",
+      "subcategory": "Starters & Skewers",
+      "price": 180,
+      "tags": ["halal"]
+    },
+    {
+      "id": "bbq-chicken-sausages",
+      "name": "Chicken Sausages (2 pcs)",
+      "description": "Two grilled halal chicken sausages.",
+      "brandSection": "bbq",
+      "category": "Tasty Bittings",
+      "subcategory": "Starters & Skewers",
+      "price": 180,
+      "tags": ["halal"]
+    },
+    {
+      "id": "bbq-beef-sandwich",
+      "name": "Beef Sandwich",
+      "description": "Grilled sliced steak, crisp greens, tomato, and house sauce on toasted bread.",
+      "brandSection": "bbq",
+      "category": "Sandwiches & Burgers",
+      "subcategory": "Sandwiches",
+      "price": 700,
+      "tags": ["halal"]
+    },
+    {
+      "id": "bbq-chicken-sandwich",
+      "name": "Chicken Sandwich",
+      "description": "Char-grilled chicken breast, crunchy lettuce, and herb mayo on toasted bread.",
+      "brandSection": "bbq",
+      "category": "Sandwiches & Burgers",
+      "subcategory": "Sandwiches",
+      "price": 700,
+      "tags": ["halal"]
+    },
+    {
+      "id": "bbq-veggie-sandwich",
+      "name": "Veggie Sandwich",
+      "description": "Grilled market vegetables, fresh tomato, cucumber, and avocado spread.",
+      "brandSection": "bbq",
+      "category": "Sandwiches & Burgers",
+      "subcategory": "Sandwiches",
+      "price": 550,
+      "tags": ["V"]
+    },
+    {
+      "id": "bbq-cheese-burger",
+      "name": "Cheese Burger",
+      "description": "Flame-seared halal beef patty topped with melted cheddar, lettuce, tomato, and pickles.",
+      "brandSection": "bbq",
+      "category": "Sandwiches & Burgers",
+      "subcategory": "Burgers",
+      "price": 850,
+      "tags": ["halal"]
+    },
+    {
+      "id": "bbq-beef-burger",
+      "name": "Beef Burger",
+      "description": "Juicy hand-pressed halal beef burger on a toasted brioche-style bun.",
+      "brandSection": "bbq",
+      "category": "Sandwiches & Burgers",
+      "subcategory": "Burgers",
+      "price": 850,
+      "tags": ["halal"]
+    },
+    {
+      "id": "bbq-chicken-burger",
+      "name": "Chicken Burger",
+      "description": "Flame-grilled spiced chicken fillet burger with crisp slaw and house sauce.",
+      "brandSection": "bbq",
+      "category": "Sandwiches & Burgers",
+      "subcategory": "Burgers",
+      "price": 850,
+      "tags": ["halal"]
+    },
+    {
+      "id": "bbq-veggie-burger",
+      "name": "Veggie Burger",
+      "description": "Hearty house vegetable patty on a toasted bun with fresh toppings.",
+      "brandSection": "bbq",
+      "category": "Sandwiches & Burgers",
+      "subcategory": "Burgers",
+      "price": 850,
+      "tags": ["V"]
+    },
+    {
+      "id": "bbq-wrap-beef",
+      "name": "Beef Chapati Wrap",
+      "description": "Warm flaky Kenyan chapati rolled with tender grilled beef strips, kachumbari, and sauce.",
+      "brandSection": "bbq",
+      "category": "Chapati Wraps",
+      "subcategory": "House Wraps",
+      "price": 750,
+      "tags": ["halal"]
+    },
+    {
+      "id": "bbq-wrap-chicken",
+      "name": "Chicken Chapati Wrap",
+      "description": "Soft chapati filled with spiced grilled chicken, crisp salad, and garlic sauce.",
+      "brandSection": "bbq",
+      "category": "Chapati Wraps",
+      "subcategory": "House Wraps",
+      "price": 750,
+      "tags": ["halal"]
+    },
+    {
+      "id": "bbq-wrap-veggie",
+      "name": "Veggie Chapati Wrap",
+      "description": "Flaky chapati wrapped around roasted veggies, guacamole, and garden greens.",
+      "brandSection": "bbq",
+      "category": "Chapati Wraps",
+      "subcategory": "House Wraps",
+      "price": 600,
+      "tags": ["V"]
+    },
+    {
+      "id": "bbq-fish-fingers-chips",
+      "name": "Fish Fingers and Chips",
+      "description": "Crispy red snapper fish fingers with chips and seasonal vegetable or salad.",
+      "brandSection": "bbq",
+      "category": "Choma Zone",
+      "subcategory": "From the Sea",
+      "price": 950,
+      "tags": ["seafood", "halal"],
+      "needsReview": true,
+      "reviewNote": "BBQ menu lists KES 950 vs Main menu KES 1,000 ('Fish Fingers with Fries')."
+    },
+    {
+      "id": "bbq-fish-chips",
+      "name": "Fish and Chips",
+      "description": "Golden fried fish fillet with chips and seasonal vegetable or salad.",
+      "brandSection": "bbq",
+      "category": "Choma Zone",
+      "subcategory": "From the Sea",
+      "price": 1250,
+      "tags": ["seafood", "halal"]
+    },
+    {
+      "id": "bbq-calamari-salad",
+      "name": "Grilled Calamari Salad",
+      "description": "Char-grilled tender calamari tossed over fresh garden greens with citrus dressing.",
+      "brandSection": "bbq",
+      "category": "Choma Zone",
+      "subcategory": "From the Sea",
+      "price": 1250,
+      "tags": ["seafood", "halal"]
+    },
+    {
+      "id": "bbq-calamari-side-salad",
+      "name": "Grilled Calamari with Side Salad",
+      "description": "Generous platter of garlic-herb grilled calamari accompanied by crisp side salad.",
+      "brandSection": "bbq",
+      "category": "Choma Zone",
+      "subcategory": "From the Sea",
+      "price": 1600,
+      "tags": ["seafood", "halal"]
+    },
+    {
+      "id": "bbq-grilled-salmon",
+      "name": "Grilled Salmon with Side Salad",
+      "description": "Prime Atlantic salmon fillet seared crisp on the skin and served with fresh side salad.",
+      "brandSection": "bbq",
+      "category": "Choma Zone",
+      "subcategory": "From the Sea",
+      "price": 2800,
+      "tags": ["seafood", "halal", "bestSeller", "signature"],
+      "imageId": "bbq-salmon"
+    },
+    {
+      "id": "bbq-grilled-prawns",
+      "name": "Grilled Prawns with Side Salad",
+      "description": "Jumbo coastal prawns flame-grilled in garlic herb butter with crisp side salad.",
+      "brandSection": "bbq",
+      "category": "Choma Zone",
+      "subcategory": "From the Sea",
+      "price": 2600,
+      "tags": ["seafood", "halal"]
+    },
+    {
+      "id": "bbq-lamb-chops",
+      "name": "Lamb Chops",
+      "description": "Char-grilled marinated lamb chops with fries, mashed potatoes or ugali, creamed spinach, and kachumbari.",
+      "brandSection": "bbq",
+      "category": "Choma Zone",
+      "subcategory": "Steaks & Choma",
+      "price": 1250,
+      "tags": ["halal"]
+    },
+    {
+      "id": "bbq-goat-ribs",
+      "name": "Goat Ribs",
+      "description": "Slow-marinated flame-seared goat ribs with fries, mashed potatoes or ugali, creamed spinach, and kachumbari.",
+      "brandSection": "bbq",
+      "category": "Choma Zone",
+      "subcategory": "Steaks & Choma",
+      "price": 1300,
+      "tags": ["halal", "signature"],
+      "imageId": "dish-ribs"
+    },
+    {
+      "id": "bbq-chicken-breast",
+      "name": "Grilled Chicken Breast",
+      "description": "Herb-rubbed char-grilled chicken breast with choice of starch and greens.",
+      "brandSection": "bbq",
+      "category": "Choma Zone",
+      "subcategory": "Steaks & Choma",
+      "price": 1300,
+      "tags": ["halal"]
+    },
+    {
+      "id": "bbq-tbone",
+      "name": "T-Bone Steak",
+      "description": "Our #1 grill bestseller — thick-cut halal T-Bone seared over embers with rice, potatoes, ugali or fries, and veggies or creamed spinach.",
+      "brandSection": "bbq",
+      "category": "Choma Zone",
+      "subcategory": "Steaks & Choma",
+      "price": 1700,
+      "tags": ["halal", "bestSeller", "signature"],
+      "imageId": "bbq-tbone"
+    },
+    {
+      "id": "bbq-ribeye",
+      "name": "Rib-Eye Steak",
+      "description": "Well-marbled halal rib-eye grilled to order with choice of starch and greens.",
+      "brandSection": "bbq",
+      "category": "Choma Zone",
+      "subcategory": "Steaks & Choma",
+      "price": 1600,
+      "tags": ["halal"]
+    },
+    {
+      "id": "bbq-fillet",
+      "name": "Fillet Steak",
+      "description": "Lean, melt-in-the-mouth beef fillet with choice of starch and greens.",
+      "brandSection": "bbq",
+      "category": "Choma Zone",
+      "subcategory": "Steaks & Choma",
+      "price": 1400,
+      "tags": ["halal"]
+    },
+    {
+      "id": "bbq-sirloin",
+      "name": "Sirloin Steak",
+      "description": "Classic flame-seared sirloin with choice of starch and greens.",
+      "brandSection": "bbq",
+      "category": "Choma Zone",
+      "subcategory": "Steaks & Choma",
+      "price": 1400,
+      "tags": ["halal"]
+    },
+    {
+      "id": "bbq-red-snapper",
+      "name": "Grilled Red Snapper",
+      "description": "Fresh coastal red snapper grilled whole with rice, roast or sauteed potatoes, ugali or fries, and mixed veggies or creamed spinach.",
+      "brandSection": "bbq",
+      "category": "Choma Zone",
+      "subcategory": "From the Sea",
+      "price": 1700,
+      "tags": ["seafood", "halal", "signature"]
+    },
+    {
+      "id": "bbq-side-kachumbari",
+      "name": "Kachumbari (BBQ Side)",
+      "description": "Fresh Kenyan tomato, red onion, coriander, and lime relish.",
+      "brandSection": "bbq",
+      "category": "Sides & Refreshments",
+      "subcategory": "Grill Sides",
+      "price": 150,
+      "tags": ["V", "VG"]
+    },
+    {
+      "id": "bbq-side-spinach",
+      "name": "Creamed Spinach",
+      "description": "Velvety creamed greens.",
+      "brandSection": "bbq",
+      "category": "Sides & Refreshments",
+      "subcategory": "Grill Sides",
+      "price": 200,
+      "tags": ["V"]
+    },
+    {
+      "id": "bbq-side-guacamole",
+      "name": "Guacamole",
+      "description": "Fresh smashed avocado relish.",
+      "brandSection": "bbq",
+      "category": "Sides & Refreshments",
+      "subcategory": "Grill Sides",
+      "price": 200,
+      "tags": ["V", "VG"]
+    },
+    {
+      "id": "bbq-side-coconut-rice",
+      "name": "Coconut Rice",
+      "description": "Fragrant basmati rice steamed in coconut milk.",
+      "brandSection": "bbq",
+      "category": "Sides & Refreshments",
+      "subcategory": "Grill Sides",
+      "price": 300,
+      "tags": ["V", "VG"]
+    },
+    {
+      "id": "bbq-side-fries",
+      "name": "Plain Fries",
+      "description": "Crisp golden potato fries.",
+      "brandSection": "bbq",
+      "category": "Sides & Refreshments",
+      "subcategory": "Grill Sides",
+      "price": 300,
+      "tags": ["V", "VG"]
+    },
+    {
+      "id": "bbq-side-bhajia",
+      "name": "Bhajia",
+      "description": "Crispy gram-flour spiced potato slices.",
+      "brandSection": "bbq",
+      "category": "Sides & Refreshments",
+      "subcategory": "Grill Sides",
+      "price": 400,
+      "tags": ["V", "VG"]
+    },
+    {
+      "id": "bbq-side-viazi-karai",
+      "name": "Viazi Karai",
+      "description": "Coastal turmeric-battered potatoes.",
+      "brandSection": "bbq",
+      "category": "Sides & Refreshments",
+      "subcategory": "Grill Sides",
+      "price": 400,
+      "tags": ["V", "VG"]
+    },
+    {
+      "id": "bbq-orange-juice",
+      "name": "Orange Juice (BBQ Menu)",
+      "description": "Freshly squeezed chilled orange juice.",
+      "brandSection": "bbq",
+      "category": "Sides & Refreshments",
+      "subcategory": "BBQ Cold Drinks",
+      "price": 400,
+      "tags": ["V", "VG"],
+      "needsReview": true,
+      "reviewNote": "BBQ menu lists KES 400 vs Main menu KES 500."
+    },
+    {
+      "id": "bbq-strawberry-smoothie",
+      "name": "Strawberry Smoothie (BBQ Menu)",
+      "description": "Thick yoghurt and strawberry blend.",
+      "brandSection": "bbq",
+      "category": "Sides & Refreshments",
+      "subcategory": "BBQ Cold Drinks",
+      "price": 700,
+      "tags": ["V"],
+      "needsReview": true,
+      "reviewNote": "BBQ menu lists KES 700 vs Main menu KES 600."
+    },
+
+    {
+      "id": "drk-classic-margarita",
+      "name": "Classic Margarita",
+      "description": "Tequila, triple sec, and fresh lime with a salted rim.",
+      "brandSection": "drinks",
+      "category": "Cocktails",
+      "subcategory": "House & Classic Cocktails",
+      "variants": [
+        { "label": "Single", "price": 1000 },
+        { "label": "Happy Hour (For 2)", "price": 1700 }
+      ],
+      "tags": []
+    },
+    {
+      "id": "drk-cosmopolitan",
+      "name": "Cosmopolitan",
+      "description": "Vodka, triple sec, cranberry juice, and fresh lime.",
+      "brandSection": "drinks",
+      "category": "Cocktails",
+      "subcategory": "House & Classic Cocktails",
+      "variants": [
+        { "label": "Single", "price": 750 },
+        { "label": "Happy Hour (For 2)", "price": 1300 }
+      ],
+      "tags": []
+    },
+    {
+      "id": "drk-long-island",
+      "name": "Long Island Iced Tea",
+      "description": "Vodka, gin, rum, tequila, triple sec, lemon, and cola.",
+      "brandSection": "drinks",
+      "category": "Cocktails",
+      "subcategory": "House & Classic Cocktails",
+      "variants": [
+        { "label": "Single", "price": 1100 },
+        { "label": "Happy Hour (For 2)", "price": 2000 }
+      ],
+      "tags": []
+    },
+    {
+      "id": "drk-dawa",
+      "name": "Dawa Cocktail",
+      "description": "Nairobi's beloved vodka, fresh lime, crushed ice, and Kenyan honey stick.",
+      "brandSection": "drinks",
+      "category": "Cocktails",
+      "subcategory": "House & Classic Cocktails",
+      "variants": [
+        { "label": "Single", "price": 800 },
+        { "label": "Happy Hour (For 2)", "price": 1350 }
+      ],
+      "tags": ["signature"],
+      "imageId": "drinks-bar"
+    },
+    {
+      "id": "drk-blue-lagoon",
+      "name": "Blue Lagoon",
+      "description": "Vodka, blue curacao, and crisp lemonade over crushed ice.",
+      "brandSection": "drinks",
+      "category": "Cocktails",
+      "subcategory": "House & Classic Cocktails",
+      "variants": [
+        { "label": "Single", "price": 750 },
+        { "label": "Happy Hour (For 2)", "price": 1350 }
+      ],
+      "tags": []
+    },
+    {
+      "id": "drk-caipiroska",
+      "name": "Caipiroska",
+      "description": "Muddled fresh lime, cane sugar, and smooth vodka.",
+      "brandSection": "drinks",
+      "category": "Cocktails",
+      "subcategory": "House & Classic Cocktails",
+      "variants": [
+        { "label": "Single", "price": 750 },
+        { "label": "Happy Hour (For 2)", "price": 1300 }
+      ],
+      "tags": []
+    },
+    {
+      "id": "drk-classic-mojito",
+      "name": "Classic Mojito",
+      "description": "White rum, muddled coastal mint, lime wedges, sugar, and soda.",
+      "brandSection": "drinks",
+      "category": "Cocktails",
+      "subcategory": "House & Classic Cocktails",
+      "variants": [
+        { "label": "Single", "price": 850 },
+        { "label": "Happy Hour (For 2)", "price": 1400 }
+      ],
+      "tags": []
+    },
+    {
+      "id": "drk-caipirinha",
+      "name": "Caipirinha",
+      "description": "Muddled lime and raw sugar topped with crisp cane spirit.",
+      "brandSection": "drinks",
+      "category": "Cocktails",
+      "subcategory": "House & Classic Cocktails",
+      "variants": [
+        { "label": "Single", "price": 800 },
+        { "label": "Happy Hour (For 2)", "price": 1350 }
+      ],
+      "tags": []
+    },
+    {
+      "id": "drk-tequila-sunrise",
+      "name": "Tequila Sunrise",
+      "description": "Tequila, fresh orange juice, and sweet grenadine layers.",
+      "brandSection": "drinks",
+      "category": "Cocktails",
+      "subcategory": "House & Classic Cocktails",
+      "variants": [
+        { "label": "Single", "price": 1100 },
+        { "label": "Happy Hour (For 2)", "price": 1950 }
+      ],
+      "tags": []
+    },
+    {
+      "id": "drk-dry-martini",
+      "name": "Dry Martini",
+      "description": "Chilled London dry gin stirred with dry vermouth and olive garnish.",
+      "brandSection": "drinks",
+      "category": "Cocktails",
+      "subcategory": "House & Classic Cocktails",
+      "variants": [
+        { "label": "Single", "price": 1100 },
+        { "label": "Happy Hour (For 2)", "price": 1950 }
+      ],
+      "tags": []
+    },
+    {
+      "id": "drk-bullfrog",
+      "name": "Bullfrog",
+      "description": "High-energy house cocktail blend over ice.",
+      "brandSection": "drinks",
+      "category": "Cocktails",
+      "subcategory": "House & Classic Cocktails",
+      "variants": [
+        { "label": "Single", "price": 1200 },
+        { "label": "Happy Hour (For 2)", "price": 2000 }
+      ],
+      "tags": []
+    },
+    {
+      "id": "drk-strawberry-daiquiri",
+      "name": "Strawberry Daiquiri",
+      "description": "Blended white rum, fresh strawberries, and zesty lime.",
+      "brandSection": "drinks",
+      "category": "Cocktails",
+      "subcategory": "House & Classic Cocktails",
+      "variants": [
+        { "label": "Single", "price": 900 },
+        { "label": "Happy Hour (For 2)", "price": 1150 }
+      ],
+      "tags": []
+    },
+    {
+      "id": "drk-sangria-jar",
+      "name": "Sangria Jar (Sharing)",
+      "description": "Red wine, brandy, fresh orange juice, diced seasonal fruits, warming cinnamon, and Sprite.",
+      "brandSection": "drinks",
+      "category": "Cocktails",
+      "subcategory": "Sharing Pitcher",
+      "price": 2400,
+      "tags": ["signature"]
+    },
+
+    {
+      "id": "drk-mock-pina-colada",
+      "name": "Virgin Pina Colada",
+      "description": "Creamy coconut milk blended with sweet coastal pineapple.",
+      "brandSection": "drinks",
+      "category": "Mocktails",
+      "subcategory": "Zero-Proof Refreshers",
+      "price": 650,
+      "tags": ["V", "VG"]
+    },
+    {
+      "id": "drk-mock-strawberry-mojito",
+      "name": "Strawberry Virgin Mojito",
+      "description": "Muddled strawberries, garden mint, fresh lime, and sparkling soda.",
+      "brandSection": "drinks",
+      "category": "Mocktails",
+      "subcategory": "Zero-Proof Refreshers",
+      "price": 600,
+      "tags": ["V", "VG"]
+    },
+    {
+      "id": "drk-mock-morning-sunrise",
+      "name": "Morning Sunrise",
+      "description": "Layered fresh orange juice with sweet grenadine.",
+      "brandSection": "drinks",
+      "category": "Mocktails",
+      "subcategory": "Zero-Proof Refreshers",
+      "price": 600,
+      "tags": ["V", "VG"]
+    },
+    {
+      "id": "drk-mock-dreamy-blue",
+      "name": "Dreamy Blue",
+      "description": "Citrus botanical cooler with azure blue fizz.",
+      "brandSection": "drinks",
+      "category": "Mocktails",
+      "subcategory": "Zero-Proof Refreshers",
+      "price": 600,
+      "tags": ["V", "VG"]
+    },
+    {
+      "id": "drk-mock-tropical-breeze",
+      "name": "Tropical Breeze",
+      "description": "Chilled passion, mango, and pineapple blend over crushed ice.",
+      "brandSection": "drinks",
+      "category": "Mocktails",
+      "subcategory": "Zero-Proof Refreshers",
+      "price": 600,
+      "tags": ["V", "VG"]
+    },
+    {
+      "id": "drk-mock-strawberry-daiquiri",
+      "name": "Virgin Strawberry Daiquiri",
+      "description": "Frosty blended strawberries with fresh lime and cane syrup.",
+      "brandSection": "drinks",
+      "category": "Mocktails",
+      "subcategory": "Zero-Proof Refreshers",
+      "price": 600,
+      "tags": ["V", "VG"]
+    },
+    {
+      "id": "drk-mock-kicu",
+      "name": "Kicu Signature Cooler",
+      "description": "Fresh kiwi, crisp cucumber, orange juice, lime, and aromatic mint.",
+      "brandSection": "drinks",
+      "category": "Mocktails",
+      "subcategory": "Zero-Proof Refreshers",
+      "price": 700,
+      "tags": ["V", "VG", "signature"]
+    },
+
+    {
+      "id": "drk-wine-bordeaux",
+      "name": "Louis Eschenauer Futs de Chene Bordeaux (Red)",
+      "description": "Full-bodied oak-aged French Bordeaux red.",
+      "brandSection": "drinks",
+      "category": "Wine",
+      "subcategory": "Red & White Wines",
+      "variants": [{ "label": "Bottle", "price": 7500 }],
+      "tags": []
+    },
+    {
+      "id": "drk-wine-chardonnay",
+      "name": "Louis Eschenauer Chardonnay (White)",
+      "description": "Crisp French Chardonnay with stone-fruit balance.",
+      "brandSection": "drinks",
+      "category": "Wine",
+      "subcategory": "Red & White Wines",
+      "variants": [{ "label": "Bottle", "price": 6000 }],
+      "tags": []
+    },
+    {
+      "id": "drk-wine-cabernet",
+      "name": "Louis Eschenauer Cabernet Sauvignon (Red)",
+      "description": "Structured blackcurrant-forward Cabernet Sauvignon.",
+      "brandSection": "drinks",
+      "category": "Wine",
+      "subcategory": "Red & White Wines",
+      "variants": [{ "label": "Bottle", "price": 6000 }],
+      "tags": []
+    },
+    {
+      "id": "drk-wine-torrontes",
+      "name": "Michel Torino Tradicional Torrontes (White)",
+      "description": "Aromatic Argentine dry white wine with floral citrus lift.",
+      "brandSection": "drinks",
+      "category": "Wine",
+      "subcategory": "Red & White Wines",
+      "variants": [{ "label": "Bottle", "price": 3200 }],
+      "tags": []
+    },
+    {
+      "id": "drk-wine-calvet-syrah",
+      "name": "Calvet Syrah (Red)",
+      "description": "Smooth French Syrah with peppery dark berry notes.",
+      "brandSection": "drinks",
+      "category": "Wine",
+      "subcategory": "Red & White Wines",
+      "variants": [{ "label": "Bottle", "price": 3200 }],
+      "tags": []
+    },
+    {
+      "id": "drk-wine-mara-nyekundu",
+      "name": "Mara Nyekundu (Red)",
+      "description": "Easy-drinking dry red wine.",
+      "brandSection": "drinks",
+      "category": "Wine",
+      "subcategory": "By the Bottle or Glass",
+      "variants": [
+        { "label": "Bottle", "price": 3000 },
+        { "label": "Glass", "price": 800 }
+      ],
+      "tags": []
+    },
+    {
+      "id": "drk-wine-mara-tamu",
+      "name": "Mara Tamu (Sweet Red)",
+      "description": "Rich, fruit-forward sweet red wine.",
+      "brandSection": "drinks",
+      "category": "Wine",
+      "subcategory": "By the Bottle or Glass",
+      "variants": [
+        { "label": "Bottle", "price": 3000 },
+        { "label": "Glass", "price": 800 }
+      ],
+      "tags": []
+    },
+    {
+      "id": "drk-wine-mara-nyeupe",
+      "name": "Mara Nyeupe (White)",
+      "description": "Chilled crisp white wine.",
+      "brandSection": "drinks",
+      "category": "Wine",
+      "subcategory": "By the Bottle or Glass",
+      "variants": [
+        { "label": "Bottle", "price": 3000 },
+        { "label": "Glass", "price": 800 }
+      ],
+      "tags": []
+    },
+
+    {
+      "id": "drk-champ-moet-brut",
+      "name": "Moet and Chandon Brut",
+      "description": "Iconic French Champagne with fine mousse and vibrant citrus.",
+      "brandSection": "drinks",
+      "category": "Sparkling & Champagne",
+      "subcategory": "Celebration Bottles",
+      "price": 15000,
+      "tags": ["signature"]
+    },
+    {
+      "id": "drk-champ-moet-rose",
+      "name": "Moet and Chandon Rose",
+      "description": "Expressive rose Champagne with wild berry elegance.",
+      "brandSection": "drinks",
+      "category": "Sparkling & Champagne",
+      "subcategory": "Celebration Bottles",
+      "price": 13000,
+      "tags": []
+    },
+    {
+      "id": "drk-spark-prosecco-zonin",
+      "name": "Prosecco Zonin",
+      "description": "Crisp Italian sparkling Prosecco.",
+      "brandSection": "drinks",
+      "category": "Sparkling & Champagne",
+      "subcategory": "Celebration Bottles",
+      "price": 6000,
+      "tags": []
+    },
+    {
+      "id": "drk-spark-prosecco-rose",
+      "name": "Prosecco Zonin Rose",
+      "description": "Delicate pink sparkling Prosecco.",
+      "brandSection": "drinks",
+      "category": "Sparkling & Champagne",
+      "subcategory": "Celebration Bottles",
+      "price": 5500,
+      "tags": []
+    },
+
+    {
+      "id": "drk-sp-don-julio",
+      "name": "Don Julio Blanco (750ml)",
+      "description": "Crisp ultra-premium agave tequila.",
+      "brandSection": "drinks",
+      "category": "Spirits",
+      "subcategory": "Tequila",
+      "variants": [
+        { "label": "Bottle", "price": 12500 },
+        { "label": "Shot", "price": 700 }
+      ],
+      "tags": []
+    },
+    {
+      "id": "drk-sp-camino-gold",
+      "name": "Camino Gold (750ml)",
+      "description": "Smooth golden agave tequila.",
+      "brandSection": "drinks",
+      "category": "Spirits",
+      "subcategory": "Tequila",
+      "variants": [
+        { "label": "Bottle", "price": 6500 },
+        { "label": "Shot", "price": 450 }
+      ],
+      "tags": []
+    },
+    {
+      "id": "drk-sp-camino-clear",
+      "name": "Camino Clear (750ml)",
+      "description": "Crisp silver tequila.",
+      "brandSection": "drinks",
+      "category": "Spirits",
+      "subcategory": "Tequila",
+      "variants": [
+        { "label": "Bottle", "price": 6500 },
+        { "label": "Shot", "price": 450 }
+      ],
+      "tags": []
+    },
+    {
+      "id": "drk-sp-cuervo-gold",
+      "name": "Jose Cuervo Gold (750ml)",
+      "description": "Classic rested golden tequila.",
+      "brandSection": "drinks",
+      "category": "Spirits",
+      "subcategory": "Tequila",
+      "variants": [
+        { "label": "Bottle", "price": 7000 },
+        { "label": "Shot", "price": 450 }
+      ],
+      "tags": []
+    },
+    {
+      "id": "drk-sp-cuervo-silver",
+      "name": "Jose Cuervo Silver (750ml)",
+      "description": "Clean crisp silver tequila.",
+      "brandSection": "drinks",
+      "category": "Spirits",
+      "subcategory": "Tequila",
+      "variants": [
+        { "label": "Bottle", "price": 7000 },
+        { "label": "Shot", "price": 450 }
+      ],
+      "tags": []
+    },
+    {
+      "id": "drk-sp-jw-black-750",
+      "name": "Johnnie Walker Black Label (750ml)",
+      "description": "12-year blended Scotch whisky.",
+      "brandSection": "drinks",
+      "category": "Spirits",
+      "subcategory": "Whiskey & Cognac",
+      "variants": [
+        { "label": "Bottle", "price": 7500 },
+        { "label": "Shot", "price": 500 }
+      ],
+      "tags": []
+    },
+    {
+      "id": "drk-sp-jw-black-1l",
+      "name": "Johnnie Walker Black Label (1L)",
+      "description": "12-year blended Scotch whisky sharing bottle.",
+      "brandSection": "drinks",
+      "category": "Spirits",
+      "subcategory": "Whiskey & Cognac",
+      "variants": [
+        { "label": "Bottle", "price": 10000 },
+        { "label": "Shot", "price": 500 }
+      ],
+      "tags": []
+    },
+    {
+      "id": "drk-sp-martel-vs",
+      "name": "Martel VS",
+      "description": "Vibrant French VS cognac.",
+      "brandSection": "drinks",
+      "category": "Spirits",
+      "subcategory": "Whiskey & Cognac",
+      "variants": [
+        { "label": "Bottle", "price": 11500 },
+        { "label": "Shot", "price": 600 }
+      ],
+      "tags": []
+    },
+    {
+      "id": "drk-sp-jack-daniels",
+      "name": "Jack Daniels (700ml)",
+      "description": "Charcoal-mellowed Tennessee whiskey.",
+      "brandSection": "drinks",
+      "category": "Spirits",
+      "subcategory": "Whiskey & Cognac",
+      "variants": [
+        { "label": "Bottle", "price": 7500 },
+        { "label": "Shot", "price": 500 }
+      ],
+      "tags": []
+    },
+    {
+      "id": "drk-sp-jameson",
+      "name": "Jameson Irish Whiskey",
+      "description": "Triple-distilled smooth Irish whiskey.",
+      "brandSection": "drinks",
+      "category": "Spirits",
+      "subcategory": "Whiskey & Cognac",
+      "variants": [
+        { "label": "Bottle", "price": 6500 },
+        { "label": "Shot", "price": 450 }
+      ],
+      "tags": []
+    },
+    {
+      "id": "drk-sp-absolut",
+      "name": "Absolut Vodka (700ml)",
+      "description": "Swedish winter wheat vodka.",
+      "brandSection": "drinks",
+      "category": "Spirits",
+      "subcategory": "Vodka",
+      "variants": [
+        { "label": "Bottle", "price": 6000 },
+        { "label": "Shot", "price": 400 }
+      ],
+      "tags": []
+    },
+    {
+      "id": "drk-sp-smirnoff",
+      "name": "Smirnoff Vodka (750ml)",
+      "description": "Triple-distilled classic vodka.",
+      "brandSection": "drinks",
+      "category": "Spirits",
+      "subcategory": "Vodka",
+      "variants": [
+        { "label": "Bottle", "price": 4000 },
+        { "label": "Shot", "price": 350 }
+      ],
+      "tags": []
+    },
+    {
+      "id": "drk-sp-ketel-one",
+      "name": "Ketel One Vodka (750ml)",
+      "description": "Small-batch copper pot still Dutch vodka.",
+      "brandSection": "drinks",
+      "category": "Spirits",
+      "subcategory": "Vodka",
+      "variants": [
+        { "label": "Bottle", "price": 7200 },
+        { "label": "Shot", "price": 450 }
+      ],
+      "tags": []
+    },
+    {
+      "id": "drk-sp-tanqueray-dry",
+      "name": "Tanqueray London Dry (750ml)",
+      "description": "Juniper-crisp four-botanical London dry gin.",
+      "brandSection": "drinks",
+      "category": "Spirits",
+      "subcategory": "Gin",
+      "variants": [
+        { "label": "Bottle", "price": 7500 },
+        { "label": "Shot", "price": 500 }
+      ],
+      "tags": []
+    },
+    {
+      "id": "drk-sp-tanqueray-sevilla",
+      "name": "Tanqueray Flor de Sevilla (700ml)",
+      "description": "Sun-drenched bittersweet Seville orange gin.",
+      "brandSection": "drinks",
+      "category": "Spirits",
+      "subcategory": "Gin",
+      "variants": [
+        { "label": "Bottle", "price": 7500 },
+        { "label": "Shot", "price": 500 }
+      ],
+      "tags": []
+    },
+    {
+      "id": "drk-sp-gordons-750",
+      "name": "Gordon's London Dry (750ml)",
+      "description": "Classic crisp dry gin.",
+      "brandSection": "drinks",
+      "category": "Spirits",
+      "subcategory": "Gin",
+      "variants": [
+        { "label": "Bottle", "price": 5500 },
+        { "label": "Shot", "price": 400 }
+      ],
+      "tags": []
+    },
+    {
+      "id": "drk-sp-gordons-1l",
+      "name": "Gordon's London Dry (1L)",
+      "description": "Sharing bottle classic London dry gin.",
+      "brandSection": "drinks",
+      "category": "Spirits",
+      "subcategory": "Gin",
+      "variants": [
+        { "label": "Bottle", "price": 7000 },
+        { "label": "Shot", "price": 400 }
+      ],
+      "tags": []
+    },
+    {
+      "id": "drk-sp-ko-gin",
+      "name": "Kenyan Originals Classic Gin (750ml)",
+      "description": "Craft-distilled Kenyan botanical gin.",
+      "brandSection": "drinks",
+      "category": "Spirits",
+      "subcategory": "Gin",
+      "variants": [
+        { "label": "Bottle", "price": 6900 },
+        { "label": "Shot", "price": 400 }
+      ],
+      "tags": ["signature"]
+    },
+    {
+      "id": "drk-sp-bacardi-oro",
+      "name": "Bacardi Carta Oro (750ml)",
+      "description": "Smooth golden oak-mellowed rum.",
+      "brandSection": "drinks",
+      "category": "Spirits",
+      "subcategory": "Rum",
+      "variants": [
+        { "label": "Bottle", "price": 5250 },
+        { "label": "Shot", "price": 400 }
+      ],
+      "tags": []
+    },
+    {
+      "id": "drk-sp-bacardi-blanca",
+      "name": "Bacardi Carta Blanca (750ml)",
+      "description": "Crisp white rum ideal for Mojitos & Daiquiris.",
+      "brandSection": "drinks",
+      "category": "Spirits",
+      "subcategory": "Rum",
+      "variants": [
+        { "label": "Bottle", "price": 5500 },
+        { "label": "Shot", "price": 400 }
+      ],
+      "tags": []
+    },
+    {
+      "id": "drk-sp-malibu",
+      "name": "Malibu Coconut Rum (700ml)",
+      "description": "Caribbean rum with sweet natural coconut flavour.",
+      "brandSection": "drinks",
+      "category": "Spirits",
+      "subcategory": "Rum",
+      "variants": [
+        { "label": "Bottle", "price": 6000 },
+        { "label": "Shot", "price": 350 }
+      ],
+      "tags": []
+    },
+
+    {
+      "id": "drk-beer-tusker-lager",
+      "name": "Tusker Lager",
+      "description": "Ice-cold Kenyan classic lager.",
+      "brandSection": "drinks",
+      "category": "Beers",
+      "subcategory": "Local & Craft",
+      "price": 400,
+      "tags": []
+    },
+    {
+      "id": "drk-beer-tusker-malt",
+      "name": "Tusker Malt",
+      "description": "Slow-brewed rich malty Kenyan lager.",
+      "brandSection": "drinks",
+      "category": "Beers",
+      "subcategory": "Local & Craft",
+      "price": 400,
+      "tags": []
+    },
+    {
+      "id": "drk-beer-tusker-cider",
+      "name": "Tusker Cider",
+      "description": "Crisp Kenyan apple cider.",
+      "brandSection": "drinks",
+      "category": "Beers",
+      "subcategory": "Local & Craft",
+      "price": 400,
+      "tags": []
+    },
+    {
+      "id": "drk-beer-tusker-lite",
+      "name": "Tusker Lite",
+      "description": "Light, crisp low-carb lager.",
+      "brandSection": "drinks",
+      "category": "Beers",
+      "subcategory": "Local & Craft",
+      "price": 400,
+      "tags": []
+    },
+    {
+      "id": "drk-beer-ko-pineapple",
+      "name": "KO Pineapple and Mint",
+      "description": "Kenyan craft cider infused with coastal pineapple and fresh mint.",
+      "brandSection": "drinks",
+      "category": "Beers",
+      "subcategory": "Kenyan Originals Craft",
+      "price": 450,
+      "tags": []
+    },
+    {
+      "id": "drk-beer-ko-passion",
+      "name": "KO Passion Fruit and Lime",
+      "description": "Kenyan craft cider with zesty passion fruit and lime.",
+      "brandSection": "drinks",
+      "category": "Beers",
+      "subcategory": "Kenyan Originals Craft",
+      "price": 450,
+      "tags": []
+    },
+    {
+      "id": "drk-beer-ko-lime-ginger",
+      "name": "KO Lime and Ginger",
+      "description": "Kenyan craft cider spiced with bright ginger and lime.",
+      "brandSection": "drinks",
+      "category": "Beers",
+      "subcategory": "Kenyan Originals Craft",
+      "price": 450,
+      "tags": []
+    },
+    {
+      "id": "drk-beer-savannah",
+      "name": "Savanna Dry Cider",
+      "description": "Crisp chilled apple cider served with lemon wedge.",
+      "brandSection": "drinks",
+      "category": "Beers",
+      "subcategory": "Imported & Ciders",
+      "price": 450,
+      "tags": []
+    },
+    {
+      "id": "drk-beer-heineken",
+      "name": "Heineken",
+      "description": "Crisp international pale lager.",
+      "brandSection": "drinks",
+      "category": "Beers",
+      "subcategory": "Imported & Ciders",
+      "price": 450,
+      "tags": []
+    },
+    {
+      "id": "drk-beer-desperado",
+      "name": "Desperados",
+      "description": "Tequila-flavoured golden lager.",
+      "brandSection": "drinks",
+      "category": "Beers",
+      "subcategory": "Imported & Ciders",
+      "price": 450,
+      "tags": []
+    },
+    {
+      "id": "drk-beer-smirnoff-black",
+      "name": "Smirnoff Black Ice",
+      "description": "Crisp chilled citrus vodka malt.",
+      "brandSection": "drinks",
+      "category": "Beers",
+      "subcategory": "Imported & Ciders",
+      "price": 400,
+      "tags": []
+    },
+    {
+      "id": "drk-beer-white-cap",
+      "name": "White Cap Lager",
+      "description": "Crisp Kenyan mountain-brewed lager.",
+      "brandSection": "drinks",
+      "category": "Beers",
+      "subcategory": "Local & Craft",
+      "price": 400,
+      "tags": []
+    }
+  ]
+}

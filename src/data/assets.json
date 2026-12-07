@@ -1,0 +1,99 @@
+{
+  "_instructions": "Drop supplied brand logos and real food photography into public/assets/ and set the path string (e.g., '/assets/brand/nana-logo.png'). Keep null to display the clean non-misleading editorial SVG placeholder.",
+  "logos": {
+    "nanaMain": null,
+    "bbqByNana": null
+  },
+  "slots": {
+    "hero-main": {
+      "src": null,
+      "alt": "Coastal Swahili feast with spiced pilau, coconut curries, whole tilapia, and grilled platters at Nana Swahili Restaurant",
+      "theme": "coastal-feast",
+      "label": "Hero Platter Photography"
+    },
+    "story-coastal": {
+      "src": null,
+      "alt": "Women-owned kitchen hospitality and coastal Kenyan spice bowls at Nana Swahili Restaurant in Westlands",
+      "theme": "spices-heritage",
+      "label": "Kitchen & Heritage Photo"
+    },
+    "jazz-nights": {
+      "src": null,
+      "alt": "Warm candlelit Friday Jazz Night evening in Westlands with cocktails and live acoustic music",
+      "theme": "jazz-evening",
+      "label": "Friday Jazz Nights Photo"
+    },
+    "private-dining": {
+      "src": null,
+      "alt": "Long celebration table set with Swahili sharing platters and private dining hospitality",
+      "theme": "private-table",
+      "label": "Private Dining Table Photo"
+    },
+    "dish-pilau": {
+      "src": null,
+      "alt": "Fragrant Chicken and Beef Pilau served with kachumbari, banana, and homemade chilli sauce",
+      "theme": "pilau",
+      "label": "Chicken & Beef Pilau"
+    },
+    "dish-curry": {
+      "src": null,
+      "alt": "Creamy Coconut Chicken and Beef Curry with warm chapatis and coconut rice",
+      "theme": "coconut-curry",
+      "label": "Coconut Curries"
+    },
+    "dish-biryani": {
+      "src": null,
+      "alt": "Layered Swahili Chicken and Mutton Biryani aromatic with coastal spices",
+      "theme": "biryani",
+      "label": "Swahili Biryani"
+    },
+    "dish-maharagwe": {
+      "src": null,
+      "alt": "Maharagwe ya Nazi — coastal yellow beans simmered in rich coconut cream with chapati",
+      "theme": "maharagwe",
+      "label": "Maharagwe ya Nazi"
+    },
+    "dish-tilapia": {
+      "src": null,
+      "alt": "Whole Tilapia in Coconut Sauce served with ugali and creamed spinach",
+      "theme": "whole-tilapia",
+      "label": "Whole Tilapia"
+    },
+    "dish-ribs": {
+      "src": null,
+      "alt": "Flame-grilled spiced goat ribs and T-bone choma platter from BBQ by Nana",
+      "theme": "bbq-grill",
+      "label": "Spiced Ribs & Choma"
+    },
+    "dish-platter": {
+      "src": null,
+      "alt": "Generous Swahili & BBQ sharing platter for groups and celebrations",
+      "theme": "sharing-platter",
+      "label": "Group Sharing Platter"
+    },
+    "bbq-tbone": {
+      "src": null,
+      "alt": "BBQ by Nana signature flame-seared T-Bone steak with choma sides",
+      "theme": "bbq-grill",
+      "label": "BBQ T-Bone Steak"
+    },
+    "bbq-skewers": {
+      "src": null,
+      "alt": "Spiced marinated Beef Skewers grilled over glowing charcoal embers",
+      "theme": "bbq-skewers",
+      "label": "BBQ Beef Skewers"
+    },
+    "bbq-salmon": {
+      "src": null,
+      "alt": "Char-grilled Salmon fillet served with crisp garden side salad",
+      "theme": "bbq-salmon",
+      "label": "BBQ Grilled Salmon"
+    },
+    "drinks-bar": {
+      "src": null,
+      "alt": "Handcrafted Dawa cocktail, Sangria jar, and chilled Happy Hour drinks at Nana's bar",
+      "theme": "bar-cocktails",
+      "label": "Bar & Happy Hour Cocktails"
+    }
+  }
+}

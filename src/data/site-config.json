@@ -1,0 +1,185 @@
+{
+  "brand": {
+    "name": "Nana Swahili Restaurant",
+    "onlineBrand": "Dine with Nana",
+    "tagline": "Bringing joy to food.",
+    "subBrand": {
+      "name": "BBQ by Nana",
+      "tagline": "Flame-kissed choma, ribs & coastal grills",
+      "orderPhone": "+254741305098",
+      "orderPhoneDisplay": "0741 305 098"
+    },
+    "positioning": "Women-owned, halal-certified modern Swahili restaurant in Westlands, Nairobi serving authentic Kenyan coastal dishes alongside continental, BBQ, and select Chinese favorites.",
+    "attributes": [
+      "Women-Owned",
+      "Halal-Certified",
+      "Cashless Dining",
+      "Indoor & Outdoor Seating",
+      "Free Wi-Fi",
+      "Free On-Site Parking"
+    ]
+  },
+  "contact": {
+    "phone": "+254712105127",
+    "phoneDisplay": "+254 712 105 127",
+    "whatsappNumber": "254712105127",
+    "bbqPhone": "+254741305098",
+    "bbqPhoneDisplay": "0741 305 098",
+    "bbqWhatsappNumber": "254741305098",
+    "instagramHandle": "@nana_swahili_restaurant",
+    "instagramUrl": "https://instagram.com/nana_swahili_restaurant",
+    "email": "hello@dinewithnana.example"
+  },
+  "hours": {
+    "TODO_CONFIRM_WITH_OWNER": true,
+    "confirmationNote": "Reported daily roughly 7:00 AM - 10:00 PM; some third-party listings report 10:00 AM or 11:00 AM openings. Update this single config file once confirmed.",
+    "displaySummary": "Daily, 7:00 AM – 10:00 PM (provisional)",
+    "shortDisplay": "Daily • 7 AM – 10 PM*",
+    "schedule": [
+      { "days": "Monday – Thursday", "opens": "07:00", "closes": "22:00", "display": "7:00 AM – 10:00 PM" },
+      { "days": "Friday", "opens": "07:00", "closes": "22:00", "display": "7:00 AM – 10:00 PM (Live Jazz Evening)" },
+      { "days": "Saturday – Sunday", "opens": "07:00", "closes": "22:00", "display": "7:00 AM – 10:00 PM" }
+    ],
+    "happyHour": {
+      "display": "Happy Hour Cocktail Specials (For 2)",
+      "note": "TODO: Confirm exact daily Happy Hour window with restaurant management."
+    }
+  },
+  "locations": [
+    {
+      "id": "westlands",
+      "name": "Westlands Flagship",
+      "isPrimary": true,
+      "enabled": true,
+      "confirmed": true,
+      "addressLine": "Four Greenway, Westlands Road",
+      "neighborhood": "Westlands",
+      "city": "Nairobi",
+      "country": "Kenya",
+      "coordinates": {
+        "lat": -1.2647,
+        "lng": 36.8091,
+        "TODO_VERIFY_PIN": "Verify exact rooftop/building GPS pin before publishing."
+      },
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Four+Greenway+Westlands+Road+Nairobi",
+      "osmEmbedBounds": "36.802,-1.270,36.816,-1.259",
+      "amenities": [
+        "Indoor & garden-style outdoor seating",
+        "Private dining areas for group celebrations",
+        "Free on-site parking",
+        "Complimentary high-speed Wi-Fi",
+        "Full cocktail bar & Friday Jazz Nights"
+      ]
+    },
+    {
+      "id": "kilimani",
+      "name": "Kilimani Branch (Reported)",
+      "isPrimary": false,
+      "enabled": true,
+      "confirmed": false,
+      "statusNote": "Second branch reported at Timau Plaza, Kilimani — confirm operating status, hours, and exact suite with owner.",
+      "addressLine": "Timau Plaza, Kilimani",
+      "neighborhood": "Kilimani",
+      "city": "Nairobi",
+      "country": "Kenya",
+      "coordinates": {
+        "lat": -1.2921,
+        "lng": 36.7875,
+        "TODO_VERIFY_PIN": "Verify Timau Plaza Kilimani branch pin and active hours."
+      },
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Timau+Plaza+Kilimani+Nairobi",
+      "osmEmbedBounds": "36.780,-1.298,36.795,-1.286",
+      "amenities": [
+        "Kilimani dining room (details pending confirmation)",
+        "Call +254 712 105 127 to confirm seating & availability"
+      ]
+    }
+  ],
+  "payments": {
+    "cashless": true,
+    "cashlessMessage": "We are proudly 100% cashless for faster, safer service.",
+    "mpesaTill": "8445536",
+    "methods": [
+      "M-Pesa (Till 8445536)",
+      "Airtel Money",
+      "Visa",
+      "MasterCard",
+      "American Express",
+      "Pesapal"
+    ]
+  },
+  "rating": {
+    "score": 4.3,
+    "reviewCount": 531,
+    "source": "Google Reviews",
+    "typicalSpend": "KES 1,000 – 2,000 per person"
+  },
+  "deliveryPartners": [
+    {
+      "id": "ubereats",
+      "name": "Uber Eats",
+      "url": "https://www.ubereats.com/ke",
+      "isPlaceholderUrl": true,
+      "note": "Placeholder link — replace with Nana Swahili Restaurant's live Uber Eats store URL.",
+      "eta": "25–40 min in Westlands & Kilimani"
+    },
+    {
+      "id": "glovo",
+      "name": "Glovo",
+      "url": "https://glovoapp.com/ke/en/nairobi/",
+      "isPlaceholderUrl": true,
+      "note": "Placeholder link — replace with Nana Swahili Restaurant's live Glovo store URL.",
+      "eta": "25–45 min delivery"
+    },
+    {
+      "id": "boltfood",
+      "name": "Bolt Food",
+      "url": "https://food.bolt.eu/en-US/nairobi/",
+      "isPlaceholderUrl": true,
+      "note": "Placeholder link — replace with Nana Swahili Restaurant's live Bolt Food store URL.",
+      "eta": "20–40 min delivery"
+    }
+  ],
+  "events": {
+    "fridayJazz": {
+      "title": "Friday Jazz Nights",
+      "cadence": "Every Friday Evening",
+      "timeDisplay": "From 6:30 PM till late",
+      "summary": "Live smooth jazz on the terrace, Swahili sharing platters, and Happy Hour cocktails for two in the heart of Westlands.",
+      "highlights": [
+        "Live Kenyan jazz ensembles every Friday evening",
+        "Happy Hour cocktail two-for-one specials",
+        "Coastal sharing platters, T-bone grills, and biryani feasts",
+        "Recommended: Reserve early for outdoor seating"
+      ]
+    },
+    "privateDining": {
+      "title": "Private Dining & Group Platters",
+      "summary": "Intimate birthday dinners, bridal lunches, corporate mixers, and generous family Swahili platters tailored to your group.",
+      "capacities": "Groups of 8 to 40+ guests across indoor lounge & garden terrace spaces"
+    }
+  },
+  "testimonials": [
+    {
+      "id": "rev-1",
+      "author": "Amina M.",
+      "context": "Google Review Highlight • Westlands",
+      "rating": 5,
+      "quote": "The Beef Pilau and Maharagwe ya Nazi taste straight out of Mombasa. Warm service, spotless space, and cashless M-Pesa Till made checkout effortless."
+    },
+    {
+      "id": "rev-2",
+      "author": "Brian K.",
+      "context": "Friday Jazz Guest",
+      "rating": 5,
+      "quote": "Came for Friday Jazz Nights with friends—great live band, happy hour Dawa cocktails for two, and the Whole Tilapia in Coconut Sauce was unforgettable."
+    },
+    {
+      "id": "rev-3",
+      "author": "Fatuma H.",
+      "context": "Family Dinner",
+      "rating": 4,
+      "quote": "Love that it is women-owned and halal-certified with something for everyone—swahili biryani for my parents and BBQ ribs and wings for the kids."
+    }
+  ]
+}

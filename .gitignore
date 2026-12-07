@@ -1,0 +1,27 @@
+# Dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# Build
+/.next/
+/out/
+/build
+
+# Runtime & Local Data
+/data/submissions/
+*.tsbuildinfo
+next-env.d.ts
+
+# Environment
+.env
+.env*.local
+
+# Test & Audit Outputs
+/playwright-report/
+/test-results/
+/audit-output/
+
+# Untouched media backups
+/media/_originals/
+
